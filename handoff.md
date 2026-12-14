@@ -11,19 +11,20 @@
 | แท็บ | ทั้งหมด | แปลแล้ว | สถานะ |
 |---|---|---|---|
 | 1_Keywords | 159 | **159** | เสร็จ (สถานะ Review) |
-| 2_Categories_Factions | 81 | 0 | ยังไม่เริ่ม |
+| 2_Categories_Factions | 81 | **81** | เสร็จ (สถานะ Review) |
 | 3_UI_Settings | 153 | **153** | เสร็จ (สถานะ Review) |
 | 4_Status_Effects | 16 | **16** | เสร็จ (สถานะ Review) |
 | 5_Card_Names | 1193 | 0 | ยังไม่เริ่ม |
 | 6_Card_Abilities | 1193 | 0 | ยังไม่เริ่ม |
 | 7_Card_Lore | 1188 | 0 | ยังไม่เริ่ม |
-| **รวม** | **3983** | **328** | 8.2% |
+| **รวม** | **3983** | **409** | 10.3% |
 
-- `validate` ล่าสุด: **328/3983, 0 error, 0 warning**
-- `stats translations/`: 1_Keywords 159/159, 3_UI_Settings 153/153 (100%), 4_Status_Effects 16/16 (100%)
+- `validate` ล่าสุด: **409/3983, 0 error, 0 warning**
+- `stats translations/`: 1_Keywords 159/159, 2_Categories_Factions 81/81, 3_UI_Settings 153/153, 4_Status_Effects 16/16 (100%)
 - ไฟล์งานหลัก: `translations/1_Keywords.csv`, `translations/3_UI_Settings.csv`, `translations/4_Status_Effects.csv`
 - ไฟล์แปลแยกชุด:
   - `batches/1_Keywords/translated/1_Keywords_batch_01..13.json`
+  - `batches/2_Categories_Factions/translated/*.json` (9 ไฟล์)
   - `batches/3_UI_Settings/translated/*.json` (16 ไฟล์)
   - `batches/4_Status_Effects/translated/*.json` (2 ไฟล์)
 - ทุกแถวที่แปลแล้วมีสถานะ `Review` — **ยังไม่มีแถวไหนเป็น `Done`**
@@ -92,6 +93,19 @@ python3 tools/w3strings_cli.py stats translations/
 
 ชื่อเฉพาะที่เก็บเป็นภาษาอังกฤษ: `Aen Elle` (10003667), `Gwent Remake` (10003961)
 
+ชื่อเฉพาะในแท็บ 2 (ตัดสินใจรอบนี้ ยังรอรีวิว)
+
+| อังกฤษ | ไทย |
+|---|---|
+| Monsters | สัตว์ประหลาด |
+| Nilfgaard | ไนล์ฟกอร์ด |
+| Northern Realms | อาณาจักรเหนือ |
+| Scoia'tael | สกอียาเทล |
+| Skellige | สเกลลิเก |
+| Wild Hunt | การล่าป่า |
+| Witcher | วิทเชอร์ |
+| Row Effect | ผลแถว |
+
 รูปแบบประโยคที่ใช้ตลอด
 - เงื่อนไขความสามารถ: `เงื่อนไขความสามารถที่กำหนดให้...`
 - ใช้เลขหลัก: "1 ใบ", "2 ใบ", "3 หน่วย" (ไม่ใช้ หนึ่ง/สอง)
@@ -101,7 +115,7 @@ python3 tools/w3strings_cli.py stats translations/
 ## 4. งานที่ควรทำต่อ (เรียงตามความคุ้มค่า)
 
 1. **รัน `pack` แล้วทดสอบในเกมกับแท็บ 1, 3, 4** — ยังไม่รู้ว่าฟอนต์ไทย/สระ/แท็กแสดงถูกไหม. ถ้าพังต้องแก้ระบบก่อนแปลอีก 3,655 แถว
-2. แปล `2_Categories_Factions` (81) — ต้อง `export-batches --tab 2_Categories_Factions` ก่อน (ยังไม่มี manifest)
+2. ~~แปล `2_Categories_Factions` (81)~~ — ทำแล้ว 81/81 (Review) แต่ยังต้องตัดสินใจชื่อเฉพาะที่มีหมายเหตุ (ดู glossary ข้อ 3)
 3. `export-batches` ให้แท็บ 5–7 — ตอนนี้มี manifest แค่ 1, 3, 4
 4. แปล `5_Card_Names` (1193) — ฐานคำสำหรับคำอธิบายการ์ด (ต้องมี glossary ชื่อเฉพาะ)
 5. แปล `6_Card_Abilities` (1193) — คุณค่าสูงสุดแต่ใหญ่ ต้องรอคำนิ่งก่อน
