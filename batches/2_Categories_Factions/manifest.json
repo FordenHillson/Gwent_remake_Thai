@@ -1,0 +1,91 @@
+{
+  "tab": "2_Categories_Factions",
+  "batch_size": 10,
+  "include_translated": false,
+  "total_items": 81,
+  "total_batches": 9,
+  "glossary_count": 79,
+  "batches": [
+    {
+      "file": "2_Categories_Factions_batch_01.json",
+      "batch_number": 1,
+      "count": 10,
+      "string_id_range": [
+        10003574,
+        10003583
+      ]
+    },
+    {
+      "file": "2_Categories_Factions_batch_02.json",
+      "batch_number": 2,
+      "count": 10,
+      "string_id_range": [
+        10003584,
+        10003593
+      ]
+    },
+    {
+      "file": "2_Categories_Factions_batch_03.json",
+      "batch_number": 3,
+      "count": 10,
+      "string_id_range": [
+        10003594,
+        10003603
+      ]
+    },
+    {
+      "file": "2_Categories_Factions_batch_04.json",
+      "batch_number": 4,
+      "count": 10,
+      "string_id_range": [
+        10003604,
+        10003613
+      ]
+    },
+    {
+      "file": "2_Categories_Factions_batch_05.json",
+      "batch_number": 5,
+      "count": 10,
+      "string_id_range": [
+        10003614,
+        10003623
+      ]
+    },
+    {
+      "file": "2_Categories_Factions_batch_06.json",
+      "batch_number": 6,
+      "count": 10,
+      "string_id_range": [
+        10003624,
+        10003633
+      ]
+    },
+    {
+      "file": "2_Categories_Factions_batch_07.json",
+      "batch_number": 7,
+      "count": 10,
+      "string_id_range": [
+        10003634,
+        10003643
+      ]
+    },
+    {
+      "file": "2_Categories_Factions_batch_08.json",
+      "batch_number": 8,
+      "count": 10,
+      "string_id_range": [
+        10003644,
+        10003653
+      ]
+    },
+    {
+      "file": "2_Categories_Factions_batch_09.json",
+      "batch_number": 9,
+      "count": 1,
+      "string_id_range": [
+        10003654,
+        10003654
+      ]
+    }
+  ]
+}
