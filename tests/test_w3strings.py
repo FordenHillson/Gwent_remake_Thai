@@ -262,6 +262,39 @@ class TestW3StringsToolkit(unittest.TestCase):
                 hashlib.sha256(zip_path.read_bytes()).hexdigest(),
             )
 
+            # Also verify that when blob0.bundle + metadata.store exist in dist, release packs all 3 files
+            content_dir = dist_dir / "mod0000_GwentRemake_Thai" / "content"
+            (content_dir / "blob0.bundle").write_bytes(b"POTATO70dummy")
+            (content_dir / "metadata.store").write_bytes(b"\x03VTMdummy")
+            rc2 = cli_main(
+                [
+                    "release",
+                    "--source",
+                    str(ext_dir / "all_strings.json"),
+                    "--translated",
+                    str(ext_dir / "sheets"),
+                    "--meta",
+                    str(meta_path),
+                    "--version",
+                    "0.1.0",
+                    "--dist-dir",
+                    str(dist_dir),
+                    "--release-dir",
+                    str(rel_dir),
+                    "--fallback-en",
+                ]
+            )
+            self.assertEqual(rc2, 0)
+            with zipfile.ZipFile(zip_path, "r") as zf:
+                self.assertEqual(
+                    zf.namelist(),
+                    [
+                        "mods/mod0000_GwentRemake_Thai/content/en.w3strings",
+                        "mods/mod0000_GwentRemake_Thai/content/blob0.bundle",
+                        "mods/mod0000_GwentRemake_Thai/content/metadata.store",
+                    ],
+                )
+
     def test_normalize_sheet_rows_pads_short_rows_and_preserves_thai(self) -> None:
         raw = [
             list(SHEET_COLUMNS),

@@ -5,7 +5,7 @@
 ## 1. ตรวจสอบสิทธิ์จากม็อดต้นฉบับ (Permissions)
 - เปิดหน้าม็อดต้นฉบับ: https://www.nexusmods.com/witcher3/mods/16026
 - กดดูแท็บ **Permissions and credits** ของผู้สร้าง Gwent Remake
-- ถึงแม้ไฟล์ `.zip` ของเราจะมีเฉพาะไฟล์ `en.w3strings` (ไม่ได้แจกจ่าย asset/texture/script ของต้นฉบับซ้ำ) หากผู้สร้างตั้งเงื่อนไขว่าต้องขออนุญาตก่อนเผยแพร่ไฟล์แปล ควรส่งข้อความขออนุญาตและให้เครดิตลิงก์กลับไปยัง Mod #16026 อย่างชัดเจน
+- เนื่องจากไฟล์ `.zip` ของเรามีทั้ง `en.w3strings` และไฟล์ UI ที่แพตช์เชื่อมฟอนต์กลาง (`deck_builder.redswf`, `gwint_game.redswf` ใน `blob0.bundle`) ควรตรวจสอบเงื่อนไขและขออนุญาตผู้สร้างม็อดต้นฉบับก่อนเผยแพร่ไฟล์ที่ดัดแปลง `.redswf` พร้อมให้เครดิตลิงก์กลับไปยัง Mod #16026 อย่างชัดเจน
 
 ## 2. การตั้งค่าหน้า Mod บน Nexus Mods
 - **Mod Title**: `Gwent Remake - Thai Translation`
@@ -20,7 +20,7 @@
   ```powershell
   .\w3strings.cmd release --fallback-en
   ```
-- ตรวจสอบโครงสร้างภายใน `.zip` (ต้องเห็นแค่ `mods/mod0000_GwentRemake_Thai/content/en.w3strings`)
+- ตรวจสอบโครงสร้างภายใน `.zip` (ต้องเห็น `mods/mod0000_GwentRemake_Thai/content/en.w3strings` และ `blob0.bundle` + `metadata.store` เมื่อสร้างแพตช์ฟอนต์ไว้ใน `dist/`)
 - ตั้ง **File Version** ให้ตรงกับ `version` ใน [mod_meta.json](mod_meta.json)
 - เลือกหมวด **Main Files**
 - คัดลอกเนื้อหาจาก [DESCRIPTION.bbcode](DESCRIPTION.bbcode) (พร้อมอัปเดตตัวเลขความคืบหน้าจาก `release/*.manifest.json`) และ [CHANGELOG.md](CHANGELOG.md) ไปวาง

@@ -123,8 +123,9 @@ def build_nexus_release(
     target_ver_short = _sanitize_version(target_ver_raw.split("-")[0])
     target_lang = lang or str(file_meta.get("lang", "en"))
 
+    content_dir = dist_dir / mod_folder / "content"
     w3_rel_path = f"mods/{mod_folder}/content/{target_lang}.w3strings"
-    w3_out_path = dist_dir / mod_folder / "content" / f"{target_lang}.w3strings"
+    w3_out_path = content_dir / f"{target_lang}.w3strings"
     encode_w3strings(packed_entries, w3_out_path, lang=target_lang)
 
     # Post-pack integrity check
@@ -137,12 +138,27 @@ def build_nexus_release(
         if (exp.string_id, exp.key_hash, exp.text) != (got.string_id, got.key_hash, got.text):
             raise RuntimeError(f"Post-pack integrity mismatch at string ID {exp.string_id}")
 
+    bundle_path = content_dir / "blob0.bundle"
+    meta_store_path = content_dir / "metadata.store"
+    if bundle_path.exists() != meta_store_path.exists():
+        raise ValueError(
+            "Incomplete font patch in dist content dir: blob0.bundle and metadata.store must both exist"
+        )
+    has_font_patch = bundle_path.exists() and meta_store_path.exists()
+
     release_dir.mkdir(parents=True, exist_ok=True)
     zip_stem = f"{archive_prefix}_v{rel_version}_for_GR{target_ver_short}"
     zip_path = release_dir / f"{zip_stem}.zip"
 
+    archive_entries = [w3_rel_path]
     with zipfile.ZipFile(zip_path, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as zf:
         zf.write(w3_out_path, arcname=w3_rel_path)
+        if has_font_patch:
+            bundle_rel = f"mods/{mod_folder}/content/blob0.bundle"
+            meta_rel = f"mods/{mod_folder}/content/metadata.store"
+            zf.write(bundle_path, arcname=bundle_rel, compress_type=zipfile.ZIP_STORED)
+            zf.write(meta_store_path, arcname=meta_rel)
+            archive_entries.extend([bundle_rel, meta_rel])
 
     per_tab: dict[str, dict[str, object]] = {}
     for tab in SHEET_TABS:
@@ -176,6 +192,8 @@ def build_nexus_release(
         "archive_file": str(zip_path),
         "archive_size_bytes": zip_path.stat().st_size,
         "archive_sha256": _sha256_file(zip_path),
+        "archive_entries": archive_entries,
+        "font_patch_included": has_font_patch,
         "w3strings_path_in_archive": w3_rel_path,
         "w3strings_size_bytes": w3_out_path.stat().st_size,
         "w3strings_sha256": _sha256_file(w3_out_path),

@@ -43,12 +43,13 @@
 [b]วิธีที่ 3: ติดตั้งด้วยตัวเอง (Manual)[/b]
 [list=1]
 [*]แตกไฟล์ `.zip` ไปวางในโฟลเดอร์หลักของเกม (เช่น `C:\Program Files (x86)\Steam\steamapps\common\The Witcher 3\`)
-[*]ตรวจสอบว่ามีไฟล์อยู่ที่: `mods\mod0000_GwentRemake_Thai\content\en.w3strings`
+[*]ตรวจสอบว่ามีไฟล์ครบอยู่ที่ `mods\mod0000_GwentRemake_Thai\content\`: `en.w3strings`, `blob0.bundle` และ `metadata.store`
 [/list]
 
 [size=4][b]ลำดับการโหลดและความเข้ากันได้ (Load Order & Compatibility)[/b][/size]
 [list]
-[*]โฟลเดอร์ม็อดใช้ชื่อ [b]mod0000_GwentRemake_Thai[/b] เพื่อให้เรียงลำดับมาก่อน `modgwent-remake` ตามตัวอักษร ทำให้ตัวเกมโหลดข้อความภาษาไทยทับม็อดต้นฉบับโดยอัตโนมัติ
+[*]โฟลเดอร์ม็อดใช้ชื่อ [b]mod0000_GwentRemake_Thai[/b] เพื่อให้เรียงลำดับมาก่อน `modgwent-remake` ตามตัวอักษร ทำให้ตัวเกมโหลดข้อความและหน้า UI ที่เชื่อมฟอนต์ไทยทับม็อดต้นฉบับโดยอัตโนมัติ
+[*]ม็อดนี้ไม่บรรจุ `fonts_en.redswf` และเชื่อมหน้า UI ของ Gwent Remake เข้ากับระบบฟอนต์กลางของเกม (`gfxfontlib.swf`) โดยตรง จึงใช้ร่วมกับม็อดฟอนต์ไทยใดก็ได้ และเปลี่ยนฟอนต์ตาม `ThaiW3Setup` หรือม็อดฟอนต์อื่นได้อัตโนมัติโดยไม่ชนกัน
 [*]ไม่ต้องแก้ไขหรือเขียนทับไฟล์ใน `modgwent-remake` โดยตรง และไม่ต้องใช้ Script Merger
 [/list]
 
@@ -62,5 +63,5 @@
 [size=4][b]เครดิตและสิทธิ์การใช้งาน (Credits & Permissions)[/b][/size]
 [list]
 [*]ขอขอบคุณผู้สร้างม็อดต้นฉบับ [url=https://www.nexusmods.com/witcher3/mods/16026][b]Gwent Remake[/b][/url]
-[*]ม็อดนี้บรรจุ [b]เฉพาะไฟล์ข้อความแปลภาษา (`en.w3strings`)[/b] เท่านั้น ไม่ได้นำไฟล์ texture, bundle, เสียง หรือสคริปต์ของม็อดต้นฉบับมาแจกจ่ายซ้ำแต่อย่างใด
+[*]ม็อดนี้บรรจุไฟล์ข้อความแปลภาษา (`en.w3strings`) และแพตช์เชื่อมฟอนต์กลางสำหรับ `deck_builder.redswf` / `gwint_game.redswf` (`blob0.bundle` + `metadata.store`) เท่านั้น ไม่ได้บรรจุ `fonts_en.redswf`, texture เสริม, เสียง หรือสคริปต์ของม็อดต้นฉบับแต่อย่างใด
 [/list]

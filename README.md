@@ -52,13 +52,34 @@
 ```powershell
 .\w3strings.cmd release --fallback-en
 ```
-- อ่านค่าจาก [mod_meta.json](nexus/mod_meta.json) → ตรวจสอบ Tag/Placeholder → แพ็กและตรวจสอบ Round-Trip อัตโนมัติ → สร้างไฟล์ `.zip` ใน `release/` (โครงสร้าง `mods/mod0000_GwentRemake_Thai/content/en.w3strings` รองรับทั้ง **Vortex**, **TW3MM**, และ **Manual**) พร้อมไฟล์ `.manifest.json` ที่มี SHA-256 และตารางความคืบหน้า BBCode
+- อ่านค่าจาก [mod_meta.json](nexus/mod_meta.json) → ตรวจสอบ Tag/Placeholder → แพ็ก `en.w3strings` และหากมี `blob0.bundle` + `metadata.store` ใน `dist\mod0000_GwentRemake_Thai\content\` จะแพ็กรวมทั้งหมดลงไฟล์ `.zip` (โครงสร้าง `mods/mod0000_GwentRemake_Thai/content/` รองรับทั้ง **Vortex**, **TW3MM**, และ **Manual**) พร้อมไฟล์ `.manifest.json` ที่มี SHA-256 และตารางความคืบหน้า BBCode
+
+---
+
+## แพตช์ฟอนต์ภาษาไทยสำหรับ Gwent Remake (`tools/gwent_font_patch`)
+
+เนื่องจากไฟล์ UI ของ Gwent Remake (`deck_builder.redswf`, `gwint_game.redswf`) เดิมฝังฟอนต์ที่ไม่มีตัวอักษรไทยไว้ในไฟล์เอง เครื่องมือ `gwent-font-patch` จึงทำหน้าที่เชื่อม TextField และ ActionScript (`DoABC`) ของทั้ง 2 ไฟล์เข้ากับฟอนต์กลางของเกม (`gfxfontlib.swf` → `$NormalFont`, `$BoldFont`, `$ItalicFont` จาก `fonts_en.redswf`) โดยคง `Untitled1` (ตัวเลขพลังการ์ด) ไว้เหมือนเดิม และไม่แพ็ก `fonts_en.redswf` ซ้ำ:
+- เปลี่ยนฟอนต์ใน **ThaiW3Setup** หรือใช้ม็อดฟอนต์ไทยเจ้าใด ฟอนต์ในหน้า Gwent Remake จะเปลี่ยนตามอัตโนมัติโดยไม่ชนกัน
+
+```powershell
+cd tools/gwent_font_patch
+cargo build --release --bin gwent-font-patch --bin verify_patch
+
+# สร้าง blob0.bundle + metadata.store ลงโฟลเดอร์เดียวกับ en.w3strings
+.\target\release\gwent-font-patch.exe `
+  --source-bundle "..\mods\modgwent-remake\content\blob0.bundle" `
+  --out-dir "..\..\dist\mod0000_GwentRemake_Thai\content" `
+  --game-dir "C:\Program Files (x86)\Steam\steamapps\common\The Witcher 3"
+
+# ตรวจสอบโครงสร้าง CR2W / CRC / font bindings
+.\target\release\verify_patch.exe "..\..\dist\mod0000_GwentRemake_Thai\content\blob0.bundle"
+```
 
 ---
 
 ## โครงสร้างโปรเจกต์
 
-- `tools/` — เครื่องมือ CLI (`w3strings_cli.py`, `codec.py`, `categorizer.py`, `validator.py`, `packager.py`)
+- `tools/` — เครื่องมือ CLI (`w3strings_cli.py`, `codec.py`, `categorizer.py`, `validator.py`, `packager.py`) และ Rust tool (`tools/gwent_font_patch/`) สำหรับแพตช์ฟอนต์หน้า UI ของ Gwent Remake ให้เชื่อมกับ `gfxfontlib.swf` กลางของเกม
 - `extracted/` — ข้อความที่แกะออกมาจาก `en.w3strings` ต้นฉบับ (`all_strings.json`, `sheets/*.csv`)
 - `translations/` — โฟลเดอร์สำหรับวางไฟล์ `.csv` ที่ดาวน์โหลดมาจาก Google Sheet
 - `nexus/` — ไฟล์เตรียมเผยแพร่ขึ้น Nexus Mods:

@@ -11,6 +11,9 @@ bin/
 dist/
 release/
 
+# Rust build outputs
+target/
+
 # Temporary Google Sheets upload batches
 extracted/gsheets_batches/
 
