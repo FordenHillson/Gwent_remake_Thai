@@ -1,0 +1,132 @@
+{
+  "batch_info": {
+    "tab": "1_Keywords",
+    "batch_number": 12,
+    "total_batches": 13,
+    "count": 10,
+    "string_id_range": [
+      10003815,
+      10003824
+    ]
+  },
+  "instructions_for_ai": [
+    "Translate each item's `en_text` into natural Thai for Gwent (The Witcher 3 card game) and fill in `th_text`.",
+    "DO NOT modify `string_id`, `sub_type`, `context`, or `en_text`.",
+    "KEEP placeholders like {Damage}, {Boost}, {0} verbatim (case-sensitive).",
+    "KEEP <keyword>...</keyword> and <br> tags intact; translate only the text inside <keyword>...</keyword>.",
+    "Keep terminology consistent with `glossary_reference` and across Keyword Name / Keyword Desc pairs in this batch.",
+    "If `en_text` is a Russian leftover (e.g. 'Пролог' = Prologue, 'Сценарий' = Scenario), translate its meaning into Thai and add a brief note in `notes`.",
+    "Return ONLY valid JSON keeping the same structure (at minimum `items` with `string_id`, filled `th_text`, and optional `notes`)."
+  ],
+  "glossary_reference": {
+    "Adrenaline": "อะดรีนาลิน",
+    "Ambush": "ซุ่มโจมตี",
+    "Armor": "เกราะ",
+    "Assimilate": "กลืนกิน",
+    "Banish": "เนรเทศ",
+    "Barricade": "เครื่องกีดขวาง",
+    "Berserk": "บ้าคลั่ง",
+    "Bleeding": "เลือดไหล",
+    "Blood Moon": "จันทราโลหิต",
+    "Bloodthirst": "กระหายเลือด",
+    "Bonded": "ผูกสัมพันธ์",
+    "Cataclysm": "มหันตภัย",
+    "Charge": "สะสมพลัง",
+    "Clash": "ปะทะ",
+    "Coin": "เหรียญ",
+    "Conspiracy": "แผนสมคบคิด",
+    "Consume": "กลืนกิน"
+  },
+  "items": [
+    {
+      "string_id": 10003815,
+      "sub_type": "Keyword Desc",
+      "context": "Summon",
+      "en_text": "Move the target unit from the specified location to the battlefield.",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003816,
+      "sub_type": "Keyword Name",
+      "context": "gwr_keyword_symbiosis",
+      "en_text": "Symbiosis",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003817,
+      "sub_type": "Keyword Desc",
+      "context": "Symbiosis",
+      "en_text": "Whenever you play a Nature card, Spawn a Wandering Treant on a random allied row and set its power equal to number of Symbioses you control.",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003818,
+      "sub_type": "Keyword Name",
+      "context": "gwr_keyword_thrive",
+      "en_text": "Thrive",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003819,
+      "sub_type": "Keyword Desc",
+      "context": "Thrive",
+      "en_text": "Boost this unit by 1 or the specified amount whenever you play a unit with higher power.",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003820,
+      "sub_type": "Keyword Name",
+      "context": "gwr_keyword_timer",
+      "en_text": "Timer",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003821,
+      "sub_type": "Keyword Desc",
+      "context": "Timer",
+      "en_text": "Before the end of your turn, lower the number by 1. When the number reaches 0, trigger the ability.",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003822,
+      "sub_type": "Keyword Name",
+      "context": "gwr_keyword_veil",
+      "en_text": "Veil",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003823,
+      "sub_type": "Keyword Desc",
+      "context": "Veil",
+      "en_text": "Status that prevents unit from gaining other statuses.",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003824,
+      "sub_type": "Keyword Name",
+      "context": "gwr_keyword_veteran",
+      "en_text": "Veteran",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    }
+  ]
+}

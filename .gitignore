@@ -1,0 +1,23 @@
+# Original mod binaries & archives (never commit)
+*.zip
+mods/
+bin/
+*.bundle
+*.cache
+*.rsblob
+*.w3strings
+
+# Build & Nexus release outputs
+dist/
+release/
+
+# Temporary Google Sheets upload batches
+extracted/gsheets_batches/
+
+# Python / IDE / OS
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db
+.vscode/

@@ -1,0 +1,132 @@
+{
+  "batch_info": {
+    "tab": "1_Keywords",
+    "batch_number": 7,
+    "total_batches": 13,
+    "count": 10,
+    "string_id_range": [
+      10003765,
+      10003774
+    ]
+  },
+  "instructions_for_ai": [
+    "Translate each item's `en_text` into natural Thai for Gwent (The Witcher 3 card game) and fill in `th_text`.",
+    "DO NOT modify `string_id`, `sub_type`, `context`, or `en_text`.",
+    "KEEP placeholders like {Damage}, {Boost}, {0} verbatim (case-sensitive).",
+    "KEEP <keyword>...</keyword> and <br> tags intact; translate only the text inside <keyword>...</keyword>.",
+    "Keep terminology consistent with `glossary_reference` and across Keyword Name / Keyword Desc pairs in this batch.",
+    "If `en_text` is a Russian leftover (e.g. 'Пролог' = Prologue, 'Сценарий' = Scenario), translate its meaning into Thai and add a brief note in `notes`.",
+    "Return ONLY valid JSON keeping the same structure (at minimum `items` with `string_id`, filled `th_text`, and optional `notes`)."
+  ],
+  "glossary_reference": {
+    "Adrenaline": "อะดรีนาลิน",
+    "Ambush": "ซุ่มโจมตี",
+    "Armor": "เกราะ",
+    "Assimilate": "กลืนกิน",
+    "Banish": "เนรเทศ",
+    "Barricade": "เครื่องกีดขวาง",
+    "Berserk": "บ้าคลั่ง",
+    "Bleeding": "เลือดไหล",
+    "Blood Moon": "จันทราโลหิต",
+    "Bloodthirst": "กระหายเลือด",
+    "Bonded": "ผูกสัมพันธ์",
+    "Cataclysm": "มหันตภัย",
+    "Charge": "สะสมพลัง",
+    "Clash": "ปะทะ",
+    "Coin": "เหรียญ",
+    "Conspiracy": "แผนสมคบคิด",
+    "Consume": "กลืนกิน"
+  },
+  "items": [
+    {
+      "string_id": 10003765,
+      "sub_type": "Keyword Desc",
+      "context": "Inspired",
+      "en_text": "Ability condition requiring this unit's current power to be higher than base power.",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003766,
+      "sub_type": "Keyword Name",
+      "context": "gwr_keyword_lineage",
+      "en_text": "Lineage",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003767,
+      "sub_type": "Keyword Desc",
+      "context": "Lineage",
+      "en_text": "At the start of the game, boost self by the number of Dragons in your starting deck.",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003768,
+      "sub_type": "Keyword Name",
+      "context": "gwr_keyword_lock",
+      "en_text": "Lock",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003769,
+      "sub_type": "Keyword Desc",
+      "context": "Lock",
+      "en_text": "A unit with this status has its abilities disabled. Statuses are not affected.",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003770,
+      "sub_type": "Keyword Name",
+      "context": "gwr_keyword_melee",
+      "en_text": "Melee",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003771,
+      "sub_type": "Keyword Desc",
+      "context": "Melee",
+      "en_text": "Ability condition requiring the card to be played, or placed, on the Melee row.",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003772,
+      "sub_type": "Keyword Name",
+      "context": "gwr_keyword_might",
+      "en_text": "Might",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003773,
+      "sub_type": "Keyword Desc",
+      "context": "Might",
+      "en_text": "Ability condition requiring a unit with 10 or more power on each of your rows.",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003774,
+      "sub_type": "Keyword Name",
+      "context": "gwr_keyword_order",
+      "en_text": "Order",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    }
+  ]
+}

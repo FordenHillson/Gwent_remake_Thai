@@ -1,0 +1,132 @@
+{
+  "batch_info": {
+    "tab": "1_Keywords",
+    "batch_number": 2,
+    "total_batches": 13,
+    "count": 10,
+    "string_id_range": [
+      10003715,
+      10003724
+    ]
+  },
+  "instructions_for_ai": [
+    "Translate each item's `en_text` into natural Thai for Gwent (The Witcher 3 card game) and fill in `th_text`.",
+    "DO NOT modify `string_id`, `sub_type`, `context`, or `en_text`.",
+    "KEEP placeholders like {Damage}, {Boost}, {0} verbatim (case-sensitive).",
+    "KEEP <keyword>...</keyword> and <br> tags intact; translate only the text inside <keyword>...</keyword>.",
+    "Keep terminology consistent with `glossary_reference` and across Keyword Name / Keyword Desc pairs in this batch.",
+    "If `en_text` is a Russian leftover (e.g. 'Пролог' = Prologue, 'Сценарий' = Scenario), translate its meaning into Thai and add a brief note in `notes`.",
+    "Return ONLY valid JSON keeping the same structure (at minimum `items` with `string_id`, filled `th_text`, and optional `notes`)."
+  ],
+  "glossary_reference": {
+    "Adrenaline": "อะดรีนาลิน",
+    "Ambush": "ซุ่มโจมตี",
+    "Armor": "เกราะ",
+    "Assimilate": "กลืนกิน",
+    "Banish": "เนรเทศ",
+    "Barricade": "เครื่องกีดขวาง",
+    "Berserk": "บ้าคลั่ง",
+    "Bleeding": "เลือดไหล",
+    "Blood Moon": "จันทราโลหิต",
+    "Bloodthirst": "กระหายเลือด",
+    "Bonded": "ผูกสัมพันธ์",
+    "Cataclysm": "มหันตภัย",
+    "Charge": "สะสมพลัง",
+    "Clash": "ปะทะ",
+    "Coin": "เหรียญ",
+    "Conspiracy": "แผนสมคบคิด",
+    "Consume": "กลืนกิน"
+  },
+  "items": [
+    {
+      "string_id": 10003715,
+      "sub_type": "Keyword Desc",
+      "context": "Deathblow",
+      "en_text": "Ability condition requiring the target unit to be destroyed by this card.",
+      "th_text": "เงื่อนไขความสามารถที่กำหนดให้ยูนิตเป้าหมายต้องถูกทำลายโดยการ์ดใบนี้",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003716,
+      "sub_type": "Keyword Name",
+      "context": "gwr_keyword_deathwish",
+      "en_text": "Deathwish",
+      "th_text": "ปณิธานแห่งความตาย",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003717,
+      "sub_type": "Keyword Desc",
+      "context": "Deathwish",
+      "en_text": "Ability condition requiring this unit to be destroyed.",
+      "th_text": "เงื่อนไขความสามารถที่กำหนดให้ยูนิตนี้ต้องถูกทำลาย",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003718,
+      "sub_type": "Keyword Name",
+      "context": "gwr_keyword_defender",
+      "en_text": "Defender",
+      "th_text": "ผู้พิทักษ์",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003719,
+      "sub_type": "Keyword Desc",
+      "context": "Defender",
+      "en_text": "When there is a unit with this status on a row, other units on the same row cannot be targeted by the opponent.",
+      "th_text": "เมื่อมียูนิตที่มีสถานะนี้อยู่บนแถว ยูนิตอื่น ๆ ในแถวเดียวกันจะไม่สามารถตกเป็นเป้าหมายของฝ่ายตรงข้ามได้",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003720,
+      "sub_type": "Keyword Name",
+      "context": "gwr_keyword_deploy",
+      "en_text": "Deploy",
+      "th_text": "เมื่อปรากฏตัว",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003721,
+      "sub_type": "Keyword Desc",
+      "context": "Deploy",
+      "en_text": "Ability condition requiring the card to be played. Spawning or Summoning a card don't count as playing it.",
+      "th_text": "เงื่อนไขความสามารถที่กำหนดให้ต้องเล่นการ์ดใบนั้น การสร้างหรืออัญเชิญการ์ดจะไม่นับว่าเป็นการเล่นการ์ด",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003722,
+      "sub_type": "Keyword Name",
+      "context": "gwr_keyword_devotion",
+      "en_text": "Devotion",
+      "th_text": "ศรัทธา",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003723,
+      "sub_type": "Keyword Desc",
+      "context": "Devotion",
+      "en_text": "Ability condition requiring your starting deck to not include Neutral cards.",
+      "th_text": "เงื่อนไขความสามารถที่กำหนดให้เด็คเริ่มต้นของคุณต้องไม่มีการ์ดฝ่ายเป็นกลาง",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003724,
+      "sub_type": "Keyword Name",
+      "context": "gwr_keyword_discard",
+      "en_text": "Discard",
+      "th_text": "ทิ้ง",
+      "tags_placeholders": "",
+      "notes": ""
+    }
+  ]
+}

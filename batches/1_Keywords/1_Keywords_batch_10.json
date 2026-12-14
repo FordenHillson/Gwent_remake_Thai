@@ -1,0 +1,132 @@
+{
+  "batch_info": {
+    "tab": "1_Keywords",
+    "batch_number": 10,
+    "total_batches": 13,
+    "count": 10,
+    "string_id_range": [
+      10003795,
+      10003804
+    ]
+  },
+  "instructions_for_ai": [
+    "Translate each item's `en_text` into natural Thai for Gwent (The Witcher 3 card game) and fill in `th_text`.",
+    "DO NOT modify `string_id`, `sub_type`, `context`, or `en_text`.",
+    "KEEP placeholders like {Damage}, {Boost}, {0} verbatim (case-sensitive).",
+    "KEEP <keyword>...</keyword> and <br> tags intact; translate only the text inside <keyword>...</keyword>.",
+    "Keep terminology consistent with `glossary_reference` and across Keyword Name / Keyword Desc pairs in this batch.",
+    "If `en_text` is a Russian leftover (e.g. 'Пролог' = Prologue, 'Сценарий' = Scenario), translate its meaning into Thai and add a brief note in `notes`.",
+    "Return ONLY valid JSON keeping the same structure (at minimum `items` with `string_id`, filled `th_text`, and optional `notes`)."
+  ],
+  "glossary_reference": {
+    "Adrenaline": "อะดรีนาลิน",
+    "Ambush": "ซุ่มโจมตี",
+    "Armor": "เกราะ",
+    "Assimilate": "กลืนกิน",
+    "Banish": "เนรเทศ",
+    "Barricade": "เครื่องกีดขวาง",
+    "Berserk": "บ้าคลั่ง",
+    "Bleeding": "เลือดไหล",
+    "Blood Moon": "จันทราโลหิต",
+    "Bloodthirst": "กระหายเลือด",
+    "Bonded": "ผูกสัมพันธ์",
+    "Cataclysm": "มหันตภัย",
+    "Charge": "สะสมพลัง",
+    "Clash": "ปะทะ",
+    "Coin": "เหรียญ",
+    "Conspiracy": "แผนสมคบคิด",
+    "Consume": "กลืนกิน"
+  },
+  "items": [
+    {
+      "string_id": 10003795,
+      "sub_type": "Keyword Name",
+      "context": "gwr_keyword_reveal",
+      "en_text": "Reveal",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003796,
+      "sub_type": "Keyword Desc",
+      "context": "Reveal",
+      "en_text": "Show the specified card to both players, then move it back into the deck.",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003797,
+      "sub_type": "Keyword Name",
+      "context": "gwr_keyword_rupture",
+      "en_text": "Rupture",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003798,
+      "sub_type": "Keyword Desc",
+      "context": "Rupture",
+      "en_text": "At the end of the owner's turn, a unit with this status receives damage equal to its base power, and this status is removed.",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003799,
+      "sub_type": "Keyword Name",
+      "context": "gwr_keyword_sabbath",
+      "en_text": "Sabbath",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003800,
+      "sub_type": "Keyword Desc",
+      "context": "Sabbath",
+      "en_text": "Ability condition requiring a total power of 25 or more points on one of your rows.",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003801,
+      "sub_type": "Keyword Name",
+      "context": "gwr_keyword_scenario",
+      "en_text": "Сценарий",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003802,
+      "sub_type": "Keyword Name",
+      "context": "gwr_keyword_seize",
+      "en_text": "Seize",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003803,
+      "sub_type": "Keyword Desc",
+      "context": "Seize",
+      "en_text": "Move an enemy unit to the opposite row and give it Spying. If it already had Spying, remove Spying instead.",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003804,
+      "sub_type": "Keyword Name",
+      "context": "gwr_keyword_shield",
+      "en_text": "Shield",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    }
+  ]
+}

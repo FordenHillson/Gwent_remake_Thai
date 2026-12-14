@@ -1,0 +1,132 @@
+{
+  "batch_info": {
+    "tab": "1_Keywords",
+    "batch_number": 8,
+    "total_batches": 13,
+    "count": 10,
+    "string_id_range": [
+      10003775,
+      10003784
+    ]
+  },
+  "instructions_for_ai": [
+    "Translate each item's `en_text` into natural Thai for Gwent (The Witcher 3 card game) and fill in `th_text`.",
+    "DO NOT modify `string_id`, `sub_type`, `context`, or `en_text`.",
+    "KEEP placeholders like {Damage}, {Boost}, {0} verbatim (case-sensitive).",
+    "KEEP <keyword>...</keyword> and <br> tags intact; translate only the text inside <keyword>...</keyword>.",
+    "Keep terminology consistent with `glossary_reference` and across Keyword Name / Keyword Desc pairs in this batch.",
+    "If `en_text` is a Russian leftover (e.g. 'Пролог' = Prologue, 'Сценарий' = Scenario), translate its meaning into Thai and add a brief note in `notes`.",
+    "Return ONLY valid JSON keeping the same structure (at minimum `items` with `string_id`, filled `th_text`, and optional `notes`)."
+  ],
+  "glossary_reference": {
+    "Adrenaline": "อะดรีนาลิน",
+    "Ambush": "ซุ่มโจมตี",
+    "Armor": "เกราะ",
+    "Assimilate": "กลืนกิน",
+    "Banish": "เนรเทศ",
+    "Barricade": "เครื่องกีดขวาง",
+    "Berserk": "บ้าคลั่ง",
+    "Bleeding": "เลือดไหล",
+    "Blood Moon": "จันทราโลหิต",
+    "Bloodthirst": "กระหายเลือด",
+    "Bonded": "ผูกสัมพันธ์",
+    "Cataclysm": "มหันตภัย",
+    "Charge": "สะสมพลัง",
+    "Clash": "ปะทะ",
+    "Coin": "เหรียญ",
+    "Conspiracy": "แผนสมคบคิด",
+    "Consume": "กลืนกิน"
+  },
+  "items": [
+    {
+      "string_id": 10003775,
+      "sub_type": "Keyword Desc",
+      "context": "Order",
+      "en_text": "Manually activated ability. Order abilities cannot be used on the same turn as the card appears on the battlefield.",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003776,
+      "sub_type": "Keyword Name",
+      "context": "gwr_keyword_patience",
+      "en_text": "Patience",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003777,
+      "sub_type": "Keyword Desc",
+      "context": "Patience",
+      "en_text": "At the end of your turn, if Order is not used, increase the card's specified value by 1 for the rest of the game.",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003778,
+      "sub_type": "Keyword Name",
+      "context": "gwr_keyword_poison",
+      "en_text": "Poison",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003779,
+      "sub_type": "Keyword Desc",
+      "context": "Poison",
+      "en_text": "When a unit with this status receives it a second time, it is destroyed.",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003780,
+      "sub_type": "Keyword Name",
+      "context": "gwr_keyword_predator",
+      "en_text": "Predator",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003781,
+      "sub_type": "Keyword Desc",
+      "context": "Predator",
+      "en_text": "Ability condition requiring a target unit with lower power than own.",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003782,
+      "sub_type": "Keyword Name",
+      "context": "Keyword",
+      "en_text": "Пролог",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003783,
+      "sub_type": "Keyword Name",
+      "context": "gwr_keyword_purify",
+      "en_text": "Purify",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003784,
+      "sub_type": "Keyword Desc",
+      "context": "Purify",
+      "en_text": "Remove all statuses from the target unit.",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    }
+  ]
+}

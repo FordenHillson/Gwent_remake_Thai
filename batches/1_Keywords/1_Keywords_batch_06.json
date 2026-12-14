@@ -1,0 +1,132 @@
+{
+  "batch_info": {
+    "tab": "1_Keywords",
+    "batch_number": 6,
+    "total_batches": 13,
+    "count": 10,
+    "string_id_range": [
+      10003755,
+      10003764
+    ]
+  },
+  "instructions_for_ai": [
+    "Translate each item's `en_text` into natural Thai for Gwent (The Witcher 3 card game) and fill in `th_text`.",
+    "DO NOT modify `string_id`, `sub_type`, `context`, or `en_text`.",
+    "KEEP placeholders like {Damage}, {Boost}, {0} verbatim (case-sensitive).",
+    "KEEP <keyword>...</keyword> and <br> tags intact; translate only the text inside <keyword>...</keyword>.",
+    "Keep terminology consistent with `glossary_reference` and across Keyword Name / Keyword Desc pairs in this batch.",
+    "If `en_text` is a Russian leftover (e.g. 'Пролог' = Prologue, 'Сценарий' = Scenario), translate its meaning into Thai and add a brief note in `notes`.",
+    "Return ONLY valid JSON keeping the same structure (at minimum `items` with `string_id`, filled `th_text`, and optional `notes`)."
+  ],
+  "glossary_reference": {
+    "Adrenaline": "อะดรีนาลิน",
+    "Ambush": "ซุ่มโจมตี",
+    "Armor": "เกราะ",
+    "Assimilate": "กลืนกิน",
+    "Banish": "เนรเทศ",
+    "Barricade": "เครื่องกีดขวาง",
+    "Berserk": "บ้าคลั่ง",
+    "Bleeding": "เลือดไหล",
+    "Blood Moon": "จันทราโลหิต",
+    "Bloodthirst": "กระหายเลือด",
+    "Bonded": "ผูกสัมพันธ์",
+    "Cataclysm": "มหันตภัย",
+    "Charge": "สะสมพลัง",
+    "Clash": "ปะทะ",
+    "Coin": "เหรียญ",
+    "Conspiracy": "แผนสมคบคิด",
+    "Consume": "กลืนกิน"
+  },
+  "items": [
+    {
+      "string_id": 10003755,
+      "sub_type": "Keyword Desc",
+      "context": "Heal",
+      "en_text": "If a unit's current power is lower than its base power, restore it either fully to base power, or by the amount specified. Healing does not count as boosting.",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003756,
+      "sub_type": "Keyword Name",
+      "context": "Keyword",
+      "en_text": "Immunity",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003757,
+      "sub_type": "Keyword Desc",
+      "context": "Immunity",
+      "en_text": "A card with this status cannot be manually targeted while on the battlefield.",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003758,
+      "sub_type": "Keyword Name",
+      "context": "gwr_keyword_immunity",
+      "en_text": "Immunity",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003759,
+      "sub_type": "Keyword Desc",
+      "context": "Immunity",
+      "en_text": "A card with this status cannot be manually targeted while on the battlefield.",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003760,
+      "sub_type": "Keyword Name",
+      "context": "gwr_keyword_infused",
+      "en_text": "Infused",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003761,
+      "sub_type": "Keyword Desc",
+      "context": "Infused",
+      "en_text": "Status that adds effects or categories to a card. Removing the status also removes all added effects and categories. Lock disables Infused abilities.",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003762,
+      "sub_type": "Keyword Name",
+      "context": "gwr_keyword_initiative",
+      "en_text": "Initiative",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003763,
+      "sub_type": "Keyword Desc",
+      "context": "Initiative",
+      "en_text": "Ability condition requiring no Order or Fee abilities to have been previously used this turn.",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003764,
+      "sub_type": "Keyword Name",
+      "context": "gwr_keyword_inspired",
+      "en_text": "Inspired",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    }
+  ]
+}

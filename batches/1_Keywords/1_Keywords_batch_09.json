@@ -1,0 +1,132 @@
+{
+  "batch_info": {
+    "tab": "1_Keywords",
+    "batch_number": 9,
+    "total_batches": 13,
+    "count": 10,
+    "string_id_range": [
+      10003785,
+      10003794
+    ]
+  },
+  "instructions_for_ai": [
+    "Translate each item's `en_text` into natural Thai for Gwent (The Witcher 3 card game) and fill in `th_text`.",
+    "DO NOT modify `string_id`, `sub_type`, `context`, or `en_text`.",
+    "KEEP placeholders like {Damage}, {Boost}, {0} verbatim (case-sensitive).",
+    "KEEP <keyword>...</keyword> and <br> tags intact; translate only the text inside <keyword>...</keyword>.",
+    "Keep terminology consistent with `glossary_reference` and across Keyword Name / Keyword Desc pairs in this batch.",
+    "If `en_text` is a Russian leftover (e.g. 'Пролог' = Prologue, 'Сценарий' = Scenario), translate its meaning into Thai and add a brief note in `notes`.",
+    "Return ONLY valid JSON keeping the same structure (at minimum `items` with `string_id`, filled `th_text`, and optional `notes`)."
+  ],
+  "glossary_reference": {
+    "Adrenaline": "อะดรีนาลิน",
+    "Ambush": "ซุ่มโจมตี",
+    "Armor": "เกราะ",
+    "Assimilate": "กลืนกิน",
+    "Banish": "เนรเทศ",
+    "Barricade": "เครื่องกีดขวาง",
+    "Berserk": "บ้าคลั่ง",
+    "Bleeding": "เลือดไหล",
+    "Blood Moon": "จันทราโลหิต",
+    "Bloodthirst": "กระหายเลือด",
+    "Bonded": "ผูกสัมพันธ์",
+    "Cataclysm": "มหันตภัย",
+    "Charge": "สะสมพลัง",
+    "Clash": "ปะทะ",
+    "Coin": "เหรียญ",
+    "Conspiracy": "แผนสมคบคิด",
+    "Consume": "กลืนกิน"
+  },
+  "items": [
+    {
+      "string_id": 10003785,
+      "sub_type": "Keyword Name",
+      "context": "gwr_keyword_rain",
+      "en_text": "Rain",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003786,
+      "sub_type": "Keyword Desc",
+      "context": "Rain",
+      "en_text": "At the start of the owner's turn, damage 2 random units on this row by 1.",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003787,
+      "sub_type": "Keyword Name",
+      "context": "gwr_keyword_ranged",
+      "en_text": "Ranged",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003788,
+      "sub_type": "Keyword Desc",
+      "context": "Ranged",
+      "en_text": "Ability condition requiring the card to be played, or placed, on the Ranged row.",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003789,
+      "sub_type": "Keyword Name",
+      "context": "gwr_keyword_resilience",
+      "en_text": "Resilience",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003790,
+      "sub_type": "Keyword Desc",
+      "context": "Resilience",
+      "en_text": "A card with this status remains on the battlefield during round transition. This status, together with any boost and Armor, are removed at the start of the following round.",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003791,
+      "sub_type": "Keyword Name",
+      "context": "Keyword",
+      "en_text": "Resilience",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003792,
+      "sub_type": "Keyword Desc",
+      "context": "Resilience",
+      "en_text": "A card with this status remains on the battlefield during round transition. This status, together with any boost and Armor, are removed at the start of the following round.",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003793,
+      "sub_type": "Keyword Name",
+      "context": "gwr_keyword_resupply",
+      "en_text": "Resupply",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003794,
+      "sub_type": "Keyword Desc",
+      "context": "Resupply",
+      "en_text": "Whenever you play a Warfare card, reduce this card's Cooldown by 1.",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": ""
+    }
+  ]
+}

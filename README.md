@@ -1,0 +1,95 @@
+# Gwent Remake (The Witcher 3 Next-Gen) — Thai Translation Toolkit
+
+เครื่องมือ CLI สำหรับแกะ ตรวจสอบ และแพ็กไฟล์ข้อความ `.w3strings` (v164 UTF-8) ของม็อด **Gwent Remake v0.1.2** พร้อมจัดหมวดหมู่ลง **Google Sheet** เพื่อแปลเป็นภาษาไทย
+
+## ลิงก์ Google Sheet สำหรับแปลภาษา
+
+- **Google Sheet**: https://docs.google.com/spreadsheets/d/1cblcYSLd6hcA_YTY4ikoycM_BThh9trTEuzDKm2acx4/edit
+- **จำนวนข้อความทั้งหมด**: **3,983 รายการ** แบ่งเป็น 8 แท็บ:
+  1. `Overview` — Dashboard สรุปความคืบหน้าอัตโนมัติ + กฎการแปล Tag/Placeholder
+  2. `1_Keywords` (159) — ชื่อและคำอธิบาย Keyword (แนะนำให้แปลแท็บนี้ก่อนเพื่อยึดคำศัพท์กลาง)
+  3. `2_Categories_Factions` (81) — Row Effects, Card Categories/Tags, Factions & Lore
+  4. `3_UI_Settings` (153) — UI ในเกม, Deck Builder, ตัวกรอง, แบนเนอร์, หน้า Settings, Starter Decks
+  5. `4_Status_Effects` (16) — คำอธิบายสถานะพิเศษ / Infused
+  6. `5_Card_Names` (1,193) — ชื่อการ์ดทั้งหมด
+  7. `6_Card_Abilities` (1,193) — ความสามารถการ์ด (มีคอลัมน์ `Context / Card Name` และ `Tags / Placeholders` แสดงกำกับ)
+  8. `7_Card_Lore` (1,188) — บทพูดและคำโปรยเนื้อเรื่องของการ์ด
+
+---
+
+## คำสั่ง CLI (`w3strings.cmd` / `tools/w3strings_cli.py`)
+
+ใช้งานผ่าน PowerShell จากโฟลเดอร์หลักของโปรเจกต์ (ใช้ Python 3 มาตรฐาน ไม่ต้องติดตั้ง library เพิ่ม):
+
+### 1. แกะข้อความจาก `.w3strings`
+```powershell
+.\w3strings.cmd extract mods\modgwent-remake\content\en.w3strings --out-dir extracted
+```
+- สร้าง `extracted/all_strings.json`, `extracted/all_strings.csv` และไฟล์ CSV แยกตามแท็บใน `extracted/sheets/`
+
+### 2. ดูสรุปจำนวนข้อความ / ความคืบหน้า
+```powershell
+.\w3strings.cmd stats extracted\all_strings.json
+# หรือดูความคืบหน้าจากโฟลเดอร์ CSV ที่ดาวน์โหลดมาจาก Google Sheet:
+.\w3strings.cmd stats translations\
+```
+
+### 3. ตรวจสอบความถูกต้องของ Tag และ Placeholder
+```powershell
+.\w3strings.cmd validate --source extracted\all_strings.json --translated translations\
+```
+- ตรวจ `{Placeholder}` (เช่น `{Damage}`, `{Boost}`, `{0}`) ว่าครบและสะกดตรง case
+- ตรวจ `<keyword>...</keyword>` ว่าเปิด-ปิดครบและจำนวนตรงกับต้นฉบับ
+- แจ้งเตือนหากจำนวน `<br>` ต่างจากต้นฉบับ
+
+### 4. แพ็กคำแปลภาษาไทยกลับเป็น `en.w3strings` (v164 UTF-8)
+```powershell
+.\w3strings.cmd pack --source extracted\all_strings.json --translated translations\ --out dist\mod0000_GwentRemake_Thai\content\en.w3strings --fallback-en
+```
+- `--fallback-en` จะใช้ข้อความภาษาอังกฤษต้นฉบับสำหรับแถวที่ยังไม่ได้แปล (สามารถทดลองเปิดเล่นในเกมได้ทันทีแม้ยังแปลไม่ครบ 100%)
+
+### 5. สร้างแพ็กเกจ `.zip` สำหรับอัปโหลดขึ้น Nexus Mods
+```powershell
+.\w3strings.cmd release --fallback-en
+```
+- อ่านค่าจาก [mod_meta.json](nexus/mod_meta.json) → ตรวจสอบ Tag/Placeholder → แพ็กและตรวจสอบ Round-Trip อัตโนมัติ → สร้างไฟล์ `.zip` ใน `release/` (โครงสร้าง `mods/mod0000_GwentRemake_Thai/content/en.w3strings` รองรับทั้ง **Vortex**, **TW3MM**, และ **Manual**) พร้อมไฟล์ `.manifest.json` ที่มี SHA-256 และตารางความคืบหน้า BBCode
+
+---
+
+## โครงสร้างโปรเจกต์
+
+- `tools/` — เครื่องมือ CLI (`w3strings_cli.py`, `codec.py`, `categorizer.py`, `validator.py`, `packager.py`)
+- `extracted/` — ข้อความที่แกะออกมาจาก `en.w3strings` ต้นฉบับ (`all_strings.json`, `sheets/*.csv`)
+- `translations/` — โฟลเดอร์สำหรับวางไฟล์ `.csv` ที่ดาวน์โหลดมาจาก Google Sheet
+- `nexus/` — ไฟล์เตรียมเผยแพร่ขึ้น Nexus Mods:
+  - [mod_meta.json](nexus/mod_meta.json) — ข้อมูลเวอร์ชัน, ชื่อม็อด, ชื่อโฟลเดอร์, Nexus Mod ID ต้นฉบับ
+  - [DESCRIPTION.bbcode](nexus/DESCRIPTION.bbcode) — คำอธิบายหน้าม็อดภาษาไทย+อังกฤษแบบ BBCode พร้อมวางบน Nexus
+  - [CHANGELOG.md](nexus/CHANGELOG.md) — บันทึกการเปลี่ยนแปลงแต่ละเวอร์ชัน
+  - [PERMISSIONS_CHECKLIST.md](nexus/PERMISSIONS_CHECKLIST.md) — เช็กลิสต์ก่อนกด Publish บน Nexus Mods
+  - `images/` — โฟลเดอร์เก็บรูปปก/ภาพตัวอย่าง (ดูรายการใน `nexus/images/README.md`)
+- `dist/` & `release/` — ผลลัพธ์ไฟล์ม็อดและ `.zip` สำหรับอัปโหลด (ไม่ถูก commit ขึ้น Git)
+
+---
+
+## ขั้นตอนนำไฟล์แปลจาก Google Sheet ไปทดสอบ / เผยแพร่
+
+1. ดาวน์โหลดแต่ละแท็บ (`1_Keywords` ถึง `7_Card_Lore`) จาก Google Sheet เป็น `.csv` (File → Download → Comma-separated values) เก็บไว้ในโฟลเดอร์ `translations/` *(หรือสั่งให้ผู้ช่วย AI ดึงจาก Google Sheet แล้วรัน `release` ให้โดยตรงก็ได้)*
+2. รัน `.\w3strings.cmd validate --source extracted\all_strings.json --translated translations\` และ `.\w3strings.cmd release --fallback-en`
+3. คัดลอกโฟลเดอร์ `dist\mod0000_GwentRemake_Thai` ไปวางใน `<โฟลเดอร์เกม The Witcher 3>\mods\` (ใช้ร่วมกับม็อดฟอนต์ภาษาไทยของเกม เพื่อให้แสดงผลสระและวรรณยุกต์ภาษาไทยได้ถูกต้อง) หรือนำ `.zip` ใน `release/` ไปอัปโหลดขึ้น Nexus Mods ตาม [PERMISSIONS_CHECKLIST.md](nexus/PERMISSIONS_CHECKLIST.md)
+
+---
+
+## กฎสำคัญเวลาแปลใน Google Sheet
+
+- **ห้ามแก้คอลัมน์ A (`String ID`)** — ใช้จับคู่ตอนแพ็กกลับเข้าเกม
+- **ห้ามแปลหรือลบ `{...}`** เช่น `{Damage}`, `{Boost}`, `{MaxTargets}`, `{0}`
+- **คง `<keyword>...</keyword>` ไว้เสมอ** — แปลเฉพาะคำข้างในแท็กให้ตรงกับแท็บ `1_Keywords`
+- **คง `<br>` ไว้** สำหรับการขึ้นบรรทัดใหม่
+
+---
+
+## ทดสอบชุดทดสอบอัตโนมัติ
+
+```powershell
+python -m unittest discover -s tests -v
+```

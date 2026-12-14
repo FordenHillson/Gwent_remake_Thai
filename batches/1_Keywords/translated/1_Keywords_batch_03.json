@@ -1,0 +1,132 @@
+{
+  "batch_info": {
+    "tab": "1_Keywords",
+    "batch_number": 3,
+    "total_batches": 13,
+    "count": 10,
+    "string_id_range": [
+      10003725,
+      10003734
+    ]
+  },
+  "instructions_for_ai": [
+    "Translate each item's `en_text` into natural Thai for Gwent (The Witcher 3 card game) and fill in `th_text`.",
+    "DO NOT modify `string_id`, `sub_type`, `context`, or `en_text`.",
+    "KEEP placeholders like {Damage}, {Boost}, {0} verbatim (case-sensitive).",
+    "KEEP <keyword>...</keyword> and <br> tags intact; translate only the text inside <keyword>...</keyword>.",
+    "Keep terminology consistent with `glossary_reference` and across Keyword Name / Keyword Desc pairs in this batch.",
+    "If `en_text` is a Russian leftover (e.g. 'Пролог' = Prologue, 'Сценарий' = Scenario), translate its meaning into Thai and add a brief note in `notes`.",
+    "Return ONLY valid JSON keeping the same structure (at minimum `items` with `string_id`, filled `th_text`, and optional `notes`)."
+  ],
+  "glossary_reference": {
+    "Adrenaline": "อะดรีนาลิน",
+    "Ambush": "ซุ่มโจมตี",
+    "Armor": "เกราะ",
+    "Assimilate": "กลืนกิน",
+    "Banish": "เนรเทศ",
+    "Barricade": "เครื่องกีดขวาง",
+    "Berserk": "บ้าคลั่ง",
+    "Bleeding": "เลือดไหล",
+    "Blood Moon": "จันทราโลหิต",
+    "Bloodthirst": "กระหายเลือด",
+    "Bonded": "ผูกสัมพันธ์",
+    "Cataclysm": "มหันตภัย",
+    "Charge": "สะสมพลัง",
+    "Clash": "ปะทะ",
+    "Coin": "เหรียญ",
+    "Conspiracy": "แผนสมคบคิด",
+    "Consume": "กลืนกิน"
+  },
+  "items": [
+    {
+      "string_id": 10003725,
+      "sub_type": "Keyword Desc",
+      "context": "Discard",
+      "en_text": "Select a card to move from your hand to your graveyard. Discard abilities are not triggered when playing a card manually from your hand to your graveyard.",
+      "th_text": "เลือกการ์ดหนึ่งใบเพื่อย้ายจากมือของคุณไปยังสุสาน ความสามารถทิ้งการ์ดจะไม่ทำงานเมื่อคุณนำการ์ดจากมือไปยังสุสานด้วยตนเอง",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003726,
+      "sub_type": "Keyword Name",
+      "context": "gwr_keyword_disloyal",
+      "en_text": "Disloyal",
+      "th_text": "ทรยศ",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003727,
+      "sub_type": "Keyword Desc",
+      "context": "Disloyal",
+      "en_text": "A card with this ability is played on the opposite side of the battlefield, then gains Spying.",
+      "th_text": "การ์ดที่มีความสามารถนี้จะถูกเล่นลงบนฝั่งตรงข้ามของสนามรบ จากนั้นจะได้รับสถานะสายลับ",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003728,
+      "sub_type": "Keyword Name",
+      "context": "gwr_keyword_dominance",
+      "en_text": "Dominance",
+      "th_text": "เหนือกว่า",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003729,
+      "sub_type": "Keyword Desc",
+      "context": "Dominance",
+      "en_text": "Ability condition requiring you to control the highest-power, or tied for highest, unit in play.",
+      "th_text": "เงื่อนไขความสามารถที่กำหนดให้คุณต้องควบคุมยูนิตที่มีพลังสูงสุดในสนาม หรือมีพลังสูงสุดเท่ากับยูนิตอื่น",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003730,
+      "sub_type": "Keyword Name",
+      "context": "gwr_keyword_doomed",
+      "en_text": "Doomed",
+      "th_text": "ต้องสาป",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003731,
+      "sub_type": "Keyword Desc",
+      "context": "Doomed",
+      "en_text": "When a card with this status leaves the battlefield, it is Banished.",
+      "th_text": "เมื่อการ์ดที่มีสถานะนี้ออกจากสนามรบ จะถูกเนรเทศ",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003732,
+      "sub_type": "Keyword Name",
+      "context": "Keyword",
+      "en_text": "Dragon's Dream",
+      "th_text": "ความฝันของมังกร",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003733,
+      "sub_type": "Keyword Desc",
+      "context": "Dragon's Dream",
+      "en_text": "At the start of the owner's turn, when the Timer expires, damage all units on this row by 3.",
+      "th_text": "เมื่อเริ่มต้นเทิร์นของเจ้าของและตัวนับเวลาหมดลง สร้างความเสียหาย 3 หน่วยแก่ยูนิตทั้งหมดในแถวนี้",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003734,
+      "sub_type": "Keyword Name",
+      "context": "gwr_keyword_drain",
+      "en_text": "Drain",
+      "th_text": "ดูดพลัง",
+      "tags_placeholders": "",
+      "notes": ""
+    }
+  ]
+}

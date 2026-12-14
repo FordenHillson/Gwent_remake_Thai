@@ -1,0 +1,132 @@
+{
+  "batch_info": {
+    "tab": "1_Keywords",
+    "batch_number": 1,
+    "total_batches": 13,
+    "count": 10,
+    "string_id_range": [
+      10003705,
+      10003714
+    ]
+  },
+  "instructions_for_ai": [
+    "Translate each item's `en_text` into natural Thai for Gwent (The Witcher 3 card game) and fill in `th_text`.",
+    "DO NOT modify `string_id`, `sub_type`, `context`, or `en_text`.",
+    "KEEP placeholders like {Damage}, {Boost}, {0} verbatim (case-sensitive).",
+    "KEEP <keyword>...</keyword> and <br> tags intact; translate only the text inside <keyword>...</keyword>.",
+    "Keep terminology consistent with `glossary_reference` and across Keyword Name / Keyword Desc pairs in this batch.",
+    "If `en_text` is a Russian leftover (e.g. 'Пролог' = Prologue, 'Сценарий' = Scenario), translate its meaning into Thai and add a brief note in `notes`.",
+    "Return ONLY valid JSON keeping the same structure (at minimum `items` with `string_id`, filled `th_text`, and optional `notes`)."
+  ],
+  "glossary_reference": {
+    "Adrenaline": "อะดรีนาลิน",
+    "Ambush": "ซุ่มโจมตี",
+    "Armor": "เกราะ",
+    "Assimilate": "กลืนกิน",
+    "Banish": "เนรเทศ",
+    "Barricade": "เครื่องกีดขวาง",
+    "Berserk": "บ้าคลั่ง",
+    "Bleeding": "เลือดไหล",
+    "Blood Moon": "จันทราโลหิต",
+    "Bloodthirst": "กระหายเลือด",
+    "Bonded": "ผูกสัมพันธ์",
+    "Cataclysm": "มหันตภัย",
+    "Charge": "สะสมพลัง",
+    "Clash": "ปะทะ",
+    "Coin": "เหรียญ",
+    "Conspiracy": "แผนสมคบคิด",
+    "Consume": "กลืนกิน"
+  },
+  "items": [
+    {
+      "string_id": 10003705,
+      "sub_type": "Keyword Desc",
+      "context": "Consume",
+      "en_text": "Destroy a unit and boost self by its power. If the target unit is in the graveyard, it is Banished instead.",
+      "th_text": "ทำลายยูนิตหนึ่งใบ แล้วเสริมพลังให้ตนเองเท่ากับพลังของยูนิตนั้น หากยูนิตเป้าหมายอยู่ในสุสาน จะถูกเนรเทศแทน",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003706,
+      "sub_type": "Keyword Name",
+      "context": "gwr_keyword_cooldown",
+      "en_text": "Cooldown",
+      "th_text": "คูลดาวน์",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003707,
+      "sub_type": "Keyword Desc",
+      "context": "Cooldown",
+      "en_text": "The number of turns before an Order or Fee ability can be reused.",
+      "th_text": "จำนวนเทิร์นที่ต้องรอก่อนจะสามารถใช้ความสามารถคำสั่งหรือความสามารถที่ต้องจ่ายค่าธรรมเนียมได้อีกครั้ง",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003708,
+      "sub_type": "Keyword Name",
+      "context": "gwr_keyword_counter",
+      "en_text": "Counter",
+      "th_text": "ตัวนับ",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003709,
+      "sub_type": "Keyword Desc",
+      "context": "Counter",
+      "en_text": "Reduce the Counter whenever the given condition is met. Reset the Counter when the Unit leaves the Board.",
+      "th_text": "ลดค่าตัวนับทุกครั้งที่เงื่อนไขที่กำหนดเป็นจริง รีเซ็ตค่าตัวนับเมื่อยูนิตออกจากกระดาน",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003710,
+      "sub_type": "Keyword Name",
+      "context": "gwr_keyword_create",
+      "en_text": "Create",
+      "th_text": "สร้าง",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003711,
+      "sub_type": "Keyword Desc",
+      "context": "Create",
+      "en_text": "Spawn one of three randomly selected cards from the specified source.",
+      "th_text": "สร้างการ์ดหนึ่งใบจากการ์ดสามใบที่สุ่มเลือกมาจากแหล่งที่ระบุ",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003712,
+      "sub_type": "Keyword Name",
+      "context": "gwr_keyword_crew",
+      "en_text": "Crew",
+      "th_text": "ลูกเรือ",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003713,
+      "sub_type": "Keyword Desc",
+      "context": "Crew",
+      "en_text": "Ability condition requiring the unit to be adjacent to two Soldiers.",
+      "th_text": "เงื่อนไขความสามารถที่กำหนดให้ยูนิตต้องอยู่ติดกับทหารสองยูนิต",
+      "tags_placeholders": "",
+      "notes": ""
+    },
+    {
+      "string_id": 10003714,
+      "sub_type": "Keyword Name",
+      "context": "gwr_keyword_deathblow",
+      "en_text": "Deathblow",
+      "th_text": "เผด็จศึก",
+      "tags_placeholders": "",
+      "notes": ""
+    }
+  ]
+}
