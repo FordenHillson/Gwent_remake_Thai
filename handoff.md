@@ -133,12 +133,32 @@ python3 tools/w3strings_cli.py stats translations/
 7. รวม glossary เป็นไฟล์เดียว (ตอนนี้ซ้ำหลายที่ + มีไฟล์ใหม่ `GLOSSARY_Card_Names.csv`)
 8. ตกลงขั้นตอนรีวิว: ทุกแถวยังเป็น `Review` ยังไม่มีแถวไหนเป็น `Done`
 
+### 4.1 ชื่อการ์ด 11 แถวที่ย่อให้พอดีช่องการ์ด (ต้องดูในเกม)
+
+วัดด้วยจำนวนอักษรที่กินความกว้าง (สระบน/ล่างไทยไม่นับ) เทียบกับชื่ออังกฤษของใบเดียวกัน. แถวพวกนี้ไทยเดิมกว้างกว่าอังกฤษ จึงย่อ. ยังไม่เห็นในเกม — ตอนทดสอบให้เข้าดูการ์ดกลุ่มนี้โดยตรง
+
+| String ID | ชื่ออังกฤษ | ชื่อไทยใหม่ | กว้างเดิม → ใหม่ |
+|---|---|---|---|
+| 10002365 | Van Moorlehem's Cupbearer | คนรินเหล้า van Moorlehem | 29 → 22 |
+| 10000539 | Dol Blathanna Bomber | วางระเบิด Dol Blathanna | 26 → 22 |
+| 10002341 | Vernossiel's Commando | คอมมานโด Vernossiel | 26 → 19 |
+| 10000973 | Hanmarvyn's Blue Dream | ฝันสีน้ำเงินของ Hanmarvyn | 25 → 21 |
+| 10001882 | Treant Mantis: Stalk | ตั๊กแตนตรีแอนท์: ย่างก้าว | 24 → 19 |
+| 10002631 | Shaping Nature: Boost | ปรับแต่งธรรมชาติ: เพิ่มพลัง | 24 → 21 |
+| 10000266 | Blue Stripes Commando | คอมมานโดลายทางน้ำเงิน | 24 → 19 |
+| 10000116 | Stammelford's Tremors | แผ่นดินไหว Stammelford | 23 → 20 |
+| 10000575 | Blue Mountain Elite | ชั้นยอด Blue Mountain | 23 → 19 |
+| 10001945 | Treant Mantis: Strike | ตั๊กแตนตรีแอนท์: จู่โจม | 22 → 17 |
+| 10001642 | Call of Harmony | เสียงเรียกแห่งไมตรี | 22 → 15 |
+
+ทุกแถวมี `Notes` = `ย่อชื่อให้พอดีช่องการ์ด`. ถ้าในเกมยังล้น ให้ย่อต่อหรือเปลี่ยนคำ; ถ้าล้นแม้แต่ชื่อสั้น (เช่น 10001642 = 15 ช่อง) แปลว่าปัญหาอยู่ที่ฟอนต์/กรอบชื่อ ไม่ใช่ความยาวข้อความ
+
 ## 5. Git
 
 - commit `56eb6b3` "Translate tabs 3_UI_Settings and 4_Status_Effects" (42 ไฟล์) push ขึ้นสาขา `freebuff/12205240761fd3bf6237310e` แล้ว
 - PR ยังไม่ได้เปิด — เปิดได้ที่ https://github.com/FordenHillson/Gwent_remake_Thai/pull/new/freebuff/12205240761fd3bf6237310e
 - Git identity ตั้งเฉพาะ repo นี้: `FordenHillson <FordenHillson@users.noreply.github.com>` (ไม่แตะค่า global)
-- ยังไม่มี `gh` CLI และไม่มี token ในเครื่อง — เปิด PR ผ่านหน้าเว็บเท่านั้น
+- `gh` CLI ติดตั้งแล้วที่ `~/.local/bin/gh` (2.107.0) แต่ยังไม่ล็อกอิน/ไม่มี token — ใช้ `gh pr create` ได้เมื่อมี secret `GH_TOKEN`; ถ้าไม่มีให้เปิด PR ผ่านหน้าเว็บ
 
 ## 6. กติกาการทำงานที่ตกลงกัน
 
