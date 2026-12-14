@@ -1,6 +1,29 @@
-# Gwent Remake (The Witcher 3 Next-Gen) — Thai Translation Toolkit
+# Gwent Remake (The Witcher 3 Next-Gen) — Thai Translation Mod & Toolkit
 
-เครื่องมือ CLI สำหรับแกะ ตรวจสอบ และแพ็กไฟล์ข้อความ `.w3strings` (v164 UTF-8) ของม็อด **Gwent Remake v0.1.2** พร้อมจัดหมวดหมู่ลง **Google Sheet** เพื่อแปลเป็นภาษาไทย
+โปรเจกต์นี้คือ **ม็อดแปลภาษาไทย (`mod0000_GwentRemake_Thai`)** สำหรับม็อด **[Gwent Remake](https://www.nexusmods.com/witcher3/mods/16026)** บนเกม **The Witcher 3: Wild Hunt (Next-Gen v4.04)** (อ้างอิงม็อดต้นฉบับเวอร์ชัน `0.1.2-beta`) ครอบคลุมข้อความทั้งหมดในม็อด **3,983 รายการ** พร้อมแพตช์เชื่อมระบบฟอนต์ UI ภาษาไทย **และรวบรวมเครื่องมือประกอบครบชุด** ตั้งแต่การแกะข้อความ จัดการคำแปล ตรวจสอบความถูกต้อง แพตช์ฟอนต์ ไปจนถึงสร้างแพ็กเกจพร้อมเผยแพร่ขึ้น Nexus Mods
+
+## เกี่ยวกับม็อด (About the Mod)
+
+- **ม็อดต้นฉบับ**: [Gwent Remake บน Nexus Mods](https://www.nexusmods.com/witcher3/mods/16026) (Mod ID `16026`)
+- **ไฟล์ที่ตัวม็อดส่งมอบ (`mods/mod0000_GwentRemake_Thai/content/`)**:
+  - `en.w3strings` — ไฟล์ข้อความแปลภาษาไทยครบทั้ง 3,983 รายการ (ชื่อการ์ด, ความสามารถ, เนื้อเรื่องการ์ด, Keyword, UI และตั้งค่าม็อด)
+  - `blob0.bundle` และ `metadata.store` — แพตช์หน้า UI ของ Gwent Remake (`deck_builder.redswf`, `gwint_game.redswf`) ให้เชื่อมกับฟอนต์กลางของเกม (`gfxfontlib.swf`) โดยอัตโนมัติ
+- **ความเข้ากันได้**: ตั้งชื่อโฟลเดอร์นำหน้าด้วย `mod0000_` เพื่อให้โหลดทับ `modgwent-remake` โดยอัตโนมัติ ไม่แก้ไขไฟล์ของม็อดต้นฉบับ และไม่ต้องใช้ Script Merger
+- **สิ่งที่ต้องมีในการเล่น**:
+  1. ติดตั้งม็อดต้นฉบับ **[Gwent Remake](https://www.nexusmods.com/witcher3/mods/16026)**
+  2. ติดตั้งม็อดภาษาไทย / ฟอนต์ภาษาไทยสำหรับ The Witcher 3 Next-Gen (เช่น **ThaiW3Setup** หรือม็อดฟอนต์ไทยอื่น ๆ)
+  3. ตั้งค่าภาษาข้อความในเกมเป็น **English**
+
+## เครื่องมือประกอบในโปรเจกต์ (Bundled Tools)
+
+1. **W3Strings Localization CLI (`w3strings.cmd` / `tools/w3strings_cli.py` และ `tools/w3strings_tool/`)**
+   - เครื่องมือ Python 3 (ใช้ไลบรารีมาตรฐาน ไม่ต้องติดตั้งแพ็กเกจเพิ่ม) สำหรับแกะไฟล์ `.w3strings` (`extract`), ดูสถิติความคืบหน้า (`stats`), ดึงคำแปลล่าสุดจาก Google Sheet (`pull-sheet`), ส่งออก/นำเข้าชุดคำแปลแบบ JSON Batch สำหรับช่วยแปล (`export-batches`, `import-batches`), ตรวจสอบ Tag และ Placeholder (`validate`), แพ็กไฟล์ `.w3strings` v164 UTF-8 (`pack`) และสร้างไฟล์ `.zip` พร้อม Manifest สำหรับ Nexus Mods (`release`)
+2. **Gwent Font Patcher (`tools/gwent_font_patch/`)**
+   - เครื่องมือภาษา Rust (`gwent-font-patch` และ `verify_patch`) สำหรับแก้ไขไฟล์ Flash UI (`deck_builder.redswf`, `gwint_game.redswf`) ใน `blob0.bundle` ให้เปลี่ยนไปใช้ฟอนต์กลางของเกม (`$NormalFont`, `$BoldFont`, `$ItalicFont` จาก `gfxfontlib.swf`) และตรวจสอบความสมบูรณ์ของโครงสร้าง CR2W / CRC
+3. **ชุดข้อมูลคำแปล เอกสารเผยแพร่ และชุดทดสอบ (`translations/`, `extracted/`, `nexus/`, `tests/`)**
+   - ไฟล์ `.csv` คำแปลแยก 7 หมวดหมู่ พร้อมอภิธานศัพท์ชื่อการ์ด (`GLOSSARY_Card_Names.csv`), เทมเพลตหน้าม็อด BBCode / ข้อมูลเวอร์ชันสำหรับ Nexus Mods และชุดทดสอบอัตโนมัติด้วย `unittest`
+
+---
 
 ## ลิงก์ Google Sheet สำหรับแปลภาษา
 
@@ -54,6 +77,18 @@
 ```
 - อ่านค่าจาก [mod_meta.json](nexus/mod_meta.json) → ตรวจสอบ Tag/Placeholder → แพ็ก `en.w3strings` และหากมี `blob0.bundle` + `metadata.store` ใน `dist\mod0000_GwentRemake_Thai\content\` จะแพ็กรวมทั้งหมดลงไฟล์ `.zip` (โครงสร้าง `mods/mod0000_GwentRemake_Thai/content/` รองรับทั้ง **Vortex**, **TW3MM**, และ **Manual**) พร้อมไฟล์ `.manifest.json` ที่มี SHA-256 และตารางความคืบหน้า BBCode
 
+### 6. ดึงคำแปลจาก Google Sheet และจัดการชุดแปล Batch
+```powershell
+# ดึงข้อมูลล่าสุดจาก Google Sheet มาอัปเดตไฟล์ CSV ใน translations/
+.\w3strings.cmd pull-sheet
+
+# ส่งออกข้อความที่ยังไม่ได้แปลเป็นไฟล์ JSON batch (เช่น หมวด 1_Keywords)
+.\w3strings.cmd export-batches --tab 1_Keywords
+
+# นำเข้าไฟล์ JSON batch ที่แปลแล้วกลับเข้า translations/
+.\w3strings.cmd import-batches batches\1_Keywords\translated
+```
+
 ---
 
 ## แพตช์ฟอนต์ภาษาไทยสำหรับ Gwent Remake (`tools/gwent_font_patch`)
@@ -67,7 +102,7 @@ cargo build --release --bin gwent-font-patch --bin verify_patch
 
 # สร้าง blob0.bundle + metadata.store ลงโฟลเดอร์เดียวกับ en.w3strings
 .\target\release\gwent-font-patch.exe `
-  --source-bundle "..\mods\modgwent-remake\content\blob0.bundle" `
+  --source-bundle "..\..\mods\modgwent-remake\content\blob0.bundle" `
   --out-dir "..\..\dist\mod0000_GwentRemake_Thai\content" `
   --game-dir "C:\Program Files (x86)\Steam\steamapps\common\The Witcher 3"
 
@@ -79,9 +114,11 @@ cargo build --release --bin gwent-font-patch --bin verify_patch
 
 ## โครงสร้างโปรเจกต์
 
-- `tools/` — เครื่องมือ CLI (`w3strings_cli.py`, `codec.py`, `categorizer.py`, `validator.py`, `packager.py`) และ Rust tool (`tools/gwent_font_patch/`) สำหรับแพตช์ฟอนต์หน้า UI ของ Gwent Remake ให้เชื่อมกับ `gfxfontlib.swf` กลางของเกม
+- `tools/` — เครื่องมือ CLI (`w3strings_cli.py`, `w3strings_tool/` ได้แก่ `codec.py`, `categorizer.py`, `validator.py`, `packager.py`, `batches.py`) และ Rust tool (`tools/gwent_font_patch/`) สำหรับแพตช์ฟอนต์หน้า UI ของ Gwent Remake ให้เชื่อมกับ `gfxfontlib.swf` กลางของเกม
 - `extracted/` — ข้อความที่แกะออกมาจาก `en.w3strings` ต้นฉบับ (`all_strings.json`, `sheets/*.csv`)
-- `translations/` — โฟลเดอร์สำหรับวางไฟล์ `.csv` ที่ดาวน์โหลดมาจาก Google Sheet
+- `translations/` — โฟลเดอร์เก็บไฟล์ `.csv` คำแปลจาก Google Sheet (`1_Keywords.csv` ถึง `7_Card_Lore.csv`) และ `GLOSSARY_Card_Names.csv`
+- `batches/` — โฟลเดอร์ชั่วคราวสำหรับส่งออก/นำเข้าชุดแปลแบบ JSON Batch
+- `tests/` — ชุดทดสอบอัตโนมัติ (`test_w3strings.py`) สำหรับตรวจสอบ codec, validator และ packager
 - `nexus/` — ไฟล์เตรียมเผยแพร่ขึ้น Nexus Mods:
   - [mod_meta.json](nexus/mod_meta.json) — ข้อมูลเวอร์ชัน, ชื่อม็อด, ชื่อโฟลเดอร์, Nexus Mod ID ต้นฉบับ
   - [DESCRIPTION.bbcode](nexus/DESCRIPTION.bbcode) — คำอธิบายหน้าม็อดภาษาไทย+อังกฤษแบบ BBCode พร้อมวางบน Nexus
@@ -94,7 +131,7 @@ cargo build --release --bin gwent-font-patch --bin verify_patch
 
 ## ขั้นตอนนำไฟล์แปลจาก Google Sheet ไปทดสอบ / เผยแพร่
 
-1. ดาวน์โหลดแต่ละแท็บ (`1_Keywords` ถึง `7_Card_Lore`) จาก Google Sheet เป็น `.csv` (File → Download → Comma-separated values) เก็บไว้ในโฟลเดอร์ `translations/` *(หรือสั่งให้ผู้ช่วย AI ดึงจาก Google Sheet แล้วรัน `release` ให้โดยตรงก็ได้)*
+1. ดึงคำแปลล่าสุดด้วย `.\w3strings.cmd pull-sheet` หรือดาวน์โหลดแต่ละแท็บ (`1_Keywords` ถึง `7_Card_Lore`) จาก Google Sheet เป็น `.csv` (File → Download → Comma-separated values) เก็บไว้ในโฟลเดอร์ `translations/` *(หรือสั่งให้ผู้ช่วย AI ดึงจาก Google Sheet แล้วรัน `release` ให้โดยตรงก็ได้)*
 2. รัน `.\w3strings.cmd validate --source extracted\all_strings.json --translated translations\` และ `.\w3strings.cmd release --fallback-en`
 3. คัดลอกโฟลเดอร์ `dist\mod0000_GwentRemake_Thai` ไปวางใน `<โฟลเดอร์เกม The Witcher 3>\mods\` (ใช้ร่วมกับม็อดฟอนต์ภาษาไทยของเกม เพื่อให้แสดงผลสระและวรรณยุกต์ภาษาไทยได้ถูกต้อง) หรือนำ `.zip` ใน `release/` ไปอัปโหลดขึ้น Nexus Mods ตาม [PERMISSIONS_CHECKLIST.md](nexus/PERMISSIONS_CHECKLIST.md)
 
