@@ -1,6 +1,6 @@
 # Handoff — Gwent Remake Thai translation
 
-อัปเดตล่าสุด: 14 ธ.ค. 2026 · สาขา `freebuff/40acd394e309a500d0183d85` · แท็บ 6 แปลครบ 1193/1193 แล้ว (เหลือแค่แท็บ 7)
+อัปเดตล่าสุด: 14 ธ.ค. 2026 · สาขา `freebuff/40acd394e309a500d0183d85` · แท็บทั้ง 7 แปลครบ 3983/3983 แล้ว (100%)
 
 ไฟล์นี้สรุปสถานะไว้ให้ session ถัดไปทำงานต่อได้ทันที
 
@@ -16,12 +16,12 @@
 | 4_Status_Effects | 16 | **16** | เสร็จ (สถานะ Review) |
 | 5_Card_Names | 1193 | **1193** | เสร็จ (สถานะ Review) |
 | 6_Card_Abilities | 1193 | **1193** | เสร็จ (สถานะ Review) |
-| 7_Card_Lore | 1188 | 0 | ยังไม่เริ่ม |
-| **รวม** | **3983** | **2795** | 70.2% |
+| 7_Card_Lore | 1188 | **1188** | เสร็จ (สถานะ Review) |
+| **รวม** | **3983** | **3983** | 100% |
 
-- `validate` ล่าสุด: **2795/3983, 0 error, 0 warning**
-- `stats translations/`: 1_Keywords 159/159, 2_Categories_Factions 81/81, 3_UI_Settings 153/153, 4_Status_Effects 16/16, 5_Card_Names 1193/1193 (100%), 6_Card_Abilities 1193/1193 (100%), 7_Card_Lore 0/1188
-- ไฟล์งานหลัก: `translations/1_Keywords.csv`, `translations/3_UI_Settings.csv`, `translations/4_Status_Effects.csv`, `translations/5_Card_Names.csv`, `translations/6_Card_Abilities.csv`
+- `validate` ล่าสุด: **3983/3983, 0 error, 0 warning**
+- `stats translations/`: 1_Keywords 159/159, 2_Categories_Factions 81/81, 3_UI_Settings 153/153, 4_Status_Effects 16/16, 5_Card_Names 1193/1193 (100%), 6_Card_Abilities 1193/1193 (100%), 7_Card_Lore 1188/1188 (100%)
+- ไฟล์งานหลัก: `translations/1_Keywords.csv`, `translations/3_UI_Settings.csv`, `translations/4_Status_Effects.csv`, `translations/5_Card_Names.csv`, `translations/6_Card_Abilities.csv`, `translations/7_Card_Lore.csv`
 - แท็บ 5 แปลลง CSV ตรงๆ (ไม่ได้แยกชุด `batches/5_Card_Names/`) — ไม่มี manifest ของแท็บ 5
 - ไฟล์แปลแยกชุด:
   - `batches/1_Keywords/translated/1_Keywords_batch_01..13.json`
@@ -129,7 +129,7 @@ python3 tools/w3strings_cli.py stats translations/
 3. `export-batches` ให้แท็บ 5–7 — ตอนนี้มี manifest แค่ 1, 3, 4
 4. ~~แปล `5_Card_Names` (1193)~~ — ทำแล้ว 1193/1193 (Review) + glossary `translations/GLOSSARY_Card_Names.csv` ต้องรอรีวิวชื่อเฉพาะและทดสอบความยาวชื่อในเกม
 5. ~~แปล `6_Card_Abilities` (1193)~~ — ทำแล้ว 1193/1193 (Review); glossary ของแท็บ 1/3/4 + `translations/GLOSSARY_Card_Names.csv`
-6. แปล `7_Card_Lore` (1188) — เรื่องเล่า ไม่กระทบการเล่น ทำท้ายสุด
+6. ~~แปล `7_Card_Lore` (1188)~~ — ทำแล้ว 1188/1188 (Review) ครบทุกแถว (แถว 1–1188 = String ID 10000001–10003572) ยังต้องรีวิวเนื้อหาและทดสอบความยาวในเกม
 7. รวม glossary เป็นไฟล์เดียว (ตอนนี้ซ้ำหลายที่ + มีไฟล์ใหม่ `GLOSSARY_Card_Names.csv`)
 8. ตกลงขั้นตอนรีวิว: ทุกแถวยังเป็น `Review` ยังไม่มีแถวไหนเป็น `Done`
 
@@ -156,7 +156,8 @@ python3 tools/w3strings_cli.py stats translations/
 ## 5. Git
 
 - commit `240ae74` "Translate tab 5_Card_Names (1193/1193)" + `9c5ecdc` "Note shortened card names in handoff" + `2f8a139` "Translate first 180 rows of tab 6_Card_Abilities" + `b4576b8` "Translate rows 181-360 of tab 6_Card_Abilities" push ขึ้นสาขา `freebuff/40acd394e309a500d0183d85` แล้ว; commit ล่าสุดคือ "Translate rows 361-540 of tab 6_Card_Abilities"
-- งานแท็บ 6 ครบ 1193 แถว commit แล้ว (รอบละ 180 แถว + รอบปิดท้าย 293 แถว) commit ล่าสุด "Translate rest of tab 6_Card_Abilities"
+- งานแท็บ 6 ครบ 1193 แถว commit แล้ว (รอบละ 180 แถว + รอบปิดท้าย 293 แถว) commit "Translate rest of tab 6_Card_Abilities"
+- งานแท็บ 7 : commit "Translate first 180 rows of tab 7_Card_Lore" (แถว 1–180), "Translate rows 181-360 of tab 7_Card_Lore" และ "Translate rest of tab 7_Card_Lore" (แถว 361–1188)
 - PR ยังไม่ได้เปิด — เปิดได้ที่ https://github.com/FordenHillson/Gwent_remake_Thai/pull/new/freebuff/40acd394e309a500d0183d85
 - Git identity ตั้งเฉพาะ repo นี้: `FordenHillson <FordenHillson@users.noreply.github.com>` (ไม่แตะค่า global)
 - `gh` CLI ติดตั้งแล้วที่ `~/.local/bin/gh` (2.107.0) แต่ยังไม่ล็อกอิน/ไม่มี token — ใช้ `gh pr create` ได้เมื่อมี secret `GH_TOKEN`; ถ้าไม่มีให้เปิด PR ผ่านหน้าเว็บ
