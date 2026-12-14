@@ -1,6 +1,6 @@
 # Handoff — Gwent Remake Thai translation
 
-อัปเดตล่าสุด: 14 ธ.ค. 2026 · สาขา `freebuff/12205240761fd3bf6237310e` · commit `56eb6b3`
+อัปเดตล่าสุด: 14 ธ.ค. 2026 · สาขา `freebuff/40acd394e309a500d0183d85` · commit `56eb6b3` (ยังไม่ commit งานแท็บ 5)
 
 ไฟล์นี้สรุปสถานะไว้ให้ session ถัดไปทำงานต่อได้ทันที
 
@@ -14,14 +14,15 @@
 | 2_Categories_Factions | 81 | **81** | เสร็จ (สถานะ Review) |
 | 3_UI_Settings | 153 | **153** | เสร็จ (สถานะ Review) |
 | 4_Status_Effects | 16 | **16** | เสร็จ (สถานะ Review) |
-| 5_Card_Names | 1193 | 0 | ยังไม่เริ่ม |
+| 5_Card_Names | 1193 | **1193** | เสร็จ (สถานะ Review) |
 | 6_Card_Abilities | 1193 | 0 | ยังไม่เริ่ม |
 | 7_Card_Lore | 1188 | 0 | ยังไม่เริ่ม |
-| **รวม** | **3983** | **409** | 10.3% |
+| **รวม** | **3983** | **1602** | 40.2% |
 
-- `validate` ล่าสุด: **409/3983, 0 error, 0 warning**
-- `stats translations/`: 1_Keywords 159/159, 2_Categories_Factions 81/81, 3_UI_Settings 153/153, 4_Status_Effects 16/16 (100%)
-- ไฟล์งานหลัก: `translations/1_Keywords.csv`, `translations/3_UI_Settings.csv`, `translations/4_Status_Effects.csv`
+- `validate` ล่าสุด: **1602/3983, 0 error, 0 warning**
+- `stats translations/`: 1_Keywords 159/159, 2_Categories_Factions 81/81, 3_UI_Settings 153/153, 4_Status_Effects 16/16, 5_Card_Names 1193/1193 (100%)
+- ไฟล์งานหลัก: `translations/1_Keywords.csv`, `translations/3_UI_Settings.csv`, `translations/4_Status_Effects.csv`, `translations/5_Card_Names.csv`
+- แท็บ 5 แปลลง CSV ตรงๆ (ไม่ได้แยกชุด `batches/5_Card_Names/`) — ไม่มี manifest ของแท็บ 5
 - ไฟล์แปลแยกชุด:
   - `batches/1_Keywords/translated/1_Keywords_batch_01..13.json`
   - `batches/2_Categories_Factions/translated/*.json` (9 ไฟล์)
@@ -56,6 +57,15 @@ python3 tools/w3strings_cli.py stats translations/
 - `git push` ทาง HTTPS ใช้ไม่ได้ (ไม่มี credential) — ใช้ `cloud_git push` แทน
 
 ## 3. glossary (สำคัญที่สุดของงานนี้)
+
+- **glossary ชื่อเฉพาะของแท็บ 5: `translations/GLOSSARY_Card_Names.csv`** (คอลัมน์ English, Thai, Type, Note)
+- กติกาแท็บ 5 ที่ใช้จริง
+  - ชื่อเฉพาะคน / สถานที่ / ตระกูล / ชื่อเฉพาะในโลก (Ciri, Yennefer, Nilfgaard, An Craite, Tir ná Lia) → **คงอักษรโรมัน** ไม่ทับศัพท์ (292 แถว มีหมายเหตุ `ชื่อเฉพาะ คงอักษรเดิม`)
+  - สัตว์ประหลาด → ทับศัพท์ไทย (Nekker = เนกเกอร์, Ghoul = กูล, Foglet = ฟอกเล็ต)
+  - คำบอกประเภท/ยศ/คำคุณศัพท์ → แปลไทย (Warrior = นักรบ, Sergeant = จ่า, Higher Vampire = แวมไพร์ชั้นสูง)
+  - เซน (Aard, Igni, Yrden, Axii, Quen) คงอักษรเดิม
+  - รูปแบบ `ชื่อ: คำต่อท้าย` ใช้ `: ` เหมือนต้นฉบับ
+- เหตุผลที่คงชื่อเฉพาะเป็นอักษรโรมัน: ชื่อยาวแบบทับศัพท์เสี่ยงล้นช่องชื่อการ์ด ซึ่งยังไม่ทดสอบฟอนต์/ความกว้าง (ดูข้อ 4.1) และผู้เล่นไทยรู้จักชื่ออังกฤษอยู่แล้ว
 
 - `glossary_reference` มี **107 คำ** ในชุด `1_Keywords`, **79 คำ** ในชุด `3_UI_Settings` และ `4_Status_Effects`
 - บล็อก glossary อยู่ในทุกไฟล์ batch + `translated/` + ท้าย `PROMPT.txt` ของแต่ละแท็บ (รวมแล้ว 28 ไฟล์ขึ้นไป)
@@ -114,13 +124,13 @@ python3 tools/w3strings_cli.py stats translations/
 
 ## 4. งานที่ควรทำต่อ (เรียงตามความคุ้มค่า)
 
-1. **รัน `pack` แล้วทดสอบในเกมกับแท็บ 1, 3, 4** — ยังไม่รู้ว่าฟอนต์ไทย/สระ/แท็กแสดงถูกไหม. ถ้าพังต้องแก้ระบบก่อนแปลอีก 3,655 แถว
+1. **รัน `pack` แล้วทดสอบในเกมกับแท็บ 1, 3, 4** — ยังไม่รู้ว่าฟอนต์ไทย/สระ/แท็กแสดงถูกไหม. ถ้าพังต้องแก้ระบบก่อนแปลอีก 2,381 แถว. **ควรทดสอบชื่อการ์ดยาวๆ ของแท็บ 5 ด้วย** (เช่น `การปรับแต่งธรรมชาติ: ชีวิตชีวา`) ว่าล้นช่องหรือไม่
 2. ~~แปล `2_Categories_Factions` (81)~~ — ทำแล้ว 81/81 (Review) แต่ยังต้องตัดสินใจชื่อเฉพาะที่มีหมายเหตุ (ดู glossary ข้อ 3)
 3. `export-batches` ให้แท็บ 5–7 — ตอนนี้มี manifest แค่ 1, 3, 4
-4. แปล `5_Card_Names` (1193) — ฐานคำสำหรับคำอธิบายการ์ด (ต้องมี glossary ชื่อเฉพาะ)
+4. ~~แปล `5_Card_Names` (1193)~~ — ทำแล้ว 1193/1193 (Review) + glossary `translations/GLOSSARY_Card_Names.csv` ต้องรอรีวิวชื่อเฉพาะและทดสอบความยาวชื่อในเกม
 5. แปล `6_Card_Abilities` (1193) — คุณค่าสูงสุดแต่ใหญ่ ต้องรอคำนิ่งก่อน
 6. แปล `7_Card_Lore` (1188) — เรื่องเล่า ไม่กระทบการเล่น ทำท้ายสุด
-7. รวม glossary เป็นไฟล์เดียว (ตอนนี้ซ้ำหลายที่)
+7. รวม glossary เป็นไฟล์เดียว (ตอนนี้ซ้ำหลายที่ + มีไฟล์ใหม่ `GLOSSARY_Card_Names.csv`)
 8. ตกลงขั้นตอนรีวิว: ทุกแถวยังเป็น `Review` ยังไม่มีแถวไหนเป็น `Done`
 
 ## 5. Git
