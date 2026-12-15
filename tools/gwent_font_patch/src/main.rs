@@ -7,29 +7,27 @@
 //! digits) embedded. That way Gwent Remake automatically follows whichever
 //! Thai font is active in `ThaiW3Setup` or any third-party font mod.
 //!
-//! Optional `--embed` (or `--donor-bundle` / `--font` / `--donor-face`) switches
-//! to static embedded glyph merging instead.
+//! Optional `--embed` (with `--donor-bundle <blob0.bundle>` or `--game-dir`)
+//! switches to static embedded glyph merging instead.
 //!
 //! Usage:
-//!   gwent-font-patch --source-bundle <modgwent-remake/content/blob0.bundle> \
+//!   gwent-font-patch [--source-bundle <modgwent-remake/content/blob0.bundle>] \
 //!     --out-dir <dist/mod0000_GwentRemake_Thai/content> \
 //!     [--game-dir <The Witcher 3>] [--embed] [--donor-bundle <blob0.bundle>] \
-//!     [--font <name>] [--donor-face <substr>]
+//!     [--donor-face <substr>]
 //!
-//! Writes `blob0.bundle` and `metadata.store` into the same `content/` folder
-//! as `en.w3strings` so the entire Thai translation + font patch ships as one mod.
+//!   gwent-font-patch --diagnose --game-dir <The Witcher 3>
 
 use std::collections::HashMap;
 use std::path::{Path, PathBuf};
 use std::process::ExitCode;
 
-use thaiw3_core::assets::{font_files, glyph_aliases, write_mod_content, FONT_PATH};
-use thaiw3_core::bundle::{iter_bundle, BundleFile};
-use thaiw3_core::mods_settings;
-use thaiw3_core::swf_font::{alias_glyphs, merge_glyphs};
+use gwent_font_patch::bundle::{iter_bundle, BundleFile};
+use gwent_font_patch::metastore::write_mod_content;
+use gwent_font_patch::mods_settings;
+use gwent_font_patch::patch_panel;
 
-mod patch_panel;
-
+const FONT_PATH: &str = "gameplay\\gui_new\\swf\\witcher3\\fonts_en.redswf";
 const TARGET_PANELS: &[&str] = &[
     "engine\\swf\\deck_builder.redswf",
     "engine\\swf\\gwint_game.redswf",
@@ -55,12 +53,14 @@ fn arg_value(args: &[String], flag: &str) -> Option<String> {
         .map(|w| w[1].clone())
 }
 
-fn detect_installed_thai_font(game_dir: &Path) -> Option<(String, PathBuf, Vec<u8>)> {
+fn sorted_active_mod_bundles(game_dir: &Path) -> Vec<(String, PathBuf)> {
     let mods_dir = game_dir.join("mods");
-    let entries = std::fs::read_dir(&mods_dir).ok()?;
+    let Ok(entries) = std::fs::read_dir(&mods_dir) else {
+        return Vec::new();
+    };
     let settings = mods_settings::read(Some(game_dir));
 
-    let mut candidates: Vec<(i32, String, PathBuf)> = Vec::new();
+    let mut candidates: Vec<(bool, i32, String, PathBuf)> = Vec::new();
     for entry in entries.flatten() {
         let path = entry.path();
         if !path.is_dir() {
@@ -72,12 +72,6 @@ fn detect_installed_thai_font(game_dir: &Path) -> Option<(String, PathBuf, Vec<u
         if name.starts_with('.') || name.starts_with('_') {
             continue;
         }
-        if name.eq_ignore_ascii_case(PATCH_NAME)
-            || name.eq_ignore_ascii_case("mod0000_ThaiPatch_GwentRemake")
-            || name.eq_ignore_ascii_case("modgwent-remake")
-        {
-            continue;
-        }
         if mods_settings::disabled(&name, &settings) {
             continue;
         }
@@ -87,13 +81,28 @@ fn detect_installed_thai_font(game_dir: &Path) -> Option<(String, PathBuf, Vec<u
         }
         let prio = settings
             .get(&name.to_ascii_lowercase())
-            .and_then(|s| s.priority)
-            .unwrap_or(i32::MAX);
-        candidates.push((prio, name, bundle_path));
+            .and_then(|s| s.priority);
+        candidates.push((prio.is_none(), prio.unwrap_or(0), name, bundle_path));
     }
-    candidates.sort_by(|a, b| a.0.cmp(&b.0).then_with(|| a.1.to_ascii_lowercase().cmp(&b.1.to_ascii_lowercase())));
+    candidates.sort_by(|a, b| {
+        a.0.cmp(&b.0)
+            .then_with(|| a.1.cmp(&b.1))
+            .then_with(|| a.2.to_ascii_lowercase().cmp(&b.2.to_ascii_lowercase()))
+    });
+    candidates
+        .into_iter()
+        .map(|(_, _, name, path)| (name, path))
+        .collect()
+}
 
-    for (_prio, name, bundle_path) in candidates {
+fn detect_installed_thai_font(game_dir: &Path) -> Option<(String, PathBuf, Vec<u8>)> {
+    for (name, bundle_path) in sorted_active_mod_bundles(game_dir) {
+        if name.eq_ignore_ascii_case(PATCH_NAME)
+            || name.eq_ignore_ascii_case("mod0000_ThaiPatch_GwentRemake")
+            || name.eq_ignore_ascii_case("modgwent-remake")
+        {
+            continue;
+        }
         let Ok(found) = iter_bundle(&bundle_path, |n, _| n == FONT_PATH) else {
             continue;
         };
@@ -108,7 +117,6 @@ fn detect_installed_thai_font(game_dir: &Path) -> Option<(String, PathBuf, Vec<u
 
 fn load_donor_font(
     donor_bundle: Option<&str>,
-    font: Option<&str>,
     game_dir: Option<&str>,
 ) -> Result<Vec<u8>, Box<dyn std::error::Error>> {
     if let Some(bundle_str) = donor_bundle {
@@ -122,59 +130,171 @@ fn load_donor_font(
             .next()
             .ok_or_else(|| format!("donor bundle has no {FONT_PATH}: {}", path.display()))?;
         if !patch_panel::has_thai_fonts(&file.data) {
-            return Err(format!("donor fonts_en.redswf has no Thai glyphs: {}", path.display()).into());
+            return Err(
+                format!("donor fonts_en.redswf has no Thai glyphs: {}", path.display()).into(),
+            );
         }
         println!("using donor font from {}", path.display());
         return Ok(file.data);
     }
 
-    if let Some(font_name) = font {
-        let donor = font_files(font_name)?;
-        let data = donor
-            .into_iter()
-            .find(|f| f.path == FONT_PATH)
-            .ok_or("Thai donor bundle has no fonts_en.redswf")?
-            .data;
-        println!("using built-in donor font {font_name}");
-        return Ok(data);
-    }
-
     if let Some(game) = game_dir {
         if let Some((mod_name, bundle_path, data)) = detect_installed_thai_font(Path::new(game)) {
-            println!("auto-detected Thai donor font from {mod_name} ({})", bundle_path.display());
+            println!(
+                "auto-detected Thai donor font from {mod_name} ({})",
+                bundle_path.display()
+            );
             return Ok(data);
         }
-        println!("note: no active Thai font mod found in {game}\\mods; falling back to built-in CSPraKas");
-    } else {
-        println!("note: no --donor-bundle, --font, or --game-dir specified; falling back to built-in CSPraKas");
+        return Err(format!(
+            "no active Thai font mod found in {game}\\mods (pass --donor-bundle <path> to specify one)"
+        )
+        .into());
     }
 
-    let donor = font_files("CSPraKas")?;
-    Ok(donor
-        .into_iter()
-        .find(|f| f.path == FONT_PATH)
-        .ok_or("Thai donor bundle has no fonts_en.redswf")?
-        .data)
+    Err("embed mode requires --donor-bundle <path> or --game-dir <The Witcher 3>".into())
+}
+
+fn resolve_source_bundle(explicit: Option<String>, game_dir: Option<&str>) -> Result<PathBuf, String> {
+    if let Some(s) = explicit {
+        let p = PathBuf::from(s);
+        if p.is_file() {
+            return Ok(p);
+        }
+        return Err(format!("source bundle not found: {}", p.display()));
+    }
+    let mut candidates = Vec::new();
+    if let Some(g) = game_dir {
+        candidates.push(
+            PathBuf::from(g)
+                .join("mods")
+                .join("modgwent-remake")
+                .join("content")
+                .join("blob0.bundle"),
+        );
+    }
+    candidates.push(PathBuf::from("mods/modgwent-remake/content/blob0.bundle"));
+    for c in &candidates {
+        if c.is_file() {
+            return Ok(c.clone());
+        }
+    }
+    Err(
+        "--source-bundle <path> is required (could not auto-locate modgwent-remake/content/blob0.bundle)"
+            .into(),
+    )
+}
+
+fn run_diagnostics(game_dir: &Path) {
+    println!("\n=== Gwent Remake Thai Diagnostics ({}) ===", game_dir.display());
+    let mods_dir = game_dir.join("mods");
+    let installed_content = mods_dir.join(PATCH_NAME).join("content");
+
+    // 1. Check installed mod0000_GwentRemake_Thai files
+    let required = ["en.w3strings", "blob0.bundle", "metadata.store"];
+    let mut missing = Vec::new();
+    for f in required {
+        let p = installed_content.join(f);
+        if p.is_file() {
+            let sz = std::fs::metadata(&p).map(|m| m.len()).unwrap_or(0);
+            println!("  [OK] {PATCH_NAME}\\content\\{f} ({sz} bytes)");
+        } else {
+            missing.push(f);
+            println!("  [MISSING] {PATCH_NAME}\\content\\{f}");
+        }
+    }
+    if missing.iter().any(|&f| f == "blob0.bundle" || f == "metadata.store") {
+        println!(
+            "  [ERROR] Missing blob0.bundle or metadata.store in {PATCH_NAME}\\content\\!\n          \
+             Without them, Gwent Remake uses its embedded non-Thai font and renders ALL Thai text as squares (□□□)."
+        );
+    }
+
+    // 2. Check mods.settings priority
+    let settings = mods_settings::read(Some(game_dir));
+    if mods_settings::disabled(PATCH_NAME, &settings) {
+        println!("  [ERROR] {PATCH_NAME} is disabled in mods.settings!");
+    } else {
+        let ahead = mods_settings::loses_to(PATCH_NAME, &["modgwent-remake".to_string()], &settings);
+        if ahead.is_empty() {
+            println!("  [OK] mods.settings priority: {PATCH_NAME} loads before modgwent-remake");
+        } else {
+            println!(
+                "  [ERROR] mods.settings priority conflict: {} loads before {PATCH_NAME}!\n          \
+                 Set [{PATCH_NAME}] Priority=0 (or lower than modgwent-remake) in Documents\\The Witcher 3\\mods.settings.",
+                ahead.join(", ")
+            );
+        }
+    }
+
+    // 3. Check active fonts_en.redswf in load order
+    let mut winning_font: Option<(String, patch_panel::FontInspection)> = None;
+    for (name, bundle_path) in sorted_active_mod_bundles(game_dir) {
+        let Ok(found) = iter_bundle(&bundle_path, |n, _| n == FONT_PATH) else {
+            continue;
+        };
+        if let Some(f) = found.into_iter().next() {
+            if let Some(info) = patch_panel::inspect_fonts_en(&f.data) {
+                winning_font = Some((name, info));
+                break;
+            }
+        }
+    }
+
+    match winning_font {
+        Some((mod_name, info)) => {
+            if info.has_thai {
+                println!(
+                    "  [OK] Active Thai font mod: {mod_name} (faces: {})",
+                    info.face_names.join(", ")
+                );
+                if info.has_hair_space {
+                    println!(
+                        "  [OK] Font supports U+200A (Hair Space): YES -> safe to use `--thai-wrap hair` (or default `none`)."
+                    );
+                } else {
+                    println!(
+                        "  [INFO] Font supports U+200A (Hair Space): NO -> use Universal `--thai-wrap none` (default) to avoid □ between words."
+                    );
+                }
+                if info.has_zwsp {
+                    println!("  [INFO] Font has U+200B glyph.");
+                }
+            } else {
+                println!(
+                    "  [ERROR] Active fonts_en.redswf from {mod_name} has NO Thai glyphs! Install a Thai font mod (e.g. ThaiW3Setup)."
+                );
+            }
+        }
+        None => {
+            println!(
+                "  [ERROR] No active mod provides {FONT_PATH} with Thai glyphs!\n          \
+                 Install ThaiW3Setup (modThaiFont) or a Witcher 3 Thai font mod, otherwise Thai text renders as squares (□□□)."
+            );
+        }
+    }
 }
 
 fn run() -> Result<(), Box<dyn std::error::Error>> {
     let args: Vec<String> = std::env::args().collect();
-    let source = arg_value(&args, "--source-bundle")
-        .ok_or("--source-bundle <path> is required")?;
+    let diagnose_only = args.iter().any(|a| a == "--diagnose");
+    let game_dir = arg_value(&args, "--game-dir");
+
+    if diagnose_only {
+        let game = game_dir
+            .as_deref()
+            .ok_or("--diagnose requires --game-dir <The Witcher 3>")?;
+        run_diagnostics(Path::new(game));
+        return Ok(());
+    }
+
+    let source_path = resolve_source_bundle(arg_value(&args, "--source-bundle"), game_dir.as_deref())?;
     let out_dir = arg_value(&args, "--out-dir").ok_or("--out-dir <path> is required")?;
-    let font = arg_value(&args, "--font");
     let donor_bundle = arg_value(&args, "--donor-bundle");
     let donor_face = arg_value(&args, "--donor-face");
     let embed_mode = args.iter().any(|a| a == "--embed")
-        || font.is_some()
         || donor_bundle.is_some()
         || donor_face.is_some();
-    let game_dir = arg_value(&args, "--game-dir");
-
-    let source_path = PathBuf::from(&source);
-    if !source_path.is_file() {
-        return Err(format!("source bundle not found: {}", source_path.display()).into());
-    }
 
     // 1) Collect the target mod's own panels + its fonts_en.redswf (if any).
     let wanted: Vec<String> = TARGET_PANELS
@@ -191,31 +311,16 @@ fn run() -> Result<(), Box<dyn std::error::Error>> {
     let mut warnings: Vec<String> = Vec::new();
     let mut files: Vec<BundleFile> = Vec::new();
 
-    // 2) Only ship fonts_en.redswf if the target mod ships one itself; otherwise
-    //    leave fonts_en.redswf to the user's installed font mod.
-    if let Some(orig) = by_path.get(FONT_PATH) {
-        let donor_font = load_donor_font(
-            donor_bundle.as_deref(),
-            font.as_deref(),
-            game_dir.as_deref(),
-        )?;
-        let merged = merge_glyphs(orig, &donor_font)?;
-        let aliased = alias_glyphs(&merged, &glyph_aliases())?;
-        println!("merged Thai glyphs into target fonts_en.redswf ({} bytes)", aliased.len());
-        files.push(BundleFile {
-            path: FONT_PATH.to_string(),
-            data: aliased,
-        });
+    if by_path.contains_key(FONT_PATH) {
+        warnings.push(format!(
+            "source bundle unexpectedly ships {FONT_PATH}; skipping so user Thai font mods are not overridden"
+        ));
     } else {
         println!("target mod has no fonts_en.redswf; skipping fonts_en so installed Thai font mods are not overridden");
     }
 
     let donor_swf_body = if embed_mode {
-        let donor_font = load_donor_font(
-            donor_bundle.as_deref(),
-            font.as_deref(),
-            game_dir.as_deref(),
-        )?;
+        let donor_font = load_donor_font(donor_bundle.as_deref(), game_dir.as_deref())?;
         Some(patch_panel::donor_body(&donor_font)?)
     } else {
         println!("mode: dynamic runtime gfxfontlib.swf ($NormalFont / $BoldFont / $ItalicFont)");
@@ -230,7 +335,11 @@ fn run() -> Result<(), Box<dyn std::error::Error>> {
         let patched = if let Some(ref body) = donor_swf_body {
             match patch_panel::merge_thai_into_panel(data, body, donor_face.as_deref()) {
                 Ok(Some(v)) => {
-                    println!("merged Thai into embedded fonts of {panel} ({} -> {} bytes)", data.len(), v.len());
+                    println!(
+                        "merged Thai into embedded fonts of {panel} ({} -> {} bytes)",
+                        data.len(),
+                        v.len()
+                    );
                     v
                 }
                 Ok(None) => {
@@ -245,7 +354,11 @@ fn run() -> Result<(), Box<dyn std::error::Error>> {
         } else {
             match patch_panel::rebind_panel_to_fontlib(data) {
                 Ok(Some(v)) => {
-                    println!("rebound {panel} to gfxfontlib.swf ({} -> {} bytes)", data.len(), v.len());
+                    println!(
+                        "rebound {panel} to gfxfontlib.swf ({} -> {} bytes)",
+                        data.len(),
+                        v.len()
+                    );
                     v
                 }
                 Ok(None) => {
@@ -285,14 +398,13 @@ fn run() -> Result<(), Box<dyn std::error::Error>> {
         content_dir.join("blob0.bundle").display()
     );
 
-    // 5) mods.settings: patch must load before modThaiFont and modgwent-remake
-    //    (lower priority number wins). Only touch an existing file's sections
-    //    for our mods; never rewrite the whole file (Mod Manager owns it).
+    // 5) Check mods.settings + run diagnostics when --game-dir is provided.
     if let Some(game) = game_dir {
         patch_mods_settings(Path::new(&game))?;
+        run_diagnostics(Path::new(&game));
     } else {
         println!(
-            "note: pass --game-dir to also write {PATCH_NAME} Priority={PATCH_PRIORITY} into mods.settings"
+            "note: pass --game-dir to check {PATCH_NAME} priority and active Thai font mod"
         );
     }
 
@@ -313,8 +425,6 @@ fn patch_mods_settings(game_dir: &Path) -> Result<(), Box<dyn std::error::Error>
 
     let paths = mods_settings::settings_paths(Some(game_dir));
     let Some(path) = paths.iter().find(|p| p.is_file()) else {
-        // No mods.settings yet: create one with just our entry. Mods without an
-        // entry load after numbered ones, so Priority=0 alone is enough.
         let path = &paths[0];
         if let Some(parent) = path.parent() {
             std::fs::create_dir_all(parent)?;

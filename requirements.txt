@@ -1,5 +1,6 @@
-# Optional but recommended: enables Thai word-boundary hints (U+200B) at pack
-# time so the game wraps Thai text between words instead of mid-word.
-# Without it, pack/release still work — Thai strings are packed unchanged.
-# Install once with:  pip install -r requirements.txt
+# Optional (only needed for `--thai-wrap hair` targeting ThaiW3Setup):
+# segments Thai words with U+200A (Hair Space) + U+00A0 before ๆ so
+# Scaleform wraps Thai lines between words instead of mid-word.
+# Note: Do NOT use U+200B (missing in Scaleform fonts) or `--thai-wrap hair`
+# on third-party Thai font mods that lack a U+200A glyph.
 pythainlp>=4.0

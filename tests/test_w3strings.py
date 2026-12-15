@@ -18,7 +18,7 @@ from w3strings_cli import main as cli_main  # noqa: E402
 from w3strings_tool.batches import normalize_sheet_rows  # noqa: E402
 from w3strings_tool.categorizer import SHEET_COLUMNS, SHEET_TABS, categorize_entries  # noqa: E402
 from w3strings_tool.codec import W3StringEntry, decode_w3strings, encode_w3strings  # noqa: E402
-from w3strings_tool.thai_wrap import ZWSP, add_thai_break_hints, strip_thai_break_hints  # noqa: E402
+from w3strings_tool.thai_wrap import HAIR_SPACE, NBSP, add_thai_break_hints, strip_thai_break_hints  # noqa: E402
 from w3strings_tool.validator import validate_translations  # noqa: E402
 
 EN_W3STRINGS = ROOT / "mods" / "modgwent-remake" / "content" / "en.w3strings"
@@ -213,6 +213,27 @@ class TestW3StringsToolkit(unittest.TestCase):
                     w.writeheader()
                     w.writerows(rows)
 
+            # Default release without blob0.bundle/metadata.store must fail
+            rc_fail = cli_main(
+                [
+                    "release",
+                    "--source",
+                    str(ext_dir / "all_strings.json"),
+                    "--translated",
+                    str(ext_dir / "sheets"),
+                    "--meta",
+                    str(meta_path),
+                    "--version",
+                    "0.1.0",
+                    "--dist-dir",
+                    str(dist_dir),
+                    "--release-dir",
+                    str(rel_dir),
+                    "--fallback-en",
+                ]
+            )
+            self.assertEqual(rc_fail, 1)
+
             rc = cli_main(
                 [
                     "release",
@@ -229,6 +250,7 @@ class TestW3StringsToolkit(unittest.TestCase):
                     "--release-dir",
                     str(rel_dir),
                     "--fallback-en",
+                    "--allow-no-font-patch",
                 ]
             )
             self.assertEqual(rc, 0)
@@ -256,6 +278,8 @@ class TestW3StringsToolkit(unittest.TestCase):
             manifest_path = rel_dir / f"{zip_path.stem}.manifest.json"
             self.assertTrue(manifest_path.exists())
             manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+            self.assertFalse(manifest["font_patch_included"])
+            self.assertEqual(manifest["thai_wrap_mode"], "none")
             self.assertEqual(manifest["progress"]["overall"]["translated"], 2)
             self.assertEqual(manifest["progress"]["overall"]["total"], 3983)
             self.assertEqual(
@@ -475,78 +499,134 @@ class TestW3StringsToolkit(unittest.TestCase):
 
 
 class TestThaiWrapHints(unittest.TestCase):
-    """Thai text has no spaces between words, so pack inserts U+200B hints."""
+    """Universal default ('none') emits zero break hints; 'hair' emits U+200A + U+00A0."""
 
-    def test_hints_only_add_invisible_boundaries(self) -> None:
+    def test_universal_none_strips_zwsp_and_hair_space(self) -> None:
+        dirty = "สร้าง\u200bความ\u200aเสียหาย {Damage} หน่วย ต่าง\u00a0ๆ"
+        cleaned = add_thai_break_hints(dirty, mode="none")
+        self.assertNotIn("\u200b", cleaned)
+        self.assertNotIn(HAIR_SPACE, cleaned)
+        self.assertEqual(cleaned, "สร้างความเสียหาย {Damage} หน่วย ต่าง ๆ")
+
+    def test_hair_mode_safety_rules_and_idempotence(self) -> None:
+        from unittest.mock import patch
+
+        def fake_tokenize(run: str, *, require_tokenizer: bool = False) -> list[str]:
+            # Intentionally test tricky boundaries: leading vowel เ, combining marks, yamok ๆ
+            mapping = {
+                "สร้างความเสียหายแก่ศัตรู": ["สร้าง", "ความเสียหาย", "แก่", "ศัตรู"],
+                "หน่วยแก่ยูนิตศัตรู": ["หน่วย", "แก่", "ยูนิต", "ศัตรู"],
+                "เงื่อนไขความสามารถ": ["เง", "ื่อนไข", "ความสามารถ"],  # เ + ื่อนไข must stay joined
+                "ต่าง": ["ต่าง"],
+                "ๆ": ["ๆ"],
+            }
+            return mapping.get(run, [run])
+
         samples = [
-            "สร้างความเสียหายแก่ศัตรู {Damage} หน่วยแก่ยูนิตศัตรู {MaxTargets} ตัว<br>เมื่อคุณแพ้ในรอบนี้",
-            "<keyword>ลงสนาม</keyword>: สร้างความเสียหาย {Damage} หน่วย",
-            "เงื่อนไขความสามารถที่กำหนดให้มีการ์ดในมือไม่เกินจำนวนที่ระบุ การ์ด จะถูกเน้น",
+            "สร้างความเสียหายแก่ศัตรู {Damage} หน่วยแก่ยูนิตศัตรู {MaxTargets} ตัว<br>ต่าง ๆ",
+            "<keyword>ลงสนาม</keyword>: เงื่อนไขความสามารถ {Damage}",
         ]
-        for s in samples:
-            hinted = add_thai_break_hints(s)
-            self.assertEqual(strip_thai_break_hints(hinted), s)
-            self.assertEqual(add_thai_break_hints(hinted), hinted)  # idempotent
-            if "{Damage}" in s:
-                self.assertIn("{Damage}", hinted)
-            if "<keyword>" in s:
-                self.assertIn("<keyword>", hinted)
-        # A long Thai phrase must actually receive hints (needs pythainlp;
-        # without it the helper is a documented no-op fallback).
-        joined = " ".join(add_thai_break_hints(s) for s in samples)
-        self.assertTrue(ZWSP not in joined or joined.count(ZWSP) >= 3)
-        self.assertTrue(len(joined) >= sum(len(s) for s in samples))
+        with patch("w3strings_tool.thai_wrap._tokenize_thai", side_effect=fake_tokenize):
+            for s in samples:
+                hinted = add_thai_break_hints(s, mode="hair")
+                self.assertNotIn("\u200b", hinted)
+                self.assertEqual(strip_thai_break_hints(hinted), s)
+                self.assertEqual(add_thai_break_hints(hinted, mode="hair"), hinted)
+                if "{Damage}" in s:
+                    self.assertIn("{Damage}", hinted)
+                if "<keyword>" in s:
+                    self.assertIn("<keyword>", hinted)
+                if "ต่าง ๆ" in s:
+                    self.assertIn("ต่าง" + NBSP + "ๆ", hinted)
+                if "เงื่อนไข" in s:
+                    self.assertIn("เงื่อนไข", hinted)  # เ not split from ื่อนไข
 
-    def test_pack_inserts_hints_and_no_thai_wrap_disables(self) -> None:
+    def test_pack_defaults_to_none_and_hair_uses_u200a(self) -> None:
         from w3strings_tool.validator import load_translations as _lt
 
         translations, _ = _lt(ROOT / "translations")
-        target_sid = 10003672  # Adrenaline keyword description
+        target_sid = 10003672
         self.assertIn(target_sid, translations)
         with tempfile.TemporaryDirectory() as tmp:
-            out = Path(tmp) / "en.w3strings"
+            out_default = Path(tmp) / "en_default.w3strings"
             rc = cli_main(
                 [
                     "pack",
                     "--source", str(ROOT / "extracted" / "all_strings.json"),
                     "--translated", str(ROOT / "translations"),
-                    "--out", str(out),
+                    "--out", str(out_default),
                     "--fallback-en",
                     "--skip-validate",
                 ]
             )
             self.assertEqual(rc, 0)
-            by_id = {e.string_id: e.text for e in decode_w3strings(out).entries}
+            by_id = {e.string_id: e.text for e in decode_w3strings(out_default).entries}
             got = by_id[target_sid]
-            self.assertEqual(strip_thai_break_hints(got), translations[target_sid][0])
-            default_hints = got.count(ZWSP)
+            self.assertNotIn("\u200b", got)
+            self.assertNotIn(HAIR_SPACE, got)
+            self.assertEqual(got, translations[target_sid][0])
 
-            out2 = Path(tmp) / "en_nowrap.w3strings"
-            rc2 = cli_main(
+            out_hair = Path(tmp) / "en_hair.w3strings"
+            rc_hair = cli_main(
                 [
                     "pack",
                     "--source", str(ROOT / "extracted" / "all_strings.json"),
                     "--translated", str(ROOT / "translations"),
-                    "--out", str(out2),
+                    "--out", str(out_hair),
                     "--fallback-en",
                     "--skip-validate",
-                    "--no-thai-wrap",
+                    "--thai-wrap", "hair",
                 ]
             )
-            self.assertEqual(rc2, 0)
-            by_id2 = {e.string_id: e.text for e in decode_w3strings(out2).entries}
-            self.assertEqual(by_id2[target_sid].count(ZWSP), 0)
-            # Visible text identical either way.
-            self.assertEqual(
-                strip_thai_break_hints(got), by_id2[target_sid]
-            )
-            # With pythainlp installed the default pack must add hints.
             try:
                 import pythainlp  # noqa: F401
-
-                self.assertGreater(default_hints, 0)
+                has_pythainlp = True
             except ImportError:
-                self.assertEqual(default_hints, 0)
+                has_pythainlp = False
+
+            if has_pythainlp:
+                self.assertEqual(rc_hair, 0)
+                by_id_hair = {e.string_id: e.text for e in decode_w3strings(out_hair).entries}
+                got_hair = by_id_hair[target_sid]
+                self.assertNotIn("\u200b", got_hair)
+                self.assertGreater(got_hair.count(HAIR_SPACE), 0)
+                self.assertEqual(strip_thai_break_hints(got_hair), got)
+            else:
+                self.assertEqual(rc_hair, 1)
+
+    def test_release_hair_mode_archive_naming(self) -> None:
+        from unittest.mock import patch
+
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_path = Path(tmp)
+            ext_dir = tmp_path / "extracted"
+            dist_dir = tmp_path / "dist"
+            rel_dir = tmp_path / "release"
+            meta_path = tmp_path / "mod_meta.json"
+            meta_path.write_text(
+                json.dumps({"mod_folder": "mod0000_GwentRemake_Thai", "version": "0.1.0", "target_mod_version": "0.1.2-beta"}),
+                encoding="utf-8",
+            )
+            self.assertEqual(cli_main(["extract", str(EN_W3STRINGS), "--out-dir", str(ext_dir)]), 0)
+            with patch("w3strings_tool.thai_wrap._tokenize_thai", side_effect=lambda run, **_: [run]):
+                rc = cli_main(
+                    [
+                        "release",
+                        "--source", str(ext_dir / "all_strings.json"),
+                        "--translated", str(ext_dir / "sheets"),
+                        "--meta", str(meta_path),
+                        "--dist-dir", str(dist_dir),
+                        "--release-dir", str(rel_dir),
+                        "--fallback-en",
+                        "--thai-wrap", "hair",
+                        "--allow-no-font-patch",
+                    ]
+                )
+            self.assertEqual(rc, 0)
+            zips = list(rel_dir.glob("*_ThaiWrap.zip"))
+            self.assertEqual(len(zips), 1)
+            manifest = json.loads((rel_dir / f"{zips[0].stem}.manifest.json").read_text(encoding="utf-8"))
+            self.assertEqual(manifest["thai_wrap_mode"], "hair")
 
 
 if __name__ == "__main__":

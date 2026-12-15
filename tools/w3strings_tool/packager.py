@@ -11,7 +11,7 @@ from pathlib import Path
 
 from .categorizer import SHEET_TABS
 from .codec import W3StringEntry, decode_w3strings, encode_w3strings
-from .thai_wrap import add_thai_break_hints
+from .thai_wrap import VALID_WRAP_MODES, add_thai_break_hints
 from .validator import load_source_records, load_translations, validate_translations
 
 DEFAULT_META_PATH = Path("nexus/mod_meta.json")
@@ -66,6 +66,14 @@ def _build_bbcode_progress(per_tab: dict[str, dict[str, object]], overall: dict[
     return "\n".join(lines)
 
 
+def _normalize_wrap_mode(thai_wrap: str | bool) -> str:
+    if isinstance(thai_wrap, bool):
+        return "hair" if thai_wrap else "none"
+    if thai_wrap not in VALID_WRAP_MODES:
+        raise ValueError(f"Unsupported thai_wrap mode {thai_wrap!r}; expected one of {VALID_WRAP_MODES}")
+    return thai_wrap
+
+
 def build_nexus_release(
     *,
     source_path: Path,
@@ -77,9 +85,12 @@ def build_nexus_release(
     fallback_en: bool = False,
     skip_validate: bool = False,
     lang: str = "en",
-    thai_wrap: bool = True,
+    thai_wrap: str | bool = "none",
+    require_font_patch: bool = True,
 ) -> dict[str, object]:
     """Validate, pack, integrity-check, and package a Nexus-ready .zip + manifest."""
+    wrap_mode = _normalize_wrap_mode(thai_wrap)
+
     file_meta, source_entries = load_source_records(source_path)
     translations, dupes = load_translations(translated_path)
     report = validate_translations(source_entries, translations, dupes)
@@ -111,11 +122,11 @@ def build_nexus_release(
         else:
             missing_count += 1
             final_text = en_text
-        # Thai has no spaces between words, so the SWF TextField cannot wrap
-        # inside a Thai phrase and cuts mid-word. Mark word boundaries with
-        # invisible U+200B hints (see thai_wrap) — visible text is unchanged.
-        if thai_wrap:
-            final_text = add_thai_break_hints(final_text)
+        final_text = add_thai_break_hints(
+            final_text,
+            mode=wrap_mode,
+            require_tokenizer=(wrap_mode == "hair"),
+        )
         packed_entries.append(W3StringEntry(string_id=sid, key_hash=key_hash, text=final_text))
 
     if missing_count > 0:
@@ -131,6 +142,21 @@ def build_nexus_release(
     target_lang = lang or str(file_meta.get("lang", "en"))
 
     content_dir = dist_dir / mod_folder / "content"
+    bundle_path = content_dir / "blob0.bundle"
+    meta_store_path = content_dir / "metadata.store"
+    if bundle_path.exists() != meta_store_path.exists():
+        raise ValueError(
+            "Incomplete font patch in dist content dir: blob0.bundle and metadata.store must both exist"
+        )
+    has_font_patch = bundle_path.exists() and meta_store_path.exists()
+    if require_font_patch and not has_font_patch:
+        raise ValueError(
+            f"Missing font patch files in {content_dir} (blob0.bundle and metadata.store). "
+            "Without them, ALL Thai text in Gwent Remake renders as squares (□□□). "
+            "Build them first with tools\\gwent_font_patch\\target\\release\\gwent-font-patch.exe "
+            "(or pass --allow-no-font-patch for a strings-only build)."
+        )
+
     w3_rel_path = f"mods/{mod_folder}/content/{target_lang}.w3strings"
     w3_out_path = content_dir / f"{target_lang}.w3strings"
     encode_w3strings(packed_entries, w3_out_path, lang=target_lang)
@@ -145,16 +171,10 @@ def build_nexus_release(
         if (exp.string_id, exp.key_hash, exp.text) != (got.string_id, got.key_hash, got.text):
             raise RuntimeError(f"Post-pack integrity mismatch at string ID {exp.string_id}")
 
-    bundle_path = content_dir / "blob0.bundle"
-    meta_store_path = content_dir / "metadata.store"
-    if bundle_path.exists() != meta_store_path.exists():
-        raise ValueError(
-            "Incomplete font patch in dist content dir: blob0.bundle and metadata.store must both exist"
-        )
-    has_font_patch = bundle_path.exists() and meta_store_path.exists()
-
     release_dir.mkdir(parents=True, exist_ok=True)
     zip_stem = f"{archive_prefix}_v{rel_version}_for_GR{target_ver_short}"
+    if wrap_mode == "hair":
+        zip_stem += "_ThaiWrap"
     zip_path = release_dir / f"{zip_stem}.zip"
 
     archive_entries = [w3_rel_path]
@@ -201,6 +221,7 @@ def build_nexus_release(
         "archive_sha256": _sha256_file(zip_path),
         "archive_entries": archive_entries,
         "font_patch_included": has_font_patch,
+        "thai_wrap_mode": wrap_mode,
         "w3strings_path_in_archive": w3_rel_path,
         "w3strings_size_bytes": w3_out_path.stat().st_size,
         "w3strings_sha256": _sha256_file(w3_out_path),

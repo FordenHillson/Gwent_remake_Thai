@@ -1,7 +1,7 @@
 # Original mod binaries & archives (never commit)
 *.zip
 mods/
-bin/
+/bin/
 *.bundle
 *.cache
 *.rsblob

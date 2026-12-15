@@ -1,10 +1,9 @@
 [package]
 name = "gwent-font-patch"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2021"
 
 [dependencies]
-thaiw3-core = { path = "../../../ThaiW3Setup/crates/thaiw3-core" }
 flate2 = { version = "1", features = ["rust_backend"] }
 crc32fast = "1"
 

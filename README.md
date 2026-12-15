@@ -70,7 +70,9 @@
 .\w3strings.cmd pack --source extracted\all_strings.json --translated translations\ --out dist\mod0000_GwentRemake_Thai\content\en.w3strings --fallback-en
 ```
 - `--fallback-en` จะใช้ข้อความภาษาอังกฤษต้นฉบับสำหรับแถวที่ยังไม่ได้แปล (สามารถทดลองเปิดเล่นในเกมได้ทันทีแม้ยังแปลไม่ครบ 100%)
-- **การตัดบรรทัดภาษาไทย (Thai line wrap):** ภาษาไทยไม่มีช่องว่างระหว่างคำ ระบบตัดบรรทัดของ UI (Flash TextField) จึงตัดได้เฉพาะที่ช่องว่าง/อักขระพิเศษ ผลคือประโยคภาษาไทยที่ยาวกว่ากล่องจะถูกตัดกลางคำ วิธีแก้คือตอนแพ็กจะแทรกตัวอักษร **U+200B (ZWSP)** ที่มองไม่เห็นไว้ระหว่างคำ (ตัดคำด้วย PyThaiNLP) เพื่อบอกเกมว่าจุดใดตัดบรรทัดได้ ข้อความที่มองเห็นไม่เปลี่ยนแปลง และไฟล์ CSV ในการแปลยังสะอาดเหมือนเดิม ติดตั้งครั้งเดียวด้วย `pip install -r requirements.txt` (ต้องมีอินเทอร์เน็ตตอนติดตั้งครั้งแรก) ใช้ `--no-thai-wrap` ในคำสั่ง `pack`/`release` เพื่อปิดพฤติกรรมนี้ได้ หากไม่ได้ติดตั้ง PyThaiNLP ระบบจะข้ามขั้นตอนนี้และแพ็กข้อความตามเดิม
+- **การตัดบรรทัดภาษาไทย (`--thai-wrap`):**
+  - `--thai-wrap none` (**ค่าเริ่มต้น / Universal**): ไม่แทรกอักขระซ่อนใดๆ ปลอดภัย **0 สี่เหลี่ยม** กับม็อดฟอนต์ไทยทุกเจ้า (ทั้ง **ThaiW3Setup** และม็อดฟอนต์ไทยจาก Nexus/w3tu)
+  - `--thai-wrap hair` (**สำหรับ ThaiW3Setup**): ตัดคำด้วย PyThaiNLP แล้วแทรก **U+200A (Hair Space)** + **U+00A0 หน้า `ๆ`** ให้ตรงกับฟอนต์ของ ThaiW3Setup เพื่อให้ Scaleform ตัดบรรทัดตามคำได้เนียน (ต้องติดตั้ง `pip install -r requirements.txt` และห้ามใช้กับม็อดฟอนต์ไทยเจ้าอื่นที่ไม่มี glyph `U+200A`)
 
 ### 5. สร้างแพ็กเกจ `.zip` สำหรับอัปโหลดขึ้น Nexus Mods
 ```powershell
@@ -101,14 +103,16 @@
 cd tools/gwent_font_patch
 cargo build --release --bin gwent-font-patch --bin verify_patch
 
-# สร้าง blob0.bundle + metadata.store ลงโฟลเดอร์เดียวกับ en.w3strings
+# สร้าง blob0.bundle + metadata.store ลงโฟลเดอร์เดียวกับ en.w3strings (build ได้อิสระบนทุกเครื่อง)
 .\target\release\gwent-font-patch.exe `
-  --source-bundle "..\..\mods\modgwent-remake\content\blob0.bundle" `
   --out-dir "..\..\dist\mod0000_GwentRemake_Thai\content" `
   --game-dir "C:\Program Files (x86)\Steam\steamapps\common\The Witcher 3"
 
 # ตรวจสอบโครงสร้าง CR2W / CRC / font bindings
 .\target\release\verify_patch.exe "..\..\dist\mod0000_GwentRemake_Thai\content\blob0.bundle"
+
+# ตรวจสอบความพร้อมของเครื่อง (ไฟล์ม็อด 3 ไฟล์, mods.settings, ฟอนต์ไทย และรองรับ U+200A หรือไม่)
+.\target\release\gwent-font-patch.exe --diagnose --game-dir "C:\Program Files (x86)\Steam\steamapps\common\The Witcher 3"
 ```
 
 ---

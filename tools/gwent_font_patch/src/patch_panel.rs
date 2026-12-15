@@ -19,6 +19,7 @@
 //! exports), which is what an earlier build of this tool did.
 
 use std::collections::{HashMap, HashSet};
+use std::fmt;
 use std::io::Write;
 
 use flate2::Decompress;
@@ -26,7 +27,35 @@ use flate2::write::ZlibEncoder;
 use flate2::Compression;
 use flate2::Status;
 
-use thaiw3_core::swf_font::SwfFontError;
+#[derive(Debug)]
+pub enum SwfFontError {
+    Invalid(String),
+    Io(std::io::Error),
+}
+
+impl fmt::Display for SwfFontError {
+    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
+        match self {
+            SwfFontError::Invalid(msg) => write!(f, "{msg}"),
+            SwfFontError::Io(err) => write!(f, "I/O error: {err}"),
+        }
+    }
+}
+
+impl std::error::Error for SwfFontError {
+    fn source(&self) -> Option<&(dyn std::error::Error + 'static)> {
+        match self {
+            SwfFontError::Io(err) => Some(err),
+            SwfFontError::Invalid(_) => None,
+        }
+    }
+}
+
+impl From<std::io::Error> for SwfFontError {
+    fn from(err: std::io::Error) -> Self {
+        SwfFontError::Io(err)
+    }
+}
 
 const EMPTY_RECT: &[u8] = &[0x00];
 
@@ -1175,15 +1204,56 @@ pub fn donor_body(donor_redswf: &[u8]) -> Result<Vec<u8>, SwfFontError> {
     Err(SwfFontError::Invalid("donor fonts_en has no SWF DefineFont3 stream".into()))
 }
 
+/// Summary of a Witcher 3 `fonts_en.redswf` file's Thai and word-wrap glyph support.
+#[derive(Debug, Clone)]
+pub struct FontInspection {
+    pub has_thai: bool,
+    pub has_hair_space: bool,
+    pub has_zwsp: bool,
+    pub face_names: Vec<String>,
+}
+
+/// Inspect `fonts_en.redswf` for Thai glyph coverage, `U+200A` (Hair Space), and `U+200B` (ZWSP).
+pub fn inspect_fonts_en(donor_redswf: &[u8]) -> Option<FontInspection> {
+    let body = donor_body(donor_redswf).ok()?;
+    let mut thai_faces = 0usize;
+    let mut all_thai_have_hair = true;
+    let mut any_zwsp = false;
+    let mut face_names = Vec::new();
+
+    for (code, s, l) in tags(&body) {
+        if code != 75 {
+            continue;
+        }
+        let Ok(f) = read_font3(&body[s..s + l]) else {
+            continue;
+        };
+        let clean = strip_leading_control(&f.name()).to_string();
+        if !face_names.contains(&clean) {
+            face_names.push(clean);
+        }
+        if thai_glyph_count(&f) >= 50 {
+            thai_faces += 1;
+            if !f.codes.contains(&0x200A) {
+                all_thai_have_hair = false;
+            }
+            if f.codes.contains(&0x200B) {
+                any_zwsp = true;
+            }
+        }
+    }
+
+    Some(FontInspection {
+        has_thai: thai_faces > 0,
+        has_hair_space: thai_faces > 0 && all_thai_have_hair,
+        has_zwsp: any_zwsp,
+        face_names,
+    })
+}
+
 /// Returns true if `donor_redswf` contains at least one DefineFont3 face with >= 50 Thai glyphs.
 pub fn has_thai_fonts(donor_redswf: &[u8]) -> bool {
-    let Ok(body) = donor_body(donor_redswf) else {
-        return false;
-    };
-    tags(&body).into_iter().any(|(code, s, l)| {
-        code == 75
-            && read_font3(&body[s..s + l])
-                .map(|f| thai_glyph_count(&f) >= 50)
-                .unwrap_or(false)
-    })
+    inspect_fonts_en(donor_redswf)
+        .map(|info| info.has_thai)
+        .unwrap_or(false)
 }

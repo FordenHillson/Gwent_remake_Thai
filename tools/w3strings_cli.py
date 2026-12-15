@@ -342,23 +342,31 @@ def cmd_pack(args: argparse.Namespace) -> int:
     fallback_count = 0
     missing_ids: list[int] = []
 
-    for entry in source_entries:
-        sid = int(entry["string_id"])
-        key_hash = entry.get("key_hash")
-        en_text = entry["en_text"]
-        th_text, _ = translations.get(sid, ("", "Todo"))
-        if th_text.strip():
-            final_text = th_text
-            translated_count += 1
-        elif args.fallback_en:
-            final_text = en_text
-            fallback_count += 1
-        else:
-            missing_ids.append(sid)
-            final_text = en_text
-        if not args.no_thai_wrap:
-            final_text = add_thai_break_hints(final_text)
-        packed_entries.append(W3StringEntry(string_id=sid, key_hash=key_hash, text=final_text))
+    wrap_mode = "none" if args.no_thai_wrap else args.thai_wrap
+    try:
+        for entry in source_entries:
+            sid = int(entry["string_id"])
+            key_hash = entry.get("key_hash")
+            en_text = entry["en_text"]
+            th_text, _ = translations.get(sid, ("", "Todo"))
+            if th_text.strip():
+                final_text = th_text
+                translated_count += 1
+            elif args.fallback_en:
+                final_text = en_text
+                fallback_count += 1
+            else:
+                missing_ids.append(sid)
+                final_text = en_text
+            final_text = add_thai_break_hints(
+                final_text,
+                mode=wrap_mode,
+                require_tokenizer=(wrap_mode == "hair"),
+            )
+            packed_entries.append(W3StringEntry(string_id=sid, key_hash=key_hash, text=final_text))
+    except (RuntimeError, ValueError) as exc:
+        print(f"Aborting pack: {exc}", file=sys.stderr)
+        return 1
 
     if missing_ids:
         print(
@@ -371,14 +379,23 @@ def cmd_pack(args: argparse.Namespace) -> int:
     lang = args.lang or meta.get("lang", "en")
     encode_w3strings(packed_entries, out_path, lang=lang)
     print(
-        f"Packed {len(packed_entries)} strings ({translated_count} TH, {fallback_count} EN fallback) "
+        f"Packed {len(packed_entries)} strings ({translated_count} TH, {fallback_count} EN fallback, thai-wrap={wrap_mode}) "
         f"-> {out_path} ({out_path.stat().st_size:,} bytes)"
     )
+    if not (out_path.parent / "blob0.bundle").is_file() or not (out_path.parent / "metadata.store").is_file():
+        print(
+            f"[WARNING] Missing blob0.bundle or metadata.store in {out_path.parent}.\n"
+            "  Without the font patch, ALL Thai text in Gwent Remake renders as squares (□□□).\n"
+            "  Build them with: tools\\gwent_font_patch\\target\\release\\gwent-font-patch.exe "
+            f"--out-dir \"{out_path.parent}\" --game-dir \"<The Witcher 3>\"",
+            file=sys.stderr,
+        )
     return 0
 
 
 def cmd_release(args: argparse.Namespace) -> int:
     meta = load_mod_meta(Path(args.meta) if args.meta else None)
+    wrap_mode = "none" if args.no_thai_wrap else args.thai_wrap
     try:
         manifest = build_nexus_release(
             source_path=Path(args.source),
@@ -390,17 +407,21 @@ def cmd_release(args: argparse.Namespace) -> int:
             fallback_en=args.fallback_en,
             skip_validate=args.skip_validate,
             lang=args.lang,
-            thai_wrap=not args.no_thai_wrap,
+            thai_wrap=wrap_mode,
+            require_font_patch=not args.allow_no_font_patch,
         )
-    except ValueError as exc:
+    except (ValueError, RuntimeError) as exc:
         print(f"Release failed: {exc}", file=sys.stderr)
         return 1
 
     ov = manifest["progress"]["overall"]
+    fp_status = "INCLUDED (blob0.bundle + metadata.store)" if manifest["font_patch_included"] else "MISSING (--allow-no-font-patch)"
     print(f"Built Nexus release v{manifest['version']} ({ov['translated']}/{ov['total']} TH, {ov['percent']:.1f}%)")
-    print(f"  Archive : {manifest['archive_file']} ({manifest['archive_size_bytes']:,} bytes)")
-    print(f"  SHA-256 : {manifest['archive_sha256']}")
-    print(f"  Manifest: {manifest['manifest_file']}")
+    print(f"  Font patch: {fp_status}")
+    print(f"  Thai wrap : {manifest['thai_wrap_mode']}")
+    print(f"  Archive   : {manifest['archive_file']} ({manifest['archive_size_bytes']:,} bytes)")
+    print(f"  SHA-256   : {manifest['archive_sha256']}")
+    print(f"  Manifest  : {manifest['manifest_file']}")
     return 0
 
 
@@ -521,9 +542,15 @@ def build_parser() -> argparse.ArgumentParser:
     p_pack.add_argument("--fallback-en", action="store_true", help="Use English text for untranslated rows")
     p_pack.add_argument("--skip-validate", action="store_true", help="Skip tag/placeholder validation")
     p_pack.add_argument(
+        "--thai-wrap",
+        choices=["none", "hair"],
+        default="none",
+        help="Thai word-wrap mode: 'none' (default, Universal for all font mods) or 'hair' (U+200A + U+00A0 for ThaiW3Setup)",
+    )
+    p_pack.add_argument(
         "--no-thai-wrap",
         action="store_true",
-        help="Do not insert U+200B word-boundary hints into Thai text (default: insert, so the game wraps at word boundaries instead of mid-word)",
+        help="Deprecated alias for --thai-wrap none",
     )
     p_pack.set_defaults(func=cmd_pack)
 
@@ -538,9 +565,20 @@ def build_parser() -> argparse.ArgumentParser:
     p_rel.add_argument("--fallback-en", action="store_true", help="Use English text for untranslated rows")
     p_rel.add_argument("--skip-validate", action="store_true", help="Skip tag/placeholder validation")
     p_rel.add_argument(
+        "--thai-wrap",
+        choices=["none", "hair"],
+        default="none",
+        help="Thai word-wrap mode: 'none' (default, Universal for all font mods) or 'hair' (U+200A + U+00A0 for ThaiW3Setup)",
+    )
+    p_rel.add_argument(
         "--no-thai-wrap",
         action="store_true",
-        help="Do not insert U+200B word-boundary hints into Thai text (default: insert)",
+        help="Deprecated alias for --thai-wrap none",
+    )
+    p_rel.add_argument(
+        "--allow-no-font-patch",
+        action="store_true",
+        help="Allow building a strings-only archive when blob0.bundle/metadata.store are missing",
     )
     p_rel.set_defaults(func=cmd_release)
 
