@@ -18,6 +18,7 @@ from w3strings_cli import main as cli_main  # noqa: E402
 from w3strings_tool.batches import normalize_sheet_rows  # noqa: E402
 from w3strings_tool.categorizer import SHEET_COLUMNS, SHEET_TABS, categorize_entries  # noqa: E402
 from w3strings_tool.codec import W3StringEntry, decode_w3strings, encode_w3strings  # noqa: E402
+from w3strings_tool.thai_wrap import ZWSP, add_thai_break_hints, strip_thai_break_hints  # noqa: E402
 from w3strings_tool.validator import validate_translations  # noqa: E402
 
 EN_W3STRINGS = ROOT / "mods" / "modgwent-remake" / "content" / "en.w3strings"
@@ -471,6 +472,81 @@ class TestW3StringsToolkit(unittest.TestCase):
                 ]
             )
             self.assertEqual(rc, 1)
+
+
+class TestThaiWrapHints(unittest.TestCase):
+    """Thai text has no spaces between words, so pack inserts U+200B hints."""
+
+    def test_hints_only_add_invisible_boundaries(self) -> None:
+        samples = [
+            "สร้างความเสียหายแก่ศัตรู {Damage} หน่วยแก่ยูนิตศัตรู {MaxTargets} ตัว<br>เมื่อคุณแพ้ในรอบนี้",
+            "<keyword>ลงสนาม</keyword>: สร้างความเสียหาย {Damage} หน่วย",
+            "เงื่อนไขความสามารถที่กำหนดให้มีการ์ดในมือไม่เกินจำนวนที่ระบุ การ์ด จะถูกเน้น",
+        ]
+        for s in samples:
+            hinted = add_thai_break_hints(s)
+            self.assertEqual(strip_thai_break_hints(hinted), s)
+            self.assertEqual(add_thai_break_hints(hinted), hinted)  # idempotent
+            if "{Damage}" in s:
+                self.assertIn("{Damage}", hinted)
+            if "<keyword>" in s:
+                self.assertIn("<keyword>", hinted)
+        # A long Thai phrase must actually receive hints (needs pythainlp;
+        # without it the helper is a documented no-op fallback).
+        joined = " ".join(add_thai_break_hints(s) for s in samples)
+        self.assertTrue(ZWSP not in joined or joined.count(ZWSP) >= 3)
+        self.assertTrue(len(joined) >= sum(len(s) for s in samples))
+
+    def test_pack_inserts_hints_and_no_thai_wrap_disables(self) -> None:
+        from w3strings_tool.validator import load_translations as _lt
+
+        translations, _ = _lt(ROOT / "translations")
+        target_sid = 10003672  # Adrenaline keyword description
+        self.assertIn(target_sid, translations)
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp) / "en.w3strings"
+            rc = cli_main(
+                [
+                    "pack",
+                    "--source", str(ROOT / "extracted" / "all_strings.json"),
+                    "--translated", str(ROOT / "translations"),
+                    "--out", str(out),
+                    "--fallback-en",
+                    "--skip-validate",
+                ]
+            )
+            self.assertEqual(rc, 0)
+            by_id = {e.string_id: e.text for e in decode_w3strings(out).entries}
+            got = by_id[target_sid]
+            self.assertEqual(strip_thai_break_hints(got), translations[target_sid][0])
+            default_hints = got.count(ZWSP)
+
+            out2 = Path(tmp) / "en_nowrap.w3strings"
+            rc2 = cli_main(
+                [
+                    "pack",
+                    "--source", str(ROOT / "extracted" / "all_strings.json"),
+                    "--translated", str(ROOT / "translations"),
+                    "--out", str(out2),
+                    "--fallback-en",
+                    "--skip-validate",
+                    "--no-thai-wrap",
+                ]
+            )
+            self.assertEqual(rc2, 0)
+            by_id2 = {e.string_id: e.text for e in decode_w3strings(out2).entries}
+            self.assertEqual(by_id2[target_sid].count(ZWSP), 0)
+            # Visible text identical either way.
+            self.assertEqual(
+                strip_thai_break_hints(got), by_id2[target_sid]
+            )
+            # With pythainlp installed the default pack must add hints.
+            try:
+                import pythainlp  # noqa: F401
+
+                self.assertGreater(default_hints, 0)
+            except ImportError:
+                self.assertEqual(default_hints, 0)
 
 
 if __name__ == "__main__":

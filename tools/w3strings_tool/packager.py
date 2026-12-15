@@ -11,6 +11,7 @@ from pathlib import Path
 
 from .categorizer import SHEET_TABS
 from .codec import W3StringEntry, decode_w3strings, encode_w3strings
+from .thai_wrap import add_thai_break_hints
 from .validator import load_source_records, load_translations, validate_translations
 
 DEFAULT_META_PATH = Path("nexus/mod_meta.json")
@@ -76,6 +77,7 @@ def build_nexus_release(
     fallback_en: bool = False,
     skip_validate: bool = False,
     lang: str = "en",
+    thai_wrap: bool = True,
 ) -> dict[str, object]:
     """Validate, pack, integrity-check, and package a Nexus-ready .zip + manifest."""
     file_meta, source_entries = load_source_records(source_path)
@@ -109,6 +111,11 @@ def build_nexus_release(
         else:
             missing_count += 1
             final_text = en_text
+        # Thai has no spaces between words, so the SWF TextField cannot wrap
+        # inside a Thai phrase and cuts mid-word. Mark word boundaries with
+        # invisible U+200B hints (see thai_wrap) — visible text is unchanged.
+        if thai_wrap:
+            final_text = add_thai_break_hints(final_text)
         packed_entries.append(W3StringEntry(string_id=sid, key_hash=key_hash, text=final_text))
 
     if missing_count > 0:

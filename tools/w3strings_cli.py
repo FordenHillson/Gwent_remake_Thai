@@ -27,6 +27,7 @@ from w3strings_tool.codec import (
     encode_w3strings,
 )
 from w3strings_tool.packager import build_nexus_release, load_mod_meta
+from w3strings_tool.thai_wrap import add_thai_break_hints
 from w3strings_tool.validator import (
     load_source_records,
     load_translations,
@@ -355,7 +356,8 @@ def cmd_pack(args: argparse.Namespace) -> int:
         else:
             missing_ids.append(sid)
             final_text = en_text
-
+        if not args.no_thai_wrap:
+            final_text = add_thai_break_hints(final_text)
         packed_entries.append(W3StringEntry(string_id=sid, key_hash=key_hash, text=final_text))
 
     if missing_ids:
@@ -388,6 +390,7 @@ def cmd_release(args: argparse.Namespace) -> int:
             fallback_en=args.fallback_en,
             skip_validate=args.skip_validate,
             lang=args.lang,
+            thai_wrap=not args.no_thai_wrap,
         )
     except ValueError as exc:
         print(f"Release failed: {exc}", file=sys.stderr)
@@ -517,6 +520,11 @@ def build_parser() -> argparse.ArgumentParser:
     p_pack.add_argument("--lang", default="en", help="Target language key (default: en)")
     p_pack.add_argument("--fallback-en", action="store_true", help="Use English text for untranslated rows")
     p_pack.add_argument("--skip-validate", action="store_true", help="Skip tag/placeholder validation")
+    p_pack.add_argument(
+        "--no-thai-wrap",
+        action="store_true",
+        help="Do not insert U+200B word-boundary hints into Thai text (default: insert, so the game wraps at word boundaries instead of mid-word)",
+    )
     p_pack.set_defaults(func=cmd_pack)
 
     p_rel = sub.add_parser("release", help="Build Nexus-ready .zip archive and release manifest")
@@ -529,6 +537,11 @@ def build_parser() -> argparse.ArgumentParser:
     p_rel.add_argument("--lang", default="en", help="Target language key (default: en)")
     p_rel.add_argument("--fallback-en", action="store_true", help="Use English text for untranslated rows")
     p_rel.add_argument("--skip-validate", action="store_true", help="Skip tag/placeholder validation")
+    p_rel.add_argument(
+        "--no-thai-wrap",
+        action="store_true",
+        help="Do not insert U+200B word-boundary hints into Thai text (default: insert)",
+    )
     p_rel.set_defaults(func=cmd_release)
 
     p_pull = sub.add_parser("pull-sheet", help="Pull latest translations from Google Sheet into local CSVs")

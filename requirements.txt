@@ -1,0 +1,5 @@
+# Optional but recommended: enables Thai word-boundary hints (U+200B) at pack
+# time so the game wraps Thai text between words instead of mid-word.
+# Without it, pack/release still work — Thai strings are packed unchanged.
+# Install once with:  pip install -r requirements.txt
+pythainlp>=4.0
