@@ -2,11 +2,11 @@
   "batch_info": {
     "tab": "3_UI_Settings",
     "batch_number": 7,
-    "total_batches": 16,
+    "total_batches": 35,
     "count": 10,
     "string_id_range": [
-      10003890,
-      10003899
+      10004046,
+      10004055
     ]
   },
   "instructions_for_ai": [
@@ -101,94 +101,94 @@
   },
   "items": [
     {
-      "string_id": 10003890,
-      "sub_type": "UI / Deck Builder",
-      "context": "Match Banners & Round Results",
-      "en_text": "DRAW",
+      "string_id": 10004046,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Beast boost",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003891,
-      "sub_type": "UI / Deck Builder",
-      "context": "Match Banners & Round Results",
-      "en_text": "YOUR OPPONENT WON THE ROUND",
+      "string_id": 10004047,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Beasts per turn",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003892,
-      "sub_type": "UI / Deck Builder",
-      "context": "Match Banners & Round Results",
-      "en_text": "NEXT ROUND",
+      "string_id": 10004048,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Bleed",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003893,
-      "sub_type": "UI / Deck Builder",
-      "context": "Match Banners & Round Results",
-      "en_text": "YOU WON THE ROUND!",
+      "string_id": 10004049,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Bleeding damage",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003894,
-      "sub_type": "UI / Deck Builder",
-      "context": "Warnings & Confirmations",
-      "en_text": "No",
+      "string_id": 10004050,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Bleeding enemy",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003895,
-      "sub_type": "UI / Deck Builder",
-      "context": "Warnings & Confirmations",
-      "en_text": "Yes",
+      "string_id": 10004051,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Bleeding per pirate",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003896,
-      "sub_type": "UI / Deck Builder",
-      "context": "Warnings & Confirmations",
-      "en_text": "Are you sure you don't want to redraw any more cards?<br>You can still redraw {0} card(s).",
-      "th_text": "",
-      "tags_placeholders": "{0} | <br> x1",
-      "notes": ""
-    },
-    {
-      "string_id": 10003897,
-      "sub_type": "UI / Deck Builder",
-      "context": "Warnings & Confirmations",
-      "en_text": "Redrawing Cards",
+      "string_id": 10004052,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Bleeding right",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003898,
-      "sub_type": "UI / Deck Builder",
-      "context": "Warnings & Confirmations",
-      "en_text": "Using an order or a leader ability will force you to play a card. Are you sure you want to play another turn?",
+      "string_id": 10004053,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Bleeding turns",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003899,
-      "sub_type": "UI / Deck Builder",
-      "context": "Warnings & Confirmations",
-      "en_text": "You might be overcommitting",
+      "string_id": 10004054,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Bloodthirst boost",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
+    },
+    {
+      "string_id": 10004055,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Bloodthirst damage",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": "Added in 0.2.0"
     }
   ]
 }

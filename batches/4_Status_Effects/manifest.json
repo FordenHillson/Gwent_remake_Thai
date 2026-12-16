@@ -2,7 +2,7 @@
   "tab": "4_Status_Effects",
   "batch_size": 10,
   "include_translated": false,
-  "total_items": 16,
+  "total_items": 14,
   "total_batches": 2,
   "glossary_count": 79,
   "batches": [
@@ -11,17 +11,17 @@
       "batch_number": 1,
       "count": 10,
       "string_id_range": [
-        10003655,
-        10003664
+        10004375,
+        10004384
       ]
     },
     {
       "file": "4_Status_Effects_batch_02.json",
       "batch_number": 2,
-      "count": 6,
+      "count": 4,
       "string_id_range": [
-        10003665,
-        10003670
+        10004385,
+        10004388
       ]
     }
   ]

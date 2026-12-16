@@ -1,0 +1,28 @@
+{
+  "tab": "5_Card_Names",
+  "batch_size": 10,
+  "include_translated": false,
+  "total_items": 14,
+  "total_batches": 2,
+  "glossary_count": 79,
+  "batches": [
+    {
+      "file": "5_Card_Names_batch_01.json",
+      "batch_number": 1,
+      "count": 10,
+      "string_id_range": [
+        10004335,
+        10004362
+      ]
+    },
+    {
+      "file": "5_Card_Names_batch_02.json",
+      "batch_number": 2,
+      "count": 4,
+      "string_id_range": [
+        10004365,
+        10004374
+      ]
+    }
+  ]
+}

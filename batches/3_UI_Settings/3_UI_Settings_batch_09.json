@@ -2,11 +2,11 @@
   "batch_info": {
     "tab": "3_UI_Settings",
     "batch_number": 9,
-    "total_batches": 16,
+    "total_batches": 35,
     "count": 10,
     "string_id_range": [
-      10003910,
-      10003919
+      10004066,
+      10004075
     ]
   },
   "instructions_for_ai": [
@@ -101,94 +101,94 @@
   },
   "items": [
     {
-      "string_id": 10003910,
-      "sub_type": "UI / Deck Builder",
-      "context": "Deck Builder Labels & Tooltips",
-      "en_text": "ALL",
+      "string_id": 10004066,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Boost limit",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003911,
-      "sub_type": "UI / Deck Builder",
-      "context": "Deck Builder Labels & Tooltips",
-      "en_text": "COLOR",
+      "string_id": 10004067,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Boost per beast",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003912,
-      "sub_type": "UI / Deck Builder",
-      "context": "Deck Builder Labels & Tooltips",
-      "en_text": "FACTION",
+      "string_id": 10004068,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Boost per boosted unit",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003913,
-      "sub_type": "UI / Deck Builder",
-      "context": "Deck Builder Labels & Tooltips",
-      "en_text": "OWNERSHIP",
+      "string_id": 10004069,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Boost per category",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003914,
-      "sub_type": "UI / Deck Builder",
-      "context": "Deck Builder Labels & Tooltips",
-      "en_text": "RARITY",
+      "string_id": 10004070,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Boost per charge",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003915,
-      "sub_type": "UI / Deck Builder",
-      "context": "Deck Builder Labels & Tooltips",
-      "en_text": "CARD TYPE",
+      "string_id": 10004071,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Boost per copy",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003916,
-      "sub_type": "UI / Deck Builder",
-      "context": "Deck Builder Labels & Tooltips",
-      "en_text": "END MULLIGAN",
+      "string_id": 10004072,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Boost per damaged",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003917,
-      "sub_type": "UI / Deck Builder",
-      "context": "Deck Builder Labels & Tooltips",
-      "en_text": "REDRAWS REMAINING",
+      "string_id": 10004073,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Boost per fruit",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003918,
-      "sub_type": "UI / Deck Builder",
-      "context": "Deck Builder Labels & Tooltips",
-      "en_text": "COMPLETED",
+      "string_id": 10004074,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Boost per gold",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003919,
-      "sub_type": "UI / Deck Builder",
-      "context": "Deck Builder Labels & Tooltips",
-      "en_text": "ROUND",
+      "string_id": 10004075,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Boost per knight",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     }
   ]
 }

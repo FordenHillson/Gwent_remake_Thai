@@ -2,11 +2,11 @@
   "batch_info": {
     "tab": "3_UI_Settings",
     "batch_number": 3,
-    "total_batches": 16,
+    "total_batches": 35,
     "count": 10,
     "string_id_range": [
-      10003850,
-      10003859
+      10004006,
+      10004015
     ]
   },
   "instructions_for_ai": [
@@ -101,94 +101,94 @@
   },
   "items": [
     {
-      "string_id": 10003850,
-      "sub_type": "UI / Deck Builder",
-      "context": "Card Filters",
-      "en_text": "All",
+      "string_id": 10004006,
+      "sub_type": "Balance Council UI",
+      "context": "Balance Council",
+      "en_text": "CHANGES",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003851,
-      "sub_type": "UI / Deck Builder",
-      "context": "Card Filters",
-      "en_text": "Monsters",
+      "string_id": 10004007,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Adjacent damage",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003852,
-      "sub_type": "UI / Deck Builder",
-      "context": "Card Filters",
-      "en_text": "Neutral",
+      "string_id": 10004008,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Adrenaline count",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003853,
-      "sub_type": "UI / Deck Builder",
-      "context": "Card Filters",
-      "en_text": "Nilfgaard",
+      "string_id": 10004009,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Adrenaline damage",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003854,
-      "sub_type": "UI / Deck Builder",
-      "context": "Card Filters",
-      "en_text": "Northern Realms",
+      "string_id": 10004010,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Adrenaline draw",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003855,
-      "sub_type": "UI / Deck Builder",
-      "context": "Card Filters",
-      "en_text": "Scoia'tael",
+      "string_id": 10004011,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Adrenaline units",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003856,
-      "sub_type": "UI / Deck Builder",
-      "context": "Card Filters",
-      "en_text": "Skellige",
+      "string_id": 10004012,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Ally boost",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003857,
-      "sub_type": "UI / Deck Builder",
-      "context": "Card Filters",
-      "en_text": "Multiple",
+      "string_id": 10004013,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Ally factor",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003858,
-      "sub_type": "UI / Deck Builder",
-      "context": "Card Filters",
-      "en_text": "All",
+      "string_id": 10004014,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Ambush boost",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003859,
-      "sub_type": "UI / Deck Builder",
-      "context": "Card Filters",
-      "en_text": "New",
+      "string_id": 10004015,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Ambush damage",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     }
   ]
 }

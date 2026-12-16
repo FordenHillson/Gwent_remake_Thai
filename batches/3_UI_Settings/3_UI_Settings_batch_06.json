@@ -2,11 +2,11 @@
   "batch_info": {
     "tab": "3_UI_Settings",
     "batch_number": 6,
-    "total_batches": 16,
+    "total_batches": 35,
     "count": 10,
     "string_id_range": [
-      10003880,
-      10003889
+      10004036,
+      10004045
     ]
   },
   "instructions_for_ai": [
@@ -101,94 +101,94 @@
   },
   "items": [
     {
-      "string_id": 10003880,
-      "sub_type": "UI / Deck Builder",
-      "context": "Match Banners & Round Results",
-      "en_text": "VICTORY",
+      "string_id": 10004036,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Barricade charges",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003881,
-      "sub_type": "UI / Deck Builder",
-      "context": "Match Banners & Round Results",
-      "en_text": "YOUR TURN!",
+      "string_id": 10004037,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Barricade cooldown",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003882,
-      "sub_type": "UI / Deck Builder",
-      "context": "Match Banners & Round Results",
-      "en_text": "Card Manipulation Ability",
+      "string_id": 10004038,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Barricade damage",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003883,
-      "sub_type": "UI / Deck Builder",
-      "context": "Match Banners & Round Results",
-      "en_text": "Defensive Ability",
+      "string_id": 10004039,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Base boost",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003884,
-      "sub_type": "UI / Deck Builder",
-      "context": "Match Banners & Round Results",
-      "en_text": "Offensive Ability",
+      "string_id": 10004040,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Base damage",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003885,
-      "sub_type": "UI / Deck Builder",
-      "context": "Match Banners & Round Results",
-      "en_text": "Spawning Ability",
+      "string_id": 10004041,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Base draw",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003886,
-      "sub_type": "UI / Deck Builder",
-      "context": "Match Banners & Round Results",
-      "en_text": "Utility Ability",
+      "string_id": 10004042,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Base gain",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003887,
-      "sub_type": "UI / Deck Builder",
-      "context": "Match Banners & Round Results",
-      "en_text": "FINAL ROUND",
+      "string_id": 10004043,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Base provision",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003888,
-      "sub_type": "UI / Deck Builder",
-      "context": "Match Banners & Round Results",
-      "en_text": "ROUND 1",
+      "string_id": 10004044,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Base step",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003889,
-      "sub_type": "UI / Deck Builder",
-      "context": "Match Banners & Round Results",
-      "en_text": "ROUND 2",
+      "string_id": 10004045,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Base targets",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     }
   ]
 }

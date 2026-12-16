@@ -1,0 +1,28 @@
+{
+  "tab": "7_Card_Lore",
+  "batch_size": 10,
+  "include_translated": false,
+  "total_items": 14,
+  "total_batches": 2,
+  "glossary_count": 79,
+  "batches": [
+    {
+      "file": "7_Card_Lore_batch_01.json",
+      "batch_number": 1,
+      "count": 10,
+      "string_id_range": [
+        10004334,
+        10004361
+      ]
+    },
+    {
+      "file": "7_Card_Lore_batch_02.json",
+      "batch_number": 2,
+      "count": 4,
+      "string_id_range": [
+        10004364,
+        10004373
+      ]
+    }
+  ]
+}

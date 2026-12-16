@@ -3,10 +3,10 @@
     "tab": "4_Status_Effects",
     "batch_number": 2,
     "total_batches": 2,
-    "count": 6,
+    "count": 4,
     "string_id_range": [
-      10003665,
-      10003670
+      10004385,
+      10004388
     ]
   },
   "instructions_for_ai": [
@@ -101,58 +101,40 @@
   },
   "items": [
     {
-      "string_id": 10003665,
+      "string_id": 10004385,
       "sub_type": "Status / Infuse Effect",
       "context": "Infused / Special status tooltip",
-      "en_text": "Whenever your opponent plays a card, damage self by {Damage}.",
+      "en_text": "If this unit has more than {Power} power, whenever your opponent <keyword>Spawns</keyword> one or more units, damage self by {Damage}. When own power reaches {Power}, <keyword>Infuse</keyword> this ability to adjacent units which don't have it.",
       "th_text": "",
-      "tags_placeholders": "{Damage}",
-      "notes": ""
+      "tags_placeholders": "{Power}, {Damage} | <keyword> x2",
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003666,
+      "string_id": 10004386,
       "sub_type": "Status / Infuse Effect",
       "context": "Infused / Special status tooltip",
-      "en_text": "Whenever this unit loses <keyword>Shield</keyword>, boost it by {Boost}.",
+      "en_text": "The first time you play a unit on your side of the battlefield each turn:<br>- If it is odd-power, boost it by {Boost} for each adjacent even-power unit.<br>- If it is even-power, boost it by {Boost} for each adjacent odd-power unit.",
       "th_text": "",
-      "tags_placeholders": "{Boost} | <keyword> x1",
-      "notes": ""
+      "tags_placeholders": "{Boost} | <br> x2",
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003667,
+      "string_id": 10004387,
       "sub_type": "Status / Infuse Effect",
       "context": "Infused / Special status tooltip",
-      "en_text": "At the end of your turn, if there's an enemy Aen Elle Slave Trader with higher power than your own, set own power to {Power}, then <keyword>Lock</keyword> self.",
-      "th_text": "",
-      "tags_placeholders": "{Power} | <keyword> x1",
-      "notes": ""
-    },
-    {
-      "string_id": 10003668,
-      "sub_type": "Status / Infuse Effect",
-      "context": "Infused / Special status tooltip",
-      "en_text": "Whenever this unit receives a status, damage self by {Damage}.",
-      "th_text": "",
-      "tags_placeholders": "{Damage}",
-      "notes": ""
-    },
-    {
-      "string_id": 10003669,
-      "sub_type": "Status / Infuse Effect",
-      "context": "Infused / Special status tooltip",
-      "en_text": "At the end of your turn, boost self by {Boost}.",
+      "en_text": "Whenever you pass, boost the lowest-power allied unit by {Boost}.",
       "th_text": "",
       "tags_placeholders": "{Boost}",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003670,
+      "string_id": 10004388,
       "sub_type": "Status / Infuse Effect",
       "context": "Infused / Special status tooltip",
-      "en_text": "At the end of your turn, gain {Coin} <keyword>Coin</keyword>.",
+      "en_text": "At the end of your turn, if your leader ability is not used, boost the lowest-power allied unit by {Boost}.",
       "th_text": "",
-      "tags_placeholders": "{Coin} | <keyword> x1",
-      "notes": ""
+      "tags_placeholders": "{Boost}",
+      "notes": "Added in 0.2.0"
     }
   ]
 }

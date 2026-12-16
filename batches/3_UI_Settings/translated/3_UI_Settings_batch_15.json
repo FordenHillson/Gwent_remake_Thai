@@ -2,11 +2,11 @@
   "batch_info": {
     "tab": "3_UI_Settings",
     "batch_number": 15,
-    "total_batches": 16,
+    "total_batches": 35,
     "count": 10,
     "string_id_range": [
-      10003970,
-      10003979
+      10004126,
+      10004135
     ]
   },
   "instructions_for_ai": [
@@ -101,94 +101,94 @@
   },
   "items": [
     {
-      "string_id": 10003970,
-      "sub_type": "Controls / Popup",
-      "context": "Action Hints & Popups",
-      "en_text": "Hide cards",
-      "th_text": "ซ่อนการ์ด",
+      "string_id": 10004126,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Damage per order",
+      "th_text": "ความเสียหายต่อคำสั่ง",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003971,
-      "sub_type": "Controls / Popup",
-      "context": "Action Hints & Popups",
-      "en_text": "Use Leader Ability",
-      "th_text": "ใช้ความสามารถผู้นำ",
+      "string_id": 10004127,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Damage per row",
+      "th_text": "ความเสียหายต่อแถว",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003972,
-      "sub_type": "Controls / Popup",
-      "context": "Action Hints & Popups",
-      "en_text": "Order",
-      "th_text": "คำสั่ง",
+      "string_id": 10004128,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Damage per siege engine",
+      "th_text": "ความเสียหายต่อเครื่องยิงล้อมปราสาท",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003973,
-      "sub_type": "Controls / Popup",
-      "context": "Action Hints & Popups",
-      "en_text": "Play",
-      "th_text": "เล่น",
+      "string_id": 10004129,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Damage per soldier",
+      "th_text": "ความเสียหายต่อทหาร",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003974,
-      "sub_type": "Controls / Popup",
-      "context": "Action Hints & Popups",
-      "en_text": "Preview",
-      "th_text": "ดูตัวอย่าง",
+      "string_id": 10004130,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Damage per spy",
+      "th_text": "ความเสียหายต่อสายลับ",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003975,
-      "sub_type": "Controls / Popup",
-      "context": "Action Hints & Popups",
-      "en_text": "Select",
-      "th_text": "เลือก",
+      "string_id": 10004131,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Damage per use",
+      "th_text": "ความเสียหายต่อครั้งการใช้",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003976,
-      "sub_type": "Controls / Popup",
-      "context": "Action Hints & Popups",
-      "en_text": "Show cards",
-      "th_text": "แสดงการ์ด",
+      "string_id": 10004132,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Damage reduction",
+      "th_text": "การลดทอนความเสียหาย",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003977,
-      "sub_type": "Controls / Popup",
-      "context": "Action Hints & Popups",
-      "en_text": "Forfeit",
-      "th_text": "ยอมแพ้",
+      "string_id": 10004133,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Damage step",
+      "th_text": "ขั้นความเสียหาย",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003978,
-      "sub_type": "Controls / Popup",
-      "context": "Action Hints & Popups",
-      "en_text": "DELETE",
-      "th_text": "ลบ",
+      "string_id": 10004134,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Damage value",
+      "th_text": "ค่าความเสียหาย",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003979,
-      "sub_type": "Controls / Popup",
-      "context": "Action Hints & Popups",
-      "en_text": "Are you sure you want to delete this deck?",
-      "th_text": "คุณแน่ใจหรือไม่ว่าจะลบสำรับนี้?",
+      "string_id": 10004135,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Damsel boost",
+      "th_text": "การเพิ่มพลังสตรีต้องสาป",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     }
   ]
 }

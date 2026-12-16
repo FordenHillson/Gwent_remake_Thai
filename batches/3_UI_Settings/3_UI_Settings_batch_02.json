@@ -2,11 +2,11 @@
   "batch_info": {
     "tab": "3_UI_Settings",
     "batch_number": 2,
-    "total_batches": 16,
+    "total_batches": 35,
     "count": 10,
     "string_id_range": [
-      10003840,
-      10003849
+      10003993,
+      10004004
     ]
   },
   "instructions_for_ai": [
@@ -101,94 +101,94 @@
   },
   "items": [
     {
-      "string_id": 10003840,
-      "sub_type": "UI / Deck Builder",
-      "context": "Deck Builder / Navigation",
-      "en_text": "BUILD A DECK",
+      "string_id": 10003993,
+      "sub_type": "Mod Settings",
+      "context": "gwr_settings_value_board_custom",
+      "en_text": "Custom",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003841,
-      "sub_type": "UI / Deck Builder",
-      "context": "Deck Builder / Navigation",
-      "en_text": "Basic",
+      "string_id": 10003994,
+      "sub_type": "Mod Settings",
+      "context": "gwr_settings_value_board_winter",
+      "en_text": "Winter Board",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003842,
-      "sub_type": "UI / Deck Builder",
-      "context": "Deck Builder / Navigation",
-      "en_text": "Advanced",
+      "string_id": 10003996,
+      "sub_type": "Balance Council UI",
+      "context": "Balance Council",
+      "en_text": "Boost",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003843,
-      "sub_type": "UI / Deck Builder",
-      "context": "Deck Builder / Navigation",
-      "en_text": "Pick your faction",
+      "string_id": 10003997,
+      "sub_type": "Balance Council UI",
+      "context": "Balance Council",
+      "en_text": "Damage",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003844,
-      "sub_type": "UI / Deck Builder",
-      "context": "Deck Builder / Navigation",
-      "en_text": "QUIT WITHOUT SAVING",
+      "string_id": 10003998,
+      "sub_type": "Balance Council UI",
+      "context": "Balance Council",
+      "en_text": "Power",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003845,
-      "sub_type": "UI / Deck Builder",
-      "context": "Deck Builder / Navigation",
-      "en_text": "PLAY",
+      "string_id": 10003999,
+      "sub_type": "Balance Council UI",
+      "context": "Balance Council",
+      "en_text": "Provision",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003846,
-      "sub_type": "UI / Deck Builder",
-      "context": "Deck Builder / Navigation",
-      "en_text": "SAVE AND EXIT",
+      "string_id": 10004000,
+      "sub_type": "Balance Council UI",
+      "context": "Balance Council",
+      "en_text": "Reset the card's changes",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003847,
-      "sub_type": "UI / Deck Builder",
-      "context": "Card Filters",
+      "string_id": 10004002,
+      "sub_type": "Balance Council UI",
+      "context": "Balance Council",
+      "en_text": "COUNCIL",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": "Added in 0.2.0"
+    },
+    {
+      "string_id": 10004003,
+      "sub_type": "Balance Council UI",
+      "context": "Balance Council",
       "en_text": "All",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003848,
-      "sub_type": "UI / Deck Builder",
-      "context": "Card Filters",
-      "en_text": "Bronze",
+      "string_id": 10004004,
+      "sub_type": "Balance Council UI",
+      "context": "Balance Council",
+      "en_text": "Changed",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
-    },
-    {
-      "string_id": 10003849,
-      "sub_type": "UI / Deck Builder",
-      "context": "Card Filters",
-      "en_text": "Gold",
-      "th_text": "",
-      "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     }
   ]
 }

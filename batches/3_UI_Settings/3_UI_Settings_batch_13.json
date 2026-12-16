@@ -2,11 +2,11 @@
   "batch_info": {
     "tab": "3_UI_Settings",
     "batch_number": 13,
-    "total_batches": 16,
+    "total_batches": 35,
     "count": 10,
     "string_id_range": [
-      10003950,
-      10003959
+      10004106,
+      10004115
     ]
   },
   "instructions_for_ai": [
@@ -101,94 +101,94 @@
   },
   "items": [
     {
-      "string_id": 10003950,
-      "sub_type": "Mod Settings",
-      "context": "gwr_settings_revealed_card_time",
-      "en_text": "Revealed card display time",
+      "string_id": 10004106,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Cooldown turns",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003951,
-      "sub_type": "Mod Settings",
-      "context": "gwr_settings_sfx_volume",
-      "en_text": "Sound effects volume",
+      "string_id": 10004107,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Copies",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003952,
-      "sub_type": "Mod Settings",
-      "context": "gwr_settings_value_board_opponent",
-      "en_text": "Opponent's faction",
+      "string_id": 10004108,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Copy power",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003953,
-      "sub_type": "Mod Settings",
-      "context": "gwr_settings_value_board_player",
-      "en_text": "Player's faction",
+      "string_id": 10004109,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Copy step",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003954,
-      "sub_type": "Mod Settings",
-      "context": "gwr_settings_value_fast",
-      "en_text": "Fast",
+      "string_id": 10004110,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Cost step",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003955,
-      "sub_type": "Mod Settings",
-      "context": "gwr_settings_value_normal",
-      "en_text": "Normal",
+      "string_id": 10004111,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Count",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003956,
-      "sub_type": "Mod Settings",
-      "context": "gwr_settings_value_off",
-      "en_text": "Off",
+      "string_id": 10004112,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Cows",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003957,
-      "sub_type": "Mod Settings",
-      "context": "gwr_settings_value_slow",
-      "en_text": "Slow",
+      "string_id": 10004113,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Create options",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003958,
-      "sub_type": "Mod Settings",
-      "context": "gwr_settings",
-      "en_text": "Premium cards",
+      "string_id": 10004114,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Creates",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003959,
-      "sub_type": "Mod Settings",
-      "context": "gwr_settings_voice_volume",
-      "en_text": "Voice volume",
+      "string_id": 10004115,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Crew boost",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     }
   ]
 }

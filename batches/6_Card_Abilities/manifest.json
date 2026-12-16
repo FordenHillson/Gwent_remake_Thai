@@ -1,0 +1,28 @@
+{
+  "tab": "6_Card_Abilities",
+  "batch_size": 10,
+  "include_translated": false,
+  "total_items": 14,
+  "total_batches": 2,
+  "glossary_count": 79,
+  "batches": [
+    {
+      "file": "6_Card_Abilities_batch_01.json",
+      "batch_number": 1,
+      "count": 10,
+      "string_id_range": [
+        10004333,
+        10004360
+      ]
+    },
+    {
+      "file": "6_Card_Abilities_batch_02.json",
+      "batch_number": 2,
+      "count": 4,
+      "string_id_range": [
+        10004363,
+        10004372
+      ]
+    }
+  ]
+}

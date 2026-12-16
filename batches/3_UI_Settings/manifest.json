@@ -2,8 +2,8 @@
   "tab": "3_UI_Settings",
   "batch_size": 10,
   "include_translated": false,
-  "total_items": 153,
-  "total_batches": 16,
+  "total_items": 347,
+  "total_batches": 35,
   "glossary_count": 79,
   "batches": [
     {
@@ -11,8 +11,8 @@
       "batch_number": 1,
       "count": 10,
       "string_id_range": [
-        10003830,
-        10003839
+        10003983,
+        10003992
       ]
     },
     {
@@ -20,8 +20,8 @@
       "batch_number": 2,
       "count": 10,
       "string_id_range": [
-        10003840,
-        10003849
+        10003993,
+        10004004
       ]
     },
     {
@@ -29,8 +29,8 @@
       "batch_number": 3,
       "count": 10,
       "string_id_range": [
-        10003850,
-        10003859
+        10004006,
+        10004015
       ]
     },
     {
@@ -38,8 +38,8 @@
       "batch_number": 4,
       "count": 10,
       "string_id_range": [
-        10003860,
-        10003869
+        10004016,
+        10004025
       ]
     },
     {
@@ -47,8 +47,8 @@
       "batch_number": 5,
       "count": 10,
       "string_id_range": [
-        10003870,
-        10003879
+        10004026,
+        10004035
       ]
     },
     {
@@ -56,8 +56,8 @@
       "batch_number": 6,
       "count": 10,
       "string_id_range": [
-        10003880,
-        10003889
+        10004036,
+        10004045
       ]
     },
     {
@@ -65,8 +65,8 @@
       "batch_number": 7,
       "count": 10,
       "string_id_range": [
-        10003890,
-        10003899
+        10004046,
+        10004055
       ]
     },
     {
@@ -74,8 +74,8 @@
       "batch_number": 8,
       "count": 10,
       "string_id_range": [
-        10003900,
-        10003909
+        10004056,
+        10004065
       ]
     },
     {
@@ -83,8 +83,8 @@
       "batch_number": 9,
       "count": 10,
       "string_id_range": [
-        10003910,
-        10003919
+        10004066,
+        10004075
       ]
     },
     {
@@ -92,8 +92,8 @@
       "batch_number": 10,
       "count": 10,
       "string_id_range": [
-        10003920,
-        10003929
+        10004076,
+        10004085
       ]
     },
     {
@@ -101,8 +101,8 @@
       "batch_number": 11,
       "count": 10,
       "string_id_range": [
-        10003930,
-        10003939
+        10004086,
+        10004095
       ]
     },
     {
@@ -110,8 +110,8 @@
       "batch_number": 12,
       "count": 10,
       "string_id_range": [
-        10003940,
-        10003949
+        10004096,
+        10004105
       ]
     },
     {
@@ -119,8 +119,8 @@
       "batch_number": 13,
       "count": 10,
       "string_id_range": [
-        10003950,
-        10003959
+        10004106,
+        10004115
       ]
     },
     {
@@ -128,8 +128,8 @@
       "batch_number": 14,
       "count": 10,
       "string_id_range": [
-        10003960,
-        10003969
+        10004116,
+        10004125
       ]
     },
     {
@@ -137,17 +137,188 @@
       "batch_number": 15,
       "count": 10,
       "string_id_range": [
-        10003970,
-        10003979
+        10004126,
+        10004135
       ]
     },
     {
       "file": "3_UI_Settings_batch_16.json",
       "batch_number": 16,
-      "count": 3,
+      "count": 10,
       "string_id_range": [
-        10003980,
-        10003982
+        10004136,
+        10004145
+      ]
+    },
+    {
+      "file": "3_UI_Settings_batch_17.json",
+      "batch_number": 17,
+      "count": 10,
+      "string_id_range": [
+        10004146,
+        10004155
+      ]
+    },
+    {
+      "file": "3_UI_Settings_batch_18.json",
+      "batch_number": 18,
+      "count": 10,
+      "string_id_range": [
+        10004156,
+        10004165
+      ]
+    },
+    {
+      "file": "3_UI_Settings_batch_19.json",
+      "batch_number": 19,
+      "count": 10,
+      "string_id_range": [
+        10004166,
+        10004175
+      ]
+    },
+    {
+      "file": "3_UI_Settings_batch_20.json",
+      "batch_number": 20,
+      "count": 10,
+      "string_id_range": [
+        10004176,
+        10004185
+      ]
+    },
+    {
+      "file": "3_UI_Settings_batch_21.json",
+      "batch_number": 21,
+      "count": 10,
+      "string_id_range": [
+        10004186,
+        10004195
+      ]
+    },
+    {
+      "file": "3_UI_Settings_batch_22.json",
+      "batch_number": 22,
+      "count": 10,
+      "string_id_range": [
+        10004196,
+        10004205
+      ]
+    },
+    {
+      "file": "3_UI_Settings_batch_23.json",
+      "batch_number": 23,
+      "count": 10,
+      "string_id_range": [
+        10004206,
+        10004215
+      ]
+    },
+    {
+      "file": "3_UI_Settings_batch_24.json",
+      "batch_number": 24,
+      "count": 10,
+      "string_id_range": [
+        10004216,
+        10004225
+      ]
+    },
+    {
+      "file": "3_UI_Settings_batch_25.json",
+      "batch_number": 25,
+      "count": 10,
+      "string_id_range": [
+        10004226,
+        10004235
+      ]
+    },
+    {
+      "file": "3_UI_Settings_batch_26.json",
+      "batch_number": 26,
+      "count": 10,
+      "string_id_range": [
+        10004236,
+        10004245
+      ]
+    },
+    {
+      "file": "3_UI_Settings_batch_27.json",
+      "batch_number": 27,
+      "count": 10,
+      "string_id_range": [
+        10004246,
+        10004255
+      ]
+    },
+    {
+      "file": "3_UI_Settings_batch_28.json",
+      "batch_number": 28,
+      "count": 10,
+      "string_id_range": [
+        10004256,
+        10004265
+      ]
+    },
+    {
+      "file": "3_UI_Settings_batch_29.json",
+      "batch_number": 29,
+      "count": 10,
+      "string_id_range": [
+        10004266,
+        10004275
+      ]
+    },
+    {
+      "file": "3_UI_Settings_batch_30.json",
+      "batch_number": 30,
+      "count": 10,
+      "string_id_range": [
+        10004276,
+        10004285
+      ]
+    },
+    {
+      "file": "3_UI_Settings_batch_31.json",
+      "batch_number": 31,
+      "count": 10,
+      "string_id_range": [
+        10004286,
+        10004295
+      ]
+    },
+    {
+      "file": "3_UI_Settings_batch_32.json",
+      "batch_number": 32,
+      "count": 10,
+      "string_id_range": [
+        10004296,
+        10004305
+      ]
+    },
+    {
+      "file": "3_UI_Settings_batch_33.json",
+      "batch_number": 33,
+      "count": 10,
+      "string_id_range": [
+        10004306,
+        10004315
+      ]
+    },
+    {
+      "file": "3_UI_Settings_batch_34.json",
+      "batch_number": 34,
+      "count": 10,
+      "string_id_range": [
+        10004316,
+        10004325
+      ]
+    },
+    {
+      "file": "3_UI_Settings_batch_35.json",
+      "batch_number": 35,
+      "count": 7,
+      "string_id_range": [
+        10004326,
+        10004332
       ]
     }
   ]

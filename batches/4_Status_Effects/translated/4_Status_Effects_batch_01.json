@@ -5,8 +5,8 @@
     "total_batches": 2,
     "count": 10,
     "string_id_range": [
-      10003655,
-      10003664
+      10004375,
+      10004384
     ]
   },
   "instructions_for_ai": [
@@ -101,94 +101,94 @@
   },
   "items": [
     {
-      "string_id": 10003655,
+      "string_id": 10004375,
       "sub_type": "Status / Infuse Effect",
       "context": "Infused / Special status tooltip",
-      "en_text": "Whenever this unit receives a boost from other abilities, boost self by the same amount.",
-      "th_text": "ทุกครั้งที่ยูนิตนี้ได้รับการเพิ่มพลังจากความสามารถอื่น ให้เพิ่มพลังให้ตัวเองเท่ากับจำนวนนั้น",
-      "tags_placeholders": "",
-      "notes": ""
+      "en_text": "Whenever this unit is targeted by Mahakam Ale or Golden Froth, boost self by {boost}.",
+      "th_text": "ทุกครั้งที่ยูนิตนี้ถูกเลือกเป็นเป้าหมายของเบียร์ Mahakam หรือฟองทอง ให้เพิ่มพลังให้ตัวเอง {boost} หน่วย",
+      "tags_placeholders": "{boost}",
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003656,
+      "string_id": 10004376,
       "sub_type": "Status / Infuse Effect",
       "context": "Infused / Special status tooltip",
-      "en_text": "Once both players have passed, damage self by {Damage}.",
-      "th_text": "เมื่อผู้เล่นทั้งสองฝ่ายผ่านครบแล้ว ให้สร้างความเสียหาย {Damage} หน่วยแก่ตัวเอง",
+      "en_text": "Whenever this unit receives a boost, damage self by {damage}.",
+      "th_text": "ทุกครั้งที่ยูนิตนี้ได้รับการเพิ่มพลัง ให้สร้างความเสียหาย {damage} หน่วยแก่ตัวเอง",
+      "tags_placeholders": "{damage}",
+      "notes": "Added in 0.2.0"
+    },
+    {
+      "string_id": 10004377,
+      "sub_type": "Status / Infuse Effect",
+      "context": "Infused / Special status tooltip",
+      "en_text": "Whenever a card enters or leaves your deck, damage self by {Damage}.",
+      "th_text": "ทุกครั้งที่มีการ์ดเข้าหรือออกจากสำรับของคุณ ให้สร้างความเสียหาย {Damage} หน่วยแก่ตัวเอง",
       "tags_placeholders": "{Damage}",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003657,
+      "string_id": 10004378,
       "sub_type": "Status / Infuse Effect",
       "context": "Infused / Special status tooltip",
-      "en_text": "After this card is played or <keyword>Summoned</keyword>, if you control {MaxTargets} or more Cultists, damage the lowest-power <keyword>Infused</keyword> enemy unit by {Damage}.",
-      "th_text": "หลังจากเล่นการ์ดนี้หรือ<keyword>อัญเชิญ</keyword>แล้ว หากคุณควบคุมผู้เลื่อมใส {MaxTargets} ยูนิตขึ้นไป ให้สร้างความเสียหาย {Damage} หน่วยแก่ยูนิตศัตรูที่<keyword>เสริมสถานะ</keyword>และมีพลังต่ำที่สุด",
-      "tags_placeholders": "{MaxTargets}, {Damage} | <keyword> x2",
-      "notes": ""
+      "en_text": "Whenever your opponent plays an Elf, damage self by {Damage}.",
+      "th_text": "ทุกครั้งที่ฝ่ายตรงข้ามเล่นเอลฟ์ ให้สร้างความเสียหาย {Damage} หน่วยแก่ตัวเอง",
+      "tags_placeholders": "{Damage}",
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003658,
+      "string_id": 10004379,
       "sub_type": "Status / Infuse Effect",
       "context": "Infused / Special status tooltip",
-      "en_text": "Whenever your opponent plays a Cultist, damage self by {Damage}. <keyword>Deathwish</keyword>: <keyword>Spawn</keyword> a base copy of self on the opposite row, <keyword>Infuse</keyword> it with the Cultist category, then set its power to the number of Cultists your opponent controls.",
-      "th_text": "ทุกครั้งที่ฝ่ายตรงข้ามเล่นผู้เลื่อมใส ให้สร้างความเสียหาย {Damage} หน่วยแก่ตัวเอง <keyword>ปณิธานสุดท้าย</keyword>: <keyword>เสก</keyword>สำเนาพื้นฐานของตัวเองบนแถวตรงข้าม <keyword>เสริมสถานะ</keyword>ให้สำเนานั้นด้วยหมวดผู้เลื่อมใส แล้วกำหนดพลังของสำเนาเท่ากับจำนวนผู้เลื่อมใสที่ฝ่ายตรงข้ามควบคุม",
-      "tags_placeholders": "{Damage} | <keyword> x3",
-      "notes": ""
+      "en_text": "When this card appears on the battlefield, <keyword>Spawn</keyword> Eudora Breckenriggs to the right of self and boost her by {boost} for each Zoltan in your starting deck.",
+      "th_text": "เมื่อการ์ดนี้ปรากฏบนสนาม <keyword>เสก</keyword> Eudora Breckenriggs ไว้ทางขวาของตัวเอง และเพิ่มพลัง {boost} หน่วยแก่เธอต่อ Zoltan 1 ใบในสำรับเริ่มต้นของคุณ",
+      "tags_placeholders": "{boost} | <keyword> x1",
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003659,
+      "string_id": 10004380,
       "sub_type": "Status / Infuse Effect",
       "context": "Infused / Special status tooltip",
-      "en_text": "Whenever you play a Cultist, boost self by {Boost}, then increase this value by {Boost2} if it was a bronze.",
-      "th_text": "ทุกครั้งที่คุณเล่นผู้เลื่อมใส ให้เพิ่มพลังให้ตัวเอง {Boost} หน่วย จากนั้นเพิ่มค่านี้อีก {Boost2} หน่วยหากการ์ดนั้นเป็นทองแดง",
-      "tags_placeholders": "{Boost}, {Boost2}",
-      "notes": ""
-    },
-    {
-      "string_id": 10003660,
-      "sub_type": "Status / Infuse Effect",
-      "context": "Infused / Special status tooltip",
-      "en_text": "Whenever this unit takes damage from other abilities, damage self by the same amount.",
-      "th_text": "ทุกครั้งที่ยูนิตนี้ได้รับความเสียหายจากความสามารถอื่น ให้สร้างความเสียหายแก่ตัวเองเท่ากับจำนวนนั้น",
-      "tags_placeholders": "",
-      "notes": ""
-    },
-    {
-      "string_id": 10003661,
-      "sub_type": "Status / Infuse Effect",
-      "context": "Infused / Special status tooltip",
-      "en_text": "<keyword>Deathwish</keyword>: <keyword>Spawn</keyword> <keyword>Cataclysm</keyword> on this row for {Counter} turns.",
-      "th_text": "<keyword>ปณิธานสุดท้าย</keyword>: <keyword>เสก</keyword><keyword>มหันตภัย</keyword>บนแถวนี้เป็นเวลา {Counter} เทิร์น",
-      "tags_placeholders": "{Counter} | <keyword> x3",
-      "notes": ""
-    },
-    {
-      "string_id": 10003662,
-      "sub_type": "Status / Infuse Effect",
-      "context": "Infused / Special status tooltip",
-      "en_text": "<keyword>Deathwish</keyword>: Boost the lowest-power allied unit by {Boost} and worship Dagon.",
-      "th_text": "<keyword>ปณิธานสุดท้าย</keyword>: เพิ่มพลัง {Boost} หน่วยแก่ยูนิตพันธมิตรที่มีพลังต่ำที่สุด และบูชาดากอน",
-      "tags_placeholders": "{Boost} | <keyword> x1",
-      "notes": ""
-    },
-    {
-      "string_id": 10003663,
-      "sub_type": "Status / Infuse Effect",
-      "context": "Infused / Special status tooltip",
-      "en_text": "<keyword>Deathwish</keyword>: Boost the enemy Sove twice by own base power.",
-      "th_text": "<keyword>ปณิธานสุดท้าย</keyword>: เพิ่มพลังแก่โซเวศัตรู 2 ครั้ง เท่ากับพลังพื้นฐานของตัวเอง",
+      "en_text": "At the end of your turn, damage self for each active <keyword>Flanking</keyword> unit on the opposite row.",
+      "th_text": "เมื่อจบเทิร์นของคุณ ให้สร้างความเสียหายแก่ตัวเอง 1 หน่วยต่อยูนิตที่กำลัง<keyword>ตีขนาบ</keyword>บนแถวตรงข้าม 1 ยูนิต",
       "tags_placeholders": "<keyword> x1",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003664,
+      "string_id": 10004381,
       "sub_type": "Status / Infuse Effect",
       "context": "Infused / Special status tooltip",
-      "en_text": "Whenever your opponent gains <keyword>Coins</keyword>, damage self by {Damage}.",
-      "th_text": "ทุกครั้งที่ฝ่ายตรงข้ามได้<keyword>เหรียญ</keyword> ให้สร้างความเสียหาย {Damage} หน่วยแก่ตัวเอง",
-      "tags_placeholders": "{Damage} | <keyword> x1",
-      "notes": ""
+      "en_text": "<keyword>Cooldown</keyword>: {Cooldown}.",
+      "th_text": "<keyword>คูลดาวน์</keyword>: {Cooldown}",
+      "tags_placeholders": "{Cooldown} | <keyword> x1",
+      "notes": "Added in 0.2.0"
+    },
+    {
+      "string_id": 10004382,
+      "sub_type": "Status / Infuse Effect",
+      "context": "Infused / Special status tooltip",
+      "en_text": "After using your leader ability, randomly split {MaxTargets} damage among all enemy units.",
+      "th_text": "หลังจากใช้ความสามารถผู้นำแล้ว สุ่มกระจายความเสียหาย {MaxTargets} หน่วยไปยังยูนิตศัตรูทั้งหมด",
+      "tags_placeholders": "{MaxTargets}",
+      "notes": "Added in 0.2.0"
+    },
+    {
+      "string_id": 10004383,
+      "sub_type": "Status / Infuse Effect",
+      "context": "Infused / Special status tooltip",
+      "en_text": "After using your leader ability, play the lowest-provision unit from your deck.",
+      "th_text": "หลังจากใช้ความสามารถผู้นำแล้ว ให้เล่นยูนิตที่มีค่าจัดสำรับต่ำที่สุดจากสำรับของคุณ",
+      "tags_placeholders": "",
+      "notes": "Added in 0.2.0"
+    },
+    {
+      "string_id": 10004384,
+      "sub_type": "Status / Infuse Effect",
+      "context": "Infused / Special status tooltip",
+      "en_text": "After using your leader ability, set the lowest-power allied unit to {Power}.",
+      "th_text": "หลังจากใช้ความสามารถผู้นำแล้ว ให้กำหนดพลังของยูนิตพันธมิตรที่มีพลังต่ำที่สุดเป็น {Power}",
+      "tags_placeholders": "{Power}",
+      "notes": "Added in 0.2.0"
     }
   ]
 }

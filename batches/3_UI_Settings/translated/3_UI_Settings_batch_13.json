@@ -2,11 +2,11 @@
   "batch_info": {
     "tab": "3_UI_Settings",
     "batch_number": 13,
-    "total_batches": 16,
+    "total_batches": 35,
     "count": 10,
     "string_id_range": [
-      10003950,
-      10003959
+      10004106,
+      10004115
     ]
   },
   "instructions_for_ai": [
@@ -101,94 +101,94 @@
   },
   "items": [
     {
-      "string_id": 10003950,
-      "sub_type": "Mod Settings",
-      "context": "gwr_settings_revealed_card_time",
-      "en_text": "Revealed card display time",
-      "th_text": "ระยะเวลาแสดงการ์ดที่ถูกเปิดเผย",
+      "string_id": 10004106,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Cooldown turns",
+      "th_text": "เทิร์นคูลดาวน์",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003951,
-      "sub_type": "Mod Settings",
-      "context": "gwr_settings_sfx_volume",
-      "en_text": "Sound effects volume",
-      "th_text": "ระดับเสียงเอฟเฟกต์",
+      "string_id": 10004107,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Copies",
+      "th_text": "สำเนา",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003952,
-      "sub_type": "Mod Settings",
-      "context": "gwr_settings_value_board_opponent",
-      "en_text": "Opponent's faction",
-      "th_text": "ฝ่ายของฝ่ายตรงข้าม",
+      "string_id": 10004108,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Copy power",
+      "th_text": "พลังสำเนา",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003953,
-      "sub_type": "Mod Settings",
-      "context": "gwr_settings_value_board_player",
-      "en_text": "Player's faction",
-      "th_text": "ฝ่ายของผู้เล่น",
+      "string_id": 10004109,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Copy step",
+      "th_text": "ขั้นสำเนา",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003954,
-      "sub_type": "Mod Settings",
-      "context": "gwr_settings_value_fast",
-      "en_text": "Fast",
-      "th_text": "เร็ว",
+      "string_id": 10004110,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Cost step",
+      "th_text": "ขั้นค่าใช้จ่าย",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003955,
-      "sub_type": "Mod Settings",
-      "context": "gwr_settings_value_normal",
-      "en_text": "Normal",
-      "th_text": "ปกติ",
+      "string_id": 10004111,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Count",
+      "th_text": "จำนวน",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003956,
-      "sub_type": "Mod Settings",
-      "context": "gwr_settings_value_off",
-      "en_text": "Off",
-      "th_text": "ปิด",
+      "string_id": 10004112,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Cows",
+      "th_text": "วัว",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003957,
-      "sub_type": "Mod Settings",
-      "context": "gwr_settings_value_slow",
-      "en_text": "Slow",
-      "th_text": "ช้า",
+      "string_id": 10004113,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Create options",
+      "th_text": "ตัวเลือกการสร้าง",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003958,
-      "sub_type": "Mod Settings",
-      "context": "gwr_settings",
-      "en_text": "Premium cards",
-      "th_text": "การ์ดพรีเมียม",
+      "string_id": 10004114,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Creates",
+      "th_text": "การสร้าง",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003959,
-      "sub_type": "Mod Settings",
-      "context": "gwr_settings_voice_volume",
-      "en_text": "Voice volume",
-      "th_text": "ระดับเสียงพูด",
+      "string_id": 10004115,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Crew boost",
+      "th_text": "การเพิ่มพลังลูกเรือ",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     }
   ]
 }

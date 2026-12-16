@@ -2,11 +2,11 @@
   "batch_info": {
     "tab": "3_UI_Settings",
     "batch_number": 10,
-    "total_batches": 16,
+    "total_batches": 35,
     "count": 10,
     "string_id_range": [
-      10003920,
-      10003929
+      10004076,
+      10004085
     ]
   },
   "instructions_for_ai": [
@@ -101,94 +101,94 @@
   },
   "items": [
     {
-      "string_id": 10003920,
-      "sub_type": "UI / Deck Builder",
-      "context": "Deck Builder Labels & Tooltips",
-      "en_text": "You need at least {0} cards in a deck.",
-      "th_text": "สำรับต้องมีการ์ดอย่างน้อย {0} ใบ",
-      "tags_placeholders": "{0}",
-      "notes": ""
-    },
-    {
-      "string_id": 10003921,
-      "sub_type": "UI / Deck Builder",
-      "context": "Deck Builder Labels & Tooltips",
-      "en_text": "Your deck cannot exceed {0} provisions.",
-      "th_text": "สำรับของคุณมีค่าจัดสำรับได้ไม่เกิน {0}",
-      "tags_placeholders": "{0}",
-      "notes": ""
-    },
-    {
-      "string_id": 10003922,
-      "sub_type": "UI / Deck Builder",
-      "context": "Deck Builder Labels & Tooltips",
-      "en_text": "You need at least {0} units in a deck.",
-      "th_text": "สำรับต้องียูนิตอย่างน้อย {0} ยูนิต",
-      "tags_placeholders": "{0}",
-      "notes": ""
-    },
-    {
-      "string_id": 10003923,
-      "sub_type": "UI / Deck Builder",
-      "context": "Deck Builder Labels & Tooltips",
-      "en_text": "All",
-      "th_text": "ทั้งหมด",
+      "string_id": 10004076,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Boost per patience unit",
+      "th_text": "เพิ่มพลังต่อยูนิตอดทน",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003924,
-      "sub_type": "UI / Deck Builder",
-      "context": "Deck Builder Labels & Tooltips",
-      "en_text": "Bronze",
-      "th_text": "ทองแดง",
+      "string_id": 10004077,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Boost per shield",
+      "th_text": "เพิ่มพลังต่อโล่",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003925,
-      "sub_type": "UI / Deck Builder",
-      "context": "Deck Builder Labels & Tooltips",
-      "en_text": "Gold",
-      "th_text": "ทองคำ",
+      "string_id": 10004078,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Boost per special",
+      "th_text": "เพิ่มพลังต่อการ์ดพิเศษ",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003926,
-      "sub_type": "UI / Deck Builder",
-      "context": "Deck Builder Labels & Tooltips",
-      "en_text": "All",
-      "th_text": "ทั้งหมด",
+      "string_id": 10004079,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Boost per trap",
+      "th_text": "เพิ่มพลังต่อกับดัก",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003927,
-      "sub_type": "UI / Deck Builder",
-      "context": "Deck Builder Labels & Tooltips",
-      "en_text": "Monsters",
-      "th_text": "สัตว์ประหลาด",
+      "string_id": 10004080,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Boost per unit",
+      "th_text": "เพิ่มพลังต่อยูนิต",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003928,
-      "sub_type": "UI / Deck Builder",
-      "context": "Deck Builder Labels & Tooltips",
-      "en_text": "Neutral",
-      "th_text": "ฝ่ายเป็นกลาง",
+      "string_id": 10004081,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Boost power",
+      "th_text": "พลังจากการเพิ่มพลัง",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003929,
-      "sub_type": "UI / Deck Builder",
-      "context": "Deck Builder Labels & Tooltips",
-      "en_text": "Nilfgaard",
-      "th_text": "นิลฟ์กอร์ด",
+      "string_id": 10004082,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Boost step",
+      "th_text": "ขั้นการเพิ่มพลัง",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
+    },
+    {
+      "string_id": 10004083,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Boost upgraded",
+      "th_text": "การเพิ่มพลังที่อัปเกรด",
+      "tags_placeholders": "",
+      "notes": "Added in 0.2.0"
+    },
+    {
+      "string_id": 10004084,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Boost value",
+      "th_text": "ค่าการเพิ่มพลัง",
+      "tags_placeholders": "",
+      "notes": "Added in 0.2.0"
+    },
+    {
+      "string_id": 10004085,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Boosted boost",
+      "th_text": "การเพิ่มพลังซ้อน",
+      "tags_placeholders": "",
+      "notes": "Added in 0.2.0"
     }
   ]
 }

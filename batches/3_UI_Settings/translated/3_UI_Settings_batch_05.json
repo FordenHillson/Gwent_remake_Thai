@@ -2,11 +2,11 @@
   "batch_info": {
     "tab": "3_UI_Settings",
     "batch_number": 5,
-    "total_batches": 16,
+    "total_batches": 35,
     "count": 10,
     "string_id_range": [
-      10003870,
-      10003879
+      10004026,
+      10004035
     ]
   },
   "instructions_for_ai": [
@@ -101,94 +101,94 @@
   },
   "items": [
     {
-      "string_id": 10003870,
-      "sub_type": "UI / Deck Builder",
-      "context": "Card Filters",
-      "en_text": "Stratagem",
-      "th_text": "กลยุทธ์",
+      "string_id": 10004026,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Armor value",
+      "th_text": "ค่าเกราะ",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003871,
-      "sub_type": "UI / Deck Builder",
-      "context": "Card Filters",
-      "en_text": "Unit",
-      "th_text": "ยูนิต",
+      "string_id": 10004027,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Armored cards",
+      "th_text": "การ์ดที่มีเกราะ",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003872,
-      "sub_type": "UI / Deck Builder",
-      "context": "Match Banners & Round Results",
-      "en_text": "DEFEAT",
-      "th_text": "พ่ายแพ้",
+      "string_id": 10004028,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Armored damage",
+      "th_text": "ความเสียหายต่อการ์ดที่มีเกราะ",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003873,
-      "sub_type": "UI / Deck Builder",
-      "context": "Match Banners & Round Results",
-      "en_text": "DRAW",
-      "th_text": "เสมอ",
+      "string_id": 10004029,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Assimilate boost",
+      "th_text": "การเพิ่มพลังดูดซับ",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003874,
-      "sub_type": "UI / Deck Builder",
-      "context": "Match Banners & Round Results",
-      "en_text": "END TURN",
-      "th_text": "จบเทิร์น",
+      "string_id": 10004030,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Auckes damage",
+      "th_text": "ความเสียหาย Auckes",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003875,
-      "sub_type": "UI / Deck Builder",
-      "context": "Match Banners & Round Results",
-      "en_text": "LOADING",
-      "th_text": "กำลังโหลด",
+      "string_id": 10004031,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Aura bonus",
+      "th_text": "โบนัสออร่า",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003876,
-      "sub_type": "UI / Deck Builder",
-      "context": "Match Banners & Round Results",
-      "en_text": "YOUR OPPONENT GOES FIRST",
-      "th_text": "ฝ่ายตรงข้ามเริ่มก่อน",
+      "string_id": 10004032,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Banish count",
+      "th_text": "จำนวนการเนรเทศ",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003877,
-      "sub_type": "UI / Deck Builder",
-      "context": "Match Banners & Round Results",
-      "en_text": "PASS",
-      "th_text": "ผ่าน",
+      "string_id": 10004033,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Banished",
+      "th_text": "ถูกเนรเทศ",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003878,
-      "sub_type": "UI / Deck Builder",
-      "context": "Match Banners & Round Results",
-      "en_text": "YOU GO FIRST",
-      "th_text": "คุณเริ่มก่อน",
+      "string_id": 10004034,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Barricade armor",
+      "th_text": "เกราะเครื่องกีดขวาง",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003879,
-      "sub_type": "UI / Deck Builder",
-      "context": "Match Banners & Round Results",
-      "en_text": "ROUND START",
-      "th_text": "เริ่มรอบ",
+      "string_id": 10004035,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Barricade boost",
+      "th_text": "การเพิ่มพลังเครื่องกีดขวาง",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     }
   ]
 }

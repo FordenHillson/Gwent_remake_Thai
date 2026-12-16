@@ -2,11 +2,11 @@
   "batch_info": {
     "tab": "3_UI_Settings",
     "batch_number": 8,
-    "total_batches": 16,
+    "total_batches": 35,
     "count": 10,
     "string_id_range": [
-      10003900,
-      10003909
+      10004056,
+      10004065
     ]
   },
   "instructions_for_ai": [
@@ -101,94 +101,94 @@
   },
   "items": [
     {
-      "string_id": 10003900,
-      "sub_type": "UI / Deck Builder",
-      "context": "Warnings & Confirmations",
-      "en_text": "This card's ability will not work on the row you are currently playing it on.",
+      "string_id": 10004056,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Bomb damage",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003901,
-      "sub_type": "UI / Deck Builder",
-      "context": "Warnings & Confirmations",
-      "en_text": "Card placement not ideal",
+      "string_id": 10004057,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Bonded boost",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003902,
-      "sub_type": "UI / Deck Builder",
-      "context": "Warnings & Confirmations",
-      "en_text": "Yes, don't ask me again",
+      "string_id": 10004058,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Bonded damage",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003903,
-      "sub_type": "UI / Deck Builder",
-      "context": "Deck Builder Labels & Tooltips",
-      "en_text": "HIDE CARDS",
+      "string_id": 10004059,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Bonded power limit",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003904,
-      "sub_type": "UI / Deck Builder",
-      "context": "Deck Builder Labels & Tooltips",
-      "en_text": "SHOW CARDS",
+      "string_id": 10004060,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Bonded vitality",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003905,
-      "sub_type": "UI / Deck Builder",
-      "context": "Deck Builder Labels & Tooltips",
-      "en_text": "OK",
+      "string_id": 10004061,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Bonded vitality value",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003906,
-      "sub_type": "UI / Deck Builder",
-      "context": "Deck Builder Labels & Tooltips",
-      "en_text": "FILTERS",
+      "string_id": 10004062,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Boost2",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003907,
-      "sub_type": "UI / Deck Builder",
-      "context": "Deck Builder Labels & Tooltips",
-      "en_text": "NEW DECK",
+      "string_id": 10004063,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Boost decrease",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003908,
-      "sub_type": "UI / Deck Builder",
-      "context": "Deck Builder Labels & Tooltips",
-      "en_text": "SEARCH",
+      "string_id": 10004064,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Boost factor",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003909,
-      "sub_type": "UI / Deck Builder",
-      "context": "Deck Builder Labels & Tooltips",
-      "en_text": "DECKS",
+      "string_id": 10004065,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Boost gain",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     }
   ]
 }

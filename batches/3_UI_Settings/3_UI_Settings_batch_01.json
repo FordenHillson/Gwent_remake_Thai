@@ -2,11 +2,11 @@
   "batch_info": {
     "tab": "3_UI_Settings",
     "batch_number": 1,
-    "total_batches": 16,
+    "total_batches": 35,
     "count": 10,
     "string_id_range": [
-      10003830,
-      10003839
+      10003983,
+      10003992
     ]
   },
   "instructions_for_ai": [
@@ -101,94 +101,94 @@
   },
   "items": [
     {
-      "string_id": 10003830,
-      "sub_type": "UI / Deck Builder",
-      "context": "Deck Builder / Navigation",
-      "en_text": "DECK",
+      "string_id": 10003983,
+      "sub_type": "Mod Settings",
+      "context": "gwr_settings_value_always",
+      "en_text": "Always",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003831,
-      "sub_type": "UI / Deck Builder",
-      "context": "Deck Builder / Navigation",
-      "en_text": "GRAVEYARD",
+      "string_id": 10003984,
+      "sub_type": "Mod Settings",
+      "context": "gwr_settings_value_often",
+      "en_text": "Often",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003832,
-      "sub_type": "UI / Deck Builder",
-      "context": "Deck Builder / Navigation",
-      "en_text": "No ability.",
+      "string_id": 10003985,
+      "sub_type": "Mod Settings",
+      "context": "gwr_settings_value_rarely",
+      "en_text": "Rarely",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003833,
-      "sub_type": "UI / Deck Builder",
-      "context": "Deck Builder / Navigation",
-      "en_text": "ILLUSTRATOR",
+      "string_id": 10003986,
+      "sub_type": "Mod Settings",
+      "context": "gwr_settings_music",
+      "en_text": "Match music",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003834,
-      "sub_type": "UI / Deck Builder",
-      "context": "Deck Builder / Navigation",
-      "en_text": "CHOOSE {Count} CARDS",
-      "th_text": "",
-      "tags_placeholders": "{Count}",
-      "notes": ""
-    },
-    {
-      "string_id": 10003835,
-      "sub_type": "UI / Deck Builder",
-      "context": "Deck Builder / Navigation",
-      "en_text": "CHOOSE {Count} CARD",
-      "th_text": "",
-      "tags_placeholders": "{Count}",
-      "notes": ""
-    },
-    {
-      "string_id": 10003836,
-      "sub_type": "UI / Deck Builder",
-      "context": "Deck Builder / Navigation",
-      "en_text": "CHOOSE UP TO {Count} CARDS",
-      "th_text": "",
-      "tags_placeholders": "{Count}",
-      "notes": ""
-    },
-    {
-      "string_id": 10003837,
-      "sub_type": "UI / Deck Builder",
-      "context": "Deck Builder / Navigation",
-      "en_text": "BACK",
+      "string_id": 10003987,
+      "sub_type": "Mod Settings",
+      "context": "gwr_settings_value_music_remake",
+      "en_text": "Remake",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003838,
-      "sub_type": "UI / Deck Builder",
-      "context": "Deck Builder / Navigation",
-      "en_text": "CANCEL",
+      "string_id": 10003988,
+      "sub_type": "Mod Settings",
+      "context": "gwr_settings_value_music_vanilla",
+      "en_text": "Original",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003839,
-      "sub_type": "UI / Deck Builder",
-      "context": "Deck Builder / Navigation",
-      "en_text": "SELECT",
+      "string_id": 10003989,
+      "sub_type": "Mod Settings",
+      "context": "gwr_settings_music_volume",
+      "en_text": "Music volume",
       "th_text": "",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
+    },
+    {
+      "string_id": 10003990,
+      "sub_type": "Mod Settings",
+      "context": "gwr_settings_board_custom",
+      "en_text": "Custom board",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": "Added in 0.2.0"
+    },
+    {
+      "string_id": 10003991,
+      "sub_type": "Mod Settings",
+      "context": "gwr_settings_value_board_chinese_christmas",
+      "en_text": "Midwinter Board",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": "Added in 0.2.0"
+    },
+    {
+      "string_id": 10003992,
+      "sub_type": "Mod Settings",
+      "context": "gwr_settings_value_board_christmas_tree",
+      "en_text": "Yule Board",
+      "th_text": "",
+      "tags_placeholders": "",
+      "notes": "Added in 0.2.0"
     }
   ]
 }

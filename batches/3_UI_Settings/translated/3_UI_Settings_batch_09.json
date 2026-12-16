@@ -2,11 +2,11 @@
   "batch_info": {
     "tab": "3_UI_Settings",
     "batch_number": 9,
-    "total_batches": 16,
+    "total_batches": 35,
     "count": 10,
     "string_id_range": [
-      10003910,
-      10003919
+      10004066,
+      10004075
     ]
   },
   "instructions_for_ai": [
@@ -101,94 +101,94 @@
   },
   "items": [
     {
-      "string_id": 10003910,
-      "sub_type": "UI / Deck Builder",
-      "context": "Deck Builder Labels & Tooltips",
-      "en_text": "ALL",
-      "th_text": "ทั้งหมด",
+      "string_id": 10004066,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Boost limit",
+      "th_text": "ขีดจำกัดการเพิ่มพลัง",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003911,
-      "sub_type": "UI / Deck Builder",
-      "context": "Deck Builder Labels & Tooltips",
-      "en_text": "COLOR",
-      "th_text": "สี",
+      "string_id": 10004067,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Boost per beast",
+      "th_text": "เพิ่มพลังต่อสัตว์ป่า",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003912,
-      "sub_type": "UI / Deck Builder",
-      "context": "Deck Builder Labels & Tooltips",
-      "en_text": "FACTION",
-      "th_text": "ฝ่าย",
+      "string_id": 10004068,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Boost per boosted unit",
+      "th_text": "เพิ่มพลังต่อยูนิตที่ถูกเพิ่มพลัง",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003913,
-      "sub_type": "UI / Deck Builder",
-      "context": "Deck Builder Labels & Tooltips",
-      "en_text": "OWNERSHIP",
-      "th_text": "การครอบครอง",
+      "string_id": 10004069,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Boost per category",
+      "th_text": "เพิ่มพลังต่อประเภท",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003914,
-      "sub_type": "UI / Deck Builder",
-      "context": "Deck Builder Labels & Tooltips",
-      "en_text": "RARITY",
-      "th_text": "ความหายาก",
+      "string_id": 10004070,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Boost per charge",
+      "th_text": "เพิ่มพลังต่อสะสมพลัง",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003915,
-      "sub_type": "UI / Deck Builder",
-      "context": "Deck Builder Labels & Tooltips",
-      "en_text": "CARD TYPE",
-      "th_text": "ประเภทการ์ด",
+      "string_id": 10004071,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Boost per copy",
+      "th_text": "เพิ่มพลังต่อสำเนา",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003916,
-      "sub_type": "UI / Deck Builder",
-      "context": "Deck Builder Labels & Tooltips",
-      "en_text": "END MULLIGAN",
-      "th_text": "จบการจั่วแทน",
+      "string_id": 10004072,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Boost per damaged",
+      "th_text": "เพิ่มพลังต่อยูนิตที่เสียหาย",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003917,
-      "sub_type": "UI / Deck Builder",
-      "context": "Deck Builder Labels & Tooltips",
-      "en_text": "REDRAWS REMAINING",
-      "th_text": "จั่วแทนที่เหลือ",
+      "string_id": 10004073,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Boost per fruit",
+      "th_text": "เพิ่มพลังต่อผลไม้",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003918,
-      "sub_type": "UI / Deck Builder",
-      "context": "Deck Builder Labels & Tooltips",
-      "en_text": "COMPLETED",
-      "th_text": "เสร็จสิ้น",
+      "string_id": 10004074,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Boost per gold",
+      "th_text": "เพิ่มพลังต่อการ์ดทอง",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     },
     {
-      "string_id": 10003919,
-      "sub_type": "UI / Deck Builder",
-      "context": "Deck Builder Labels & Tooltips",
-      "en_text": "ROUND",
-      "th_text": "รอบ",
+      "string_id": 10004075,
+      "sub_type": "Balance Council Param",
+      "context": "Card Balance Parameter",
+      "en_text": "Boost per knight",
+      "th_text": "เพิ่มพลังต่ออัศวิน",
       "tags_placeholders": "",
-      "notes": ""
+      "notes": "Added in 0.2.0"
     }
   ]
 }
