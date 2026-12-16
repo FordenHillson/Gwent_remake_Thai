@@ -21,12 +21,12 @@ DEFAULT_META: dict[str, object] = {
     "archive_prefix": "GwentRemake_Thai",
     "mod_folder": "mod0000_GwentRemake_Thai",
     "version": "0.1.0",
-    "author": "YOUR_NEXUS_USERNAME",
-    "game": "The Witcher 3: Wild Hunt (Next-Gen 4.04)",
+    "author": "FordenHillson",
+    "game": "The Witcher 3: Wild Hunt (Remastered 5.02)",
     "target_mod_name": "Gwent Remake",
     "target_mod_nexus_id": 16026,
     "target_mod_url": "https://www.nexusmods.com/witcher3/mods/16026",
-    "target_mod_version": "0.1.2-beta",
+    "target_mod_version": "0.2.0-beta",
     "spreadsheet_id": "1cblcYSLd6hcA_YTY4ikoycM_BThh9trTEuzDKm2acx4",
 }
 

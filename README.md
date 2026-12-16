@@ -1,6 +1,6 @@
-# Gwent Remake (The Witcher 3 Next-Gen) — Thai Translation Mod & Toolkit
+# Gwent Remake (The Witcher 3 Remastered 5.02) — Thai Translation Mod & Toolkit
 
-โปรเจกต์นี้คือ **ม็อดแปลภาษาไทย (`mod0000_GwentRemake_Thai`)** สำหรับม็อด **[Gwent Remake](https://www.nexusmods.com/witcher3/mods/16026)** บนเกม **The Witcher 3: Wild Hunt (Next-Gen v4.04)** (อ้างอิงม็อดต้นฉบับเวอร์ชัน `0.2.0-beta`) ครอบคลุมข้อความทั้งหมดในม็อด **4,386 รายการ** พร้อมแพตช์เชื่อมระบบฟอนต์ UI ภาษาไทย **และรวบรวมเครื่องมือประกอบครบชุด** ตั้งแต่การแกะข้อความ จัดการคำแปล ตรวจสอบความถูกต้อง แพตช์ฟอนต์ ไปจนถึงสร้างแพ็กเกจพร้อมเผยแพร่ขึ้น Nexus Mods
+โปรเจกต์นี้คือ **ม็อดแปลภาษาไทย (`mod0000_GwentRemake_Thai`)** สำหรับม็อด **[Gwent Remake](https://www.nexusmods.com/witcher3/mods/16026)** บนเกม **The Witcher 3: Wild Hunt (Remastered 5.02)** (อ้างอิงม็อดต้นฉบับเวอร์ชัน `0.2.0-beta`) ครอบคลุมข้อความทั้งหมดในม็อด **4,386 รายการ** พร้อมแพตช์เชื่อมระบบฟอนต์ UI ภาษาไทย **และรวบรวมเครื่องมือประกอบครบชุด** ตั้งแต่การแกะข้อความ จัดการคำแปล ตรวจสอบความถูกต้อง แพตช์ฟอนต์ ไปจนถึงสร้างแพ็กเกจพร้อมเผยแพร่ขึ้น Nexus Mods
 
 ## เกี่ยวกับม็อด (About the Mod)
 
@@ -10,9 +10,10 @@
   - `blob0.bundle` และ `metadata.store` — แพตช์หน้า UI ของ Gwent Remake (`deck_builder.redswf`, `gwint_game.redswf`) ให้เชื่อมกับฟอนต์กลางของเกม (`gfxfontlib.swf`) โดยอัตโนมัติ
 - **ความเข้ากันได้**: ตั้งชื่อโฟลเดอร์นำหน้าด้วย `mod0000_` เพื่อให้โหลดทับ `modgwent-remake` โดยอัตโนมัติ ไม่แก้ไขไฟล์ของม็อดต้นฉบับ และไม่ต้องใช้ Script Merger
 - **สิ่งที่ต้องมีในการเล่น**:
-  1. ติดตั้งม็อดต้นฉบับ **[Gwent Remake](https://www.nexusmods.com/witcher3/mods/16026)**
-  2. ติดตั้งม็อดภาษาไทย / ฟอนต์ภาษาไทยสำหรับ The Witcher 3 Next-Gen (เช่น **ThaiW3Setup** หรือม็อดฟอนต์ไทยอื่น ๆ)
-  3. ตั้งค่าภาษาข้อความในเกมเป็น **English**
+  1. ตัวเกม **The Witcher 3: Wild Hunt (Remastered 5.02)**
+  2. ติดตั้งม็อดต้นฉบับ **[Gwent Remake](https://www.nexusmods.com/witcher3/mods/16026)** (อ้างอิงเวอร์ชัน `0.2.0-beta`)
+  3. ติดตั้งม็อดแปลภาษาไทยสำหรับเวอร์ชัน **Remastered 5.02** — แนะนำ **[ThaiW3Setup](https://github.com/FordenHillson/ThaiW3Setup)** (หรือม็อดแปลไทย/ฟอนต์ไทย 5.02 อื่นที่ใช้ช่องภาษา English)
+  4. ตั้งค่าภาษาข้อความในเกมเป็น **English** (หรือตัวเลือก **ภาษาไทย** ในช่อง English ของ ThaiW3Setup)
 
 ## เครื่องมือประกอบในโปรเจกต์ (Bundled Tools)
 
@@ -76,6 +77,10 @@
 
 ### 5. สร้างแพ็กเกจ `.zip` สำหรับอัปโหลดขึ้น Nexus Mods
 ```powershell
+# 1) สำหรับผู้ใช้ ThaiW3Setup (สร้างไฟล์ *_ThaiWrap.zip)
+.\w3strings.cmd release --fallback-en --thai-wrap hair
+
+# 2) แบบ Universal สำหรับม็อดแปลไทย 5.02 ตัวอื่น (สร้างไฟล์ *.zip)
 .\w3strings.cmd release --fallback-en
 ```
 - อ่านค่าจาก [mod_meta.json](nexus/mod_meta.json) → ตรวจสอบ Tag/Placeholder → แพ็ก `en.w3strings` และหากมี `blob0.bundle` + `metadata.store` ใน `dist\mod0000_GwentRemake_Thai\content\` จะแพ็กรวมทั้งหมดลงไฟล์ `.zip` (โครงสร้าง `mods/mod0000_GwentRemake_Thai/content/` รองรับทั้ง **Vortex**, **TW3MM**, และ **Manual**) พร้อมไฟล์ `.manifest.json` ที่มี SHA-256 และตารางความคืบหน้า BBCode
