@@ -45,9 +45,10 @@ def _safe_sheet_cell(value: str) -> str:
 
 
 def _build_overview_rows(tab_counts: dict[str, int]) -> list[list[str]]:
+    total_strings = sum(tab_counts.values())
     rows: list[list[str]] = [
         ["Gwent Remake (The Witcher 3 Next-Gen) — Thai Translation Dashboard", "", "", "", "", ""],
-        ["Mod Version: 0.1.2 | Format: .w3strings v164 (UTF-8) | Total Strings: 3,983", "", "", "", "", ""],
+        [f"Mod Version: 0.2.0 | Format: .w3strings v164 (UTF-8) | Total Strings: {total_strings:,}", "", "", "", "", ""],
         ["", "", "", "", "", ""],
         ["Tab Name", "Description", "Total Strings", "Translated (Non-empty)", "Done (Status)", "Progress %"],
     ]
@@ -56,9 +57,9 @@ def _build_overview_rows(tab_counts: dict[str, int]) -> list[list[str]]:
         "2_Categories_Factions": "Row Effects, Card Categories/Tags, Faction names & lore",
         "3_UI_Settings": "In-game UI, Deck Builder, Filters, Match Banners, Mod Settings, Controls",
         "4_Status_Effects": "Infused & special status effect tooltips",
-        "5_Card_Names": "All 1,193 card names (with Card ID & faction/set group)",
-        "6_Card_Abilities": "All 1,193 card abilities (with Card Name context & placeholders)",
-        "7_Card_Lore": "All 1,188 card flavor/lore texts (with Card Name context)",
+        "5_Card_Names": f"All {tab_counts.get('5_Card_Names', 0):,} card names (with Card ID & faction/set group)",
+        "6_Card_Abilities": f"All {tab_counts.get('6_Card_Abilities', 0):,} card abilities (with Card Name context & placeholders)",
+        "7_Card_Lore": f"All {tab_counts.get('7_Card_Lore', 0):,} card flavor/lore texts (with Card Name context)",
     }
     first_data_row = 5
     for idx, tab in enumerate(SHEET_TABS):

@@ -29,7 +29,7 @@ class TestW3StringsToolkit(unittest.TestCase):
     def test_lossless_en_roundtrip(self) -> None:
         orig = decode_w3strings(EN_W3STRINGS)
         self.assertEqual(orig.version, 164)
-        self.assertEqual(len(orig.entries), 3983)
+        self.assertEqual(len(orig.entries), 4386)
 
         with tempfile.TemporaryDirectory() as tmp:
             out_path = Path(tmp) / "roundtrip_en.w3strings"
@@ -51,7 +51,7 @@ class TestW3StringsToolkit(unittest.TestCase):
         self.assertEqual(len(w3_files), 9)
         for path in w3_files:
             decoded = decode_w3strings(path)
-            self.assertEqual(len(decoded.entries), 3983, msg=f"Failed count in {path.name}")
+            self.assertEqual(len(decoded.entries), 4386, msg=f"Failed count in {path.name}")
             by_id = {e.string_id: e.text for e in decoded.entries}
             self.assertIn(by_id[10000002], ("Ciri", "Цири"), msg=f"Unexpected 10000002 in {path.name}")
 
@@ -81,16 +81,16 @@ class TestW3StringsToolkit(unittest.TestCase):
     def test_categorizer_full_coverage(self) -> None:
         orig = decode_w3strings(EN_W3STRINGS)
         rows = categorize_entries(orig, xml_path=XML_CONFIG)
-        self.assertEqual(len(rows), 3983)
-        self.assertEqual(len({r.string_id for r in rows}), 3983)
+        self.assertEqual(len(rows), 4386)
+        self.assertEqual(len({r.string_id for r in rows}), 4386)
 
         by_tab = {t: 0 for t in SHEET_TABS}
         for r in rows:
             by_tab[r.tab] += 1
-        self.assertEqual(sum(by_tab.values()), 3983)
-        self.assertEqual(by_tab["5_Card_Names"], 1193)
-        self.assertEqual(by_tab["6_Card_Abilities"], 1193)
-        self.assertEqual(by_tab["7_Card_Lore"], 1188)
+        self.assertEqual(sum(by_tab.values()), 4386)
+        self.assertEqual(by_tab["5_Card_Names"], 1207)
+        self.assertEqual(by_tab["6_Card_Abilities"], 1207)
+        self.assertEqual(by_tab["7_Card_Lore"], 1202)
 
         by_id = {r.string_id: r for r in rows}
         self.assertEqual(by_id[10000002].tab, "5_Card_Names")
@@ -98,6 +98,13 @@ class TestW3StringsToolkit(unittest.TestCase):
         self.assertIn("Ciri", by_id[10000000].context)
         self.assertEqual(by_id[10003951].tab, "3_UI_Settings")
         self.assertEqual(by_id[10003951].key_name, "gwr_settings_sfx_volume")
+        self.assertEqual(by_id[10003983].tab, "3_UI_Settings")
+        self.assertEqual(by_id[10003983].key_name, "gwr_settings_value_always")
+        self.assertEqual(by_id[10004007].tab, "3_UI_Settings")
+        self.assertEqual(by_id[10004007].sub_type, "Balance Council Param")
+        self.assertEqual(by_id[10004332].tab, "3_UI_Settings")
+        self.assertEqual(by_id[10004332].key_name, "gwr_settings_debug")
+        self.assertEqual(by_id[10004375].tab, "4_Status_Effects")
 
     def test_validator_catches_tag_and_placeholder_errors(self) -> None:
         source = [
@@ -180,7 +187,7 @@ class TestW3StringsToolkit(unittest.TestCase):
             )
             redecoded = decode_w3strings(out_w3)
             by_id = {e.string_id: e.text for e in redecoded.entries}
-            self.assertEqual(len(by_id), 3983)
+            self.assertEqual(len(by_id), 4386)
             self.assertEqual(by_id[10000002], "ซิริ")
 
     def test_cli_release_nexus_zip_e2e(self) -> None:
@@ -271,7 +278,7 @@ class TestW3StringsToolkit(unittest.TestCase):
 
             decoded = decode_w3strings(extracted_w3)
             by_id = {e.string_id: e.text for e in decoded.entries}
-            self.assertEqual(len(by_id), 3983)
+            self.assertEqual(len(by_id), 4386)
             self.assertEqual(by_id[10000002], "ซิริ")
             self.assertEqual(by_id[10003951], "ระดับเสียงเอฟเฟกต์")
 
@@ -281,7 +288,7 @@ class TestW3StringsToolkit(unittest.TestCase):
             self.assertFalse(manifest["font_patch_included"])
             self.assertEqual(manifest["thai_wrap_mode"], "none")
             self.assertEqual(manifest["progress"]["overall"]["translated"], 2)
-            self.assertEqual(manifest["progress"]["overall"]["total"], 3983)
+            self.assertEqual(manifest["progress"]["overall"]["total"], 4386)
             self.assertEqual(
                 manifest["archive_sha256"],
                 hashlib.sha256(zip_path.read_bytes()).hexdigest(),
@@ -604,7 +611,7 @@ class TestThaiWrapHints(unittest.TestCase):
             rel_dir = tmp_path / "release"
             meta_path = tmp_path / "mod_meta.json"
             meta_path.write_text(
-                json.dumps({"mod_folder": "mod0000_GwentRemake_Thai", "version": "0.1.0", "target_mod_version": "0.1.2-beta"}),
+                json.dumps({"mod_folder": "mod0000_GwentRemake_Thai", "version": "0.1.0", "target_mod_version": "0.2.0-beta"}),
                 encoding="utf-8",
             )
             self.assertEqual(cli_main(["extract", str(EN_W3STRINGS), "--out-dir", str(ext_dir)]), 0)

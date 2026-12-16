@@ -59,6 +59,24 @@ SETTINGS_FALLBACK_KEYS: tuple[str, ...] = (
     "gwr_settings_value_slow",
     "gwr_settings_value_board_opponent",
     "gwr_settings_value_board_player",
+    "gwr_settings_replicas",
+    "gwr_settings_value_rarely",
+    "gwr_settings_value_often",
+    "gwr_settings_value_always",
+    "gwr_settings_music",
+    "gwr_settings_music_volume",
+    "gwr_settings_music_custom",
+    "gwr_settings_value_music_vanilla",
+    "gwr_settings_value_music_remake",
+    "gwr_settings_value_music_custom",
+    "gwr_settings_value_music_regis_vampire",
+    "gwr_settings_value_music_dandelion_love_in_the_air",
+    "gwr_settings_board_custom",
+    "gwr_settings_value_board_custom",
+    "gwr_settings_value_board_winter",
+    "gwr_settings_value_board_christmas_tree",
+    "gwr_settings_value_board_chinese_christmas",
+    "gwr_settings_debug",
 )
 
 PLACEHOLDER_RE = re.compile(r"\{[^}]+\}")
@@ -315,6 +333,22 @@ def categorize_entries(
             else:
                 sub_type = "UI / Deck Builder"
                 context = _ui_subgroup(sid)
+        elif (10003983 <= sid <= 10003994) or (10004328 <= sid <= 10004332) or (sid in xml_keys and sid > 10003982):
+            tab = "3_UI_Settings"
+            sub_type = "Mod Settings"
+            context = key_name or "gwr_settings"
+        elif 10003996 <= sid <= 10004006:
+            tab = "3_UI_Settings"
+            sub_type = "Balance Council UI"
+            context = "Balance Council"
+        elif 10004007 <= sid <= 10004327:
+            tab = "3_UI_Settings"
+            sub_type = "Balance Council Param"
+            context = "Card Balance Parameter"
+        elif 10004375 <= sid <= 10004388:
+            tab = "4_Status_Effects"
+            sub_type = "Status / Infuse Effect"
+            context = "Infused / Special status tooltip"
         else:
             raise ValueError(f"Unmapped string ID {sid}: {text!r}")
 
