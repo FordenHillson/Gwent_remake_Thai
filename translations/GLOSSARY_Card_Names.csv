@@ -1,12 +1,12 @@
-English,Thai,Type,Note
-# กติกา,ถ้อยคำที่มีความหมายแปลเป็นไทย / ชื่อเฉพาะคน-สถานที่-ตระกูล คงอักษรโรมัน,rule,ใช้กับแท็บ 5_Card_Names และ 6_Card_Abilities / 7_Card_Lore ต่อไป
-# เครื่องหมายวรรคตอน,คงรูป "ชื่อ: คำต่อท้าย" ด้วย ": " เหมือนต้นฉบับ,rule,เช่น Geralt: Igni
-# ชื่อเฉพาะ,คงอักษรเดิม ไม่ทับศัพท์,rule,เช่น Ciri, Yennefer, Nilfgaard, An Craite, Skellige
-# สัตว์ประหลาด,ทับศัพท์ไทย,rule,เช่น Nekker = เนกเกอร์, Ghoul = กูล
-Adept,ศิษย์,suffix,วิทเชอร์/จอมเวท
+﻿English,Thai,Type,Note
+# กติกา,ถ้อยคำที่มีความหมายแปลเป็นไทย / ชื่อเฉพาะคน-สถานที่-ตระกูลและสัตว์ประหลาดถอดเสียงเป็นอักษรไทย,rule,ใช้กับแท็บ 5_Card_Names / 6_Card_Abilities / 7_Card_Lore ตามแผน translations/PLAN_Thai_Card_Names.md และพจนานุกรม translations/Card_Name_Thai_Dictionary.csv
+# เครื่องหมายวรรคตอน,"คงรูป ""ชื่อ: คำต่อท้าย"" ด้วย "": "" เหมือนต้นฉบับ",rule,เช่น Geralt: Igni
+# ชื่อเฉพาะ,ถอดเสียงเป็นไทยและเขียนติดกันเป็นคำเดียว,rule,"เช่น Ciri = ซีรี, Yennefer = เยนเนเฟอร์, Nilfgaard = ไนล์ฟกอร์ด, An Craite = อันไครต์, Skellige = สเกลลิเก"
+# สัตว์ประหลาด,ถอดเสียงเป็นไทย,rule,"เช่น Nekker = เนกเกอร์, Ghoul = กูล"
+Adept,ศิษย์,suffix,วิทเชอร์/จอมเวท | Aretuza Adept = ธิดาอาเรทูซา (คำเรียกศิษย์หญิงของอาเรทูซา)
 Agitator,ผู้ยุยง,suffix,
 Alchemist,นักแปรธาตุ,suffix,
-Aspect,ร่าง,suffix, Dawn Aspect = ร่างรุ่งอรุณ / Dusk Aspect = ร่างพลบค่ำ
+Aspect,ร่าง,suffix, dawn = รุ่งอรุณ / dusk = พลบค่ำ (ย่อเมื่อชื่อยาวเกิน 28 ตัวอักษร)
 Assassin,นักฆ่า,suffix,
 Bearer,ผู้ถือ,suffix, Standard Bearer = ผู้ถือธง
 Blacksmith,ช่างตีเหล็ก,suffix,
@@ -14,7 +14,7 @@ Bowman,พลยิงธนู,suffix,
 Brigade,กองพล,suffix,
 Captain,กัปตัน,suffix,
 Cavalry,ทัพม้า,suffix,
-Charge,สะสมพลัง,suffix,ตรงกับ glossary หลัก
+Charge,สะสมพลัง,suffix,ตรงกับ glossary หลัก | ชื่อการ์ดใช้ การบุก เช่น Champion's Charge = การบุกของแชมป์
 Child,เด็ก,suffix, Golden Child = เด็กทอง
 Companion,สหาย,suffix,
 Conjurer,จอมเรียกเวท,suffix,
@@ -35,12 +35,12 @@ Fearless,ผู้ไม่กลัว,suffix,
 Fledgling,ฝึกหัด,suffix,
 Founder,ผู้ก่อตั้ง,suffix,
 General,นายพล,title,
-Guard,ยาม,suffix,
+Guard,ยาม,suffix, ยาม / องครักษ์ / ทหารรักษา ตามบริบท
 Healer,หมอ,suffix,
 Herbalist,นักสมุนไพร,suffix,
 Higher Priest,มหาปุโรหิต,title,
-Higher Vampire,แวมไพรย์ชั้นสูง,creature,
-Hunter,นายพราน,suffix,
+Higher Vampire,แวมไพร์ชั้นสูง,creature,
+Hunter,นายพราน,suffix, Slave Hunter = นักล่าทาส
 Illusionist,จอมลวงตา,suffix,
 Immortal,อมตะ,suffix,
 Incantation,คาถา,suffix,
@@ -55,7 +55,7 @@ Knight-Errant,อัศวินพเนจร,suffix,
 Longship,เรือยาว,suffix,
 Mage,จอมเวท,suffix,
 Marine,นาวิก,suffix,
-Master,เจ้า / ผู้เชี่ยวชาญ,suffix,ดูบริบท
+Master,เจ้า / ผู้เชี่ยวชาญ,suffix, ดูบริบท
 Mentor,อาจารย์,suffix,
 Merciless,ไร้เมตตา,suffix,
 Mother,มารดา,suffix,
@@ -108,15 +108,14 @@ Warmonger,ผู้กระหายสงคราม,suffix,
 Warrior,นักรบ,suffix,
 Warship,เรือรบ,suffix,
 Witcher,วิทเชอร์,term,ตรงกับ glossary แท็บ 2
-Wrath,พิโรธ,suffix,
+Wrath,พิโรธ,suffix, Curse of Wrath = คำสาปพิโรธ
 Young Queen,ราชินีสาว,suffix,
-Aard,Aard,term,คงอักษรเดิม (sign)
-Axii,Axii,term,คงอักษรเดิม (sign)
-Igni,Igni,term,คงอักษรเดิม (sign)
-Quen,Quen,term,คงอักษรเดิม (sign)
-Yrden,Yrden,term,คงอักษรเดิม (sign)
-Aen Elle,Aen Elle,proper,คงอักษรเดิม (ตัดสินใจแล้วในแท็บ 1)
-Dryad,ดรายแอด,creature,
+Aard,อาร์ด,term,ถอดเสียงเป็นไทย (sign)
+Axii,แอกซี,term,ถอดเสียงเป็นไทย (sign)
+Igni,อิกนี,term,ถอดเสียงเป็นไทย (sign)
+Quen,เควน,term,ถอดเสียงเป็นไทย (sign)
+Yrden,เยอร์เดน,term,ถอดเสียงเป็นไทย (sign)
+Aen Elle,เอ็นเอลเล,proper,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 Arachas,อาราคาส,creature,
 Endrega,เอนเดรกา,creature,
 Kikimore,คิคิมอร์,creature,
@@ -166,8 +165,15 @@ Chort,ชอร์ท,creature,
 Slyzard,สไลซาร์ด,creature,
 Forktail,ฟอร์กเทล,creature,
 Barbegazi,บาร์บีกาซี,creature,
-Ozzrel,Ozzrel,proper,คงอักษรเดิม
-Viy,Viy,proper,คงอักษรเดิม
-Koshchey,Koshchey,proper,คงอักษรเดิม
-Sihil,Sihil,proper,คงอักษรเดิม
-Naglfar,Naglfar,proper,คงอักษรเดิม
+Ozzrel,ออซเรล,proper,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+Viy,วี,proper,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+Koshchey,คอชเชย์,proper,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+Sihil,สิฮิล,proper,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+Naglfar,นากลฟาร์,proper,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+dh'oine,ดอยน์,term,คำเรียกเหยียดของเอลฟ์ต่อมนุษย์ (ใช้ในแท็บ 6/7)
+Crone,แม่มดชรา,term,กลุ่มแม่มดสามตน (ตรงกับ 3_UI_Settings)
+Warfare,สงคราม,term,การ์ดประเภท Warfare = การ์ดสงคราม (ตรงกับ 1_Keywords)
+Cultist,สาวกลัทธิ,term,ตรงกับ 3_UI_Settings และแท็บ 4/5/6/7
+Northern Realms,ราชอาณาจักรเหนือ,proper,ชื่อดินแดน (ตรงกับ 3_UI_Settings)
+Blue Mountains,ภูเขาสีน้ำเงิน,proper,ชื่อสถานที่ แปลความหมายตามแผน
+# พจนานุกรมเต็ม,ดู translations/Card_Name_Thai_Dictionary.csv,rule,ตารางถอดเสียง/แปลชื่อการ์ดทุกคำ

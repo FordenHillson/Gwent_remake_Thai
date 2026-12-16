@@ -1,49 +1,49 @@
 ﻿String ID,Sub-Type,Context / Card Name,English (Original),Thai (Translation),Status,Tags / Placeholders,Notes
-10000002,Card Name,Card #112101 (Base Neutral),Ciri,Ciri,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000005,Card Name,Card #112102 (Base Neutral),Geralt: Igni,Geralt: Igni,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000008,Card Name,Card #112103 (Base Neutral),Geralt of Rivia,Geralt แห่ง Rivia,Review,,
-10000011,Card Name,Card #112104 (Base Neutral),Regis,Regis,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000014,Card Name,Card #112105 (Base Neutral),Regis: Higher Vampire,Regis: แวมไพร์ชั้นสูง,Review,,
-10000017,Card Name,Card #112106 (Base Neutral),Triss Merigold,Triss Merigold,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000020,Card Name,Card #112107 (Base Neutral),Villentretenmerth,Villentretenmerth,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000023,Card Name,Card #112108 (Base Neutral),Yennefer of Vengerberg,Yennefer แห่ง Vengerberg,Review,,
-10000026,Card Name,Card #112109 (Base Neutral),Zoltan: Scoundrel,Zoltan: จอมโจร,Review,,
-10000029,Card Name,Card #112110 (Base Neutral),Ciri: Dash,Ciri: พุ่งทะยาน,Review,,
-10000032,Card Name,Card #112111 (Base Neutral),Geralt: Aard,Geralt: Aard,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000035,Card Name,Card #112112 (Base Neutral),Avallac'h: Sage,Avallac'h: นักปราชญ์,Review,,
-10000038,Card Name,Card #112113 (Base Neutral),Yennefer: Conjurer,Yennefer: จอมเรียกเวท,Review,,
-10000041,Card Name,Card #112201 (Base Neutral),Dudu,Dudu,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000044,Card Name,Card #112202 (Base Neutral),Eskel,Eskel,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000047,Card Name,Card #112203 (Base Neutral),Vesemir,Vesemir,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000050,Card Name,Card #112204 (Base Neutral),Lambert,Lambert,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000053,Card Name,Card #112205 (Base Neutral),Myrgtabrakke,Myrgtabrakke,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000056,Card Name,Card #112206 (Base Neutral),Ocvist,Ocvist,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000059,Card Name,Card #112207 (Base Neutral),Olgierd von Everec,Olgierd von Everec,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10000002,Card Name,Card #112101 (Base Neutral),Ciri,ซีรี,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000005,Card Name,Card #112102 (Base Neutral),Geralt: Igni,เกรัลต์: อิกนี,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000008,Card Name,Card #112103 (Base Neutral),Geralt of Rivia,เกรัลต์แห่งริเวีย,Review,,
+10000011,Card Name,Card #112104 (Base Neutral),Regis,เรจิส,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000014,Card Name,Card #112105 (Base Neutral),Regis: Higher Vampire,เรจิส: แวมไพร์ชั้นสูง,Review,,
+10000017,Card Name,Card #112106 (Base Neutral),Triss Merigold,ทริสเมอริโกลด์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000020,Card Name,Card #112107 (Base Neutral),Villentretenmerth,วิลเลนเทรเทนเมิร์ธ,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด | ตรวจทาน: แก้คำอ่านชื่อเฉพาะ
+10000023,Card Name,Card #112108 (Base Neutral),Yennefer of Vengerberg,เยนเนเฟอร์แห่งเวนเกอร์เบิร์ก,Review,,
+10000026,Card Name,Card #112109 (Base Neutral),Zoltan: Scoundrel,โซลตาน: จอมโจร,Review,,
+10000029,Card Name,Card #112110 (Base Neutral),Ciri: Dash,ซีรี: พุ่งทะยาน,Review,,
+10000032,Card Name,Card #112111 (Base Neutral),Geralt: Aard,เกรัลต์: อาร์ด,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000035,Card Name,Card #112112 (Base Neutral),Avallac'h: Sage,อวาลแลค: นักปราชญ์,Review,,
+10000038,Card Name,Card #112113 (Base Neutral),Yennefer: Conjurer,เยนเนเฟอร์: จอมเรียกเวท,Review,,
+10000041,Card Name,Card #112201 (Base Neutral),Dudu,ดูดู,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000044,Card Name,Card #112202 (Base Neutral),Eskel,เอสเคล,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000047,Card Name,Card #112203 (Base Neutral),Vesemir,เวเซเมียร์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000050,Card Name,Card #112204 (Base Neutral),Lambert,แลมเบิร์ต,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000053,Card Name,Card #112205 (Base Neutral),Myrgtabrakke,เมียร์กตาบรักเก,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000056,Card Name,Card #112206 (Base Neutral),Ocvist,ออควิสต์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000059,Card Name,Card #112207 (Base Neutral),Olgierd von Everec,โอลเกียร์ดฟอนเอเวเรค,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10000062,Card Name,Card #112208 (Base Neutral),Operator,ผู้ดำเนินกล,Review,,
 10000065,Card Name,Card #112209 (Base Neutral),Prize-Winning Cow,วัวรางวัลชนะเลิศ,Review,,
-10000068,Card Name,Card #112210 (Base Neutral),Roach,Roach,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000071,Card Name,Card #112211 (Base Neutral),Johnny,Johnny,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000074,Card Name,Card #112212 (Base Neutral),Sarah,Sarah,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000077,Card Name,Card #112213 (Base Neutral),Francis Bedlam,Francis Bedlam,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000080,Card Name,Card #112214 (Base Neutral),Cyprian Wiley,Cyprian Wiley,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000083,Card Name,Card #112215 (Base Neutral),Iris von Everec,Iris von Everec,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10000068,Card Name,Card #112210 (Base Neutral),Roach,โรช,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000071,Card Name,Card #112211 (Base Neutral),Johnny,จอห์นนี่,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000074,Card Name,Card #112212 (Base Neutral),Sarah,ซาราห์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000077,Card Name,Card #112213 (Base Neutral),Francis Bedlam,ฟรานซิสเบดแลม,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000080,Card Name,Card #112214 (Base Neutral),Cyprian Wiley,ซิเปรียนไวลีย์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000083,Card Name,Card #112215 (Base Neutral),Iris von Everec,ไอริสฟอนเอเวเรค,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10000086,Card Name,Card #112401 (Base Neutral),Unicorn,ยูนิคอร์น,Review,,
-10000089,Card Name,Card #112402 (Base Neutral),Chironex,Chironex,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000092,Card Name,Card #112403 (Base Neutral),Duda: Companion,Duda: สหาย,Review,,
-10000095,Card Name,Card #112404 (Base Neutral),Duda: Agitator,Duda: ผู้ยุยง,Review,,
+10000089,Card Name,Card #112402 (Base Neutral),Chironex,ไครอนเน็กซ์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด | ตรวจทาน: แก้คำอ่านชื่อเฉพาะ
+10000092,Card Name,Card #112403 (Base Neutral),Duda: Companion,ดูดา: สหาย,Review,,
+10000095,Card Name,Card #112404 (Base Neutral),Duda: Agitator,ดูดา: ผู้ยุยง,Review,,
 10000098,Card Name,Card #112405 (Base Neutral),Fiend,ฟีนด์,Review,,
-10000101,Card Name,Card #113101 (Base Neutral),Ragh Nar Roog,Ragh Nar Roog,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10000101,Card Name,Card #113101 (Base Neutral),Ragh Nar Roog,รากนาร์รูก,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10000104,Card Name,Card #113102 (Base Neutral),The Last Wish,คำอธิษฐานสุดท้าย,Review,,
 10000107,Card Name,Card #113201 (Base Neutral),Decoy,หุ่นล่อ,Review,,
-10000110,Card Name,Card #113202 (Base Neutral),Merigold's Hailstorm,พายุลูกเห็บของ Merigold,Review,,
-10000113,Card Name,Card #113203 (Base Neutral),Skellige Storm,พายุแห่ง Skellige,Review,,
-10000116,Card Name,Card #113204 (Base Neutral),Stammelford's Tremors,แผ่นดินไหว Stammelford,Review,,ย่อชื่อให้พอดีช่องการ์ด
+10000110,Card Name,Card #113202 (Base Neutral),Merigold's Hailstorm,พายุลูกเห็บของเมอริโกลด์,Review,,
+10000113,Card Name,Card #113203 (Base Neutral),Skellige Storm,พายุแห่งสเกลลิเก,Review,,
+10000116,Card Name,Card #113204 (Base Neutral),Stammelford's Tremors,แผ่นดินไหวสแตมเมลฟอร์ด,Review,,ย่อชื่อให้พอดีช่องการ์ด
 10000119,Card Name,Card #113205 (Base Neutral),Dimeritium Bomb,ระเบิดดิเมอริเทียม,Review,,
 10000122,Card Name,Card #113206 (Base Neutral),Blizzard,พายุหิมะ,Review,,
-10000125,Card Name,Card #113207 (Base Neutral),Commander's Horn,เขาบัญชาการ,Review,,
-10000128,Card Name,Card #113208 (Base Neutral),Vaedermakar,Vaedermakar,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000131,Card Name,Card #113209 (Base Neutral),Alzur's Double-Cross,กลลวงของ Alzur,Review,,
-10000134,Card Name,Card #113301 (Base Neutral),Alzur's Thunder,สายฟ้าของ Alzur,Review,,
+10000125,Card Name,Card #113207 (Base Neutral),Commander's Horn,แตรบัญชาการ,Review,,"ปรับคำ: horn = แตรบัญชาการ (แก้จาก ""เขาบัญชาการ"")"
+10000128,Card Name,Card #113208 (Base Neutral),Vaedermakar,เวเดอร์มาเกอร์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000131,Card Name,Card #113209 (Base Neutral),Alzur's Double-Cross,กลลวงของอัลซูร์,Review,,
+10000134,Card Name,Card #113301 (Base Neutral),Alzur's Thunder,สายฟ้าของอัลซูร์,Review,,
 10000137,Card Name,Card #113302 (Base Neutral),Biting Frost,น้ำค้างแข็งกัดกิน,Review,,
 10000140,Card Name,Card #113303 (Base Neutral),Clear Skies,ท้องฟ้าแจ่มใส,Review,,
 10000143,Card Name,Card #113305 (Base Neutral),Impenetrable Fog,หมอกทึบ,Review,,
@@ -54,66 +54,66 @@
 10000158,Card Name,Card #113310 (Base Neutral),Swallow,นกนางแอ่น,Review,,
 10000161,Card Name,Card #113311 (Base Neutral),Thunderbolt,สายฟ้าฟาด,Review,,
 10000164,Card Name,Card #113312 (Base Neutral),Torrential Rain,ฝนกระหน่ำ,Review,,
-10000167,Card Name,Card #113313 (Base Neutral),An Craite Warcrier,ผู้ประกาศศึก An Craite,Review,,
-10000170,Card Name,Card #113315 (Base Neutral),Bekker's Dark Mirror,กระจกมืดของ Bekker,Review,,
+10000167,Card Name,Card #113313 (Base Neutral),An Craite Warcrier,ผู้ประกาศศึกอันไครต์,Review,,
+10000170,Card Name,Card #113315 (Base Neutral),Bekker's Dark Mirror,กระจกมืดของเบคเกอร์,Review,,
 10000173,Card Name,Card #113316 (Base Neutral),Renew,ชุบชีวิตใหม่,Review,,
 10000176,Card Name,Card #113319 (Base Neutral),Dimeritium Shackles,โซ่ดิเมอริเทียม,Review,,
 10000179,Card Name,Card #113320 (Base Neutral),Mardroeme,มาร์โดรม,Review,,
 10000182,Card Name,Card #122101 (Base Northern Realms),Bloody Baron,บารอนเลือด,Review,,
-10000185,Card Name,Card #122102 (Base Northern Realms),Vernon Roche,Vernon Roche,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000188,Card Name,Card #122103 (Base Northern Realms),John Natalis,John Natalis,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000191,Card Name,Card #122106 (Base Northern Realms),Shani,Shani,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000194,Card Name,Card #122107 (Base Northern Realms),Triss: Butterflies,Triss: ผีเสื้อ,Review,,
-10000197,Card Name,Card #122108 (Base Northern Realms),Keira Metz,Keira Metz,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000200,Card Name,Card #122201 (Base Northern Realms),Dandelion,Dandelion,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000203,Card Name,Card #122202 (Base Northern Realms),Priscilla,Priscilla,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000206,Card Name,Card #122203 (Base Northern Realms),Thaler,Thaler,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000209,Card Name,Card #122204 (Base Northern Realms),Ves,Ves,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000212,Card Name,Card #122205 (Base Northern Realms),Síle de Tansarville,Síle de Tansarville,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000215,Card Name,Card #122206 (Base Northern Realms),Sabrina Glevissig,Sabrina Glevissig,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000218,Card Name,Card #122207 (Base Northern Realms),Dethmold,Dethmold,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000221,Card Name,Card #122208 (Base Northern Realms),Prince Stennis,เจ้าชาย Stennis,Review,,
-10000224,Card Name,Card #122209 (Base Northern Realms),Trollololo,Trollololo,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000227,Card Name,Card #122210 (Base Northern Realms),Princess Pavetta,เจ้าหญิง Pavetta,Review,,
-10000230,Card Name,Card #122211 (Base Northern Realms),Margarita Laux-Antille,Margarita Laux-Antille,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000233,Card Name,Card #122212 (Base Northern Realms),Nenneke,Nenneke,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000236,Card Name,Card #122213 (Base Northern Realms),Odrin,Odrin,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000239,Card Name,Card #122214 (Base Northern Realms),Kaedweni Sergeant,จ่าคาเอ็ดเวน,Review,,
-10000242,Card Name,Card #122216 (Base Northern Realms),Carlo Varese,Carlo Varese,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10000185,Card Name,Card #122102 (Base Northern Realms),Vernon Roche,เวอร์นอนโรช,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000188,Card Name,Card #122103 (Base Northern Realms),John Natalis,จอห์นนาทาลิส,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000191,Card Name,Card #122106 (Base Northern Realms),Shani,ชานิ,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000194,Card Name,Card #122107 (Base Northern Realms),Triss: Butterflies,ทริส: ผีเสื้อ,Review,,
+10000197,Card Name,Card #122108 (Base Northern Realms),Keira Metz,เคียราเมตซ์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000200,Card Name,Card #122201 (Base Northern Realms),Dandelion,แดนดิไลออน,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000203,Card Name,Card #122202 (Base Northern Realms),Priscilla,พริสซิลลา,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000206,Card Name,Card #122203 (Base Northern Realms),Thaler,ทาเลอร์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000209,Card Name,Card #122204 (Base Northern Realms),Ves,เวส,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000212,Card Name,Card #122205 (Base Northern Realms),Síle de Tansarville,ชีลาเดอตานซาร์วิลล์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด | ตรวจทาน: แก้คำอ่านชื่อเฉพาะ (Síle = ชีลา)
+10000215,Card Name,Card #122206 (Base Northern Realms),Sabrina Glevissig,ซาบรินาเกลวิสซิก,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000218,Card Name,Card #122207 (Base Northern Realms),Dethmold,เดธโมลด์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000221,Card Name,Card #122208 (Base Northern Realms),Prince Stennis,เจ้าชายสเทนนิส,Review,,
+10000224,Card Name,Card #122209 (Base Northern Realms),Trollololo,โทรลโลโลโล,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000227,Card Name,Card #122210 (Base Northern Realms),Princess Pavetta,เจ้าหญิงพาเวตตา,Review,,
+10000230,Card Name,Card #122211 (Base Northern Realms),Margarita Laux-Antille,มาร์การิตาโลกซ์-อองตีย์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000233,Card Name,Card #122212 (Base Northern Realms),Nenneke,เนนเนเก้,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000236,Card Name,Card #122213 (Base Northern Realms),Odrin,ออดริน,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000239,Card Name,Card #122214 (Base Northern Realms),Kaedweni Sergeant,จ่าเคดเวน,Review,,ตรวจทาน: แก้คำอ่าน/คำต่อท้ายให้ตรงอภิธาน
+10000242,Card Name,Card #122216 (Base Northern Realms),Carlo Varese,คาร์โลวาเรเซ่,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10000245,Card Name,Card #122301 (Base Northern Realms),Ballista,หน้าไม้กล,Review,,
 10000248,Card Name,Card #122302 (Base Northern Realms),Reinforced Ballista,หน้าไม้กลเสริมเกราะ,Review,,
 10000251,Card Name,Card #122303 (Base Northern Realms),Bombardment,การยิงถล่ม,Review,,
 10000254,Card Name,Card #122304 (Base Northern Realms),Siege Tower,หอคอยล้อมเมือง,Review,,
-10000257,Card Name,Card #122308 (Base Northern Realms),Redanian Knight,อัศวิน Redania,Review,,
+10000257,Card Name,Card #122308 (Base Northern Realms),Redanian Knight,อัศวินเรดาเนีย,Review,,
 10000260,Card Name,Card #122309 (Base Northern Realms),Siege Support,หน่วยสนับสนุนล้อมเมือง,Review,,
 10000263,Card Name,Card #122310 (Base Northern Realms),Blue Stripes Scout,พลสำรวจลายทางสีน้ำเงิน,Review,,
 10000266,Card Name,Card #122311 (Base Northern Realms),Blue Stripes Commando,คอมมานโดลายทางน้ำเงิน,Review,,ย่อชื่อให้พอดีช่องการ์ด
 10000269,Card Name,Card #122312 (Base Northern Realms),Field Medic,หมอสนาม,Review,,
-10000272,Card Name,Card #122313 (Base Northern Realms),Dun Banner,กองธง Dun,Review,,
-10000275,Card Name,Card #122314 (Base Northern Realms),Kaedweni Cavalry,ทัพม้า Kaedwen,Review,,
+10000272,Card Name,Card #122313 (Base Northern Realms),Dun Banner,กองธงดัน,Review,,
+10000275,Card Name,Card #122314 (Base Northern Realms),Kaedweni Cavalry,ทัพม้าเคดเวน,Review,,
 10000278,Card Name,Card #122315 (Base Northern Realms),Reinforced Trebuchet,หนังสติ๊กยักษ์เสริมเกราะ,Review,,
-10000281,Card Name,Card #122316 (Base Northern Realms),Temerian Infantry,ทหารราบ Temeria,Review,,
-10000284,Card Name,Card #122317 (Base Northern Realms),Redanian Elite,หน่วยชั้นยอด Redania,Review,,
+10000281,Card Name,Card #122316 (Base Northern Realms),Temerian Infantry,ทหารราบเทเมเรีย,Review,,
+10000284,Card Name,Card #122317 (Base Northern Realms),Redanian Elite,หน่วยชั้นยอดเรดาเนีย,Review,,
 10000287,Card Name,Card #122318 (Base Northern Realms),Siege Master,ผู้เชี่ยวชาญล้อมเมือง,Review,,
 10000290,Card Name,Card #122401 (Base Northern Realms),Botchling,บอทช์ลิง,Review,,
 10000293,Card Name,Card #122402 (Base Northern Realms),Lubberkin,ลับเบอร์คิน,Review,,
-10000296,Card Name,Card #122403 (Base Northern Realms),Vicovaro Novice,มือใหม่ Vicovaro,Review,,
+10000296,Card Name,Card #122403 (Base Northern Realms),Vicovaro Novice,มือใหม่วิโควาโร,Review,,
 10000299,Card Name,Card #123201 (Base Northern Realms),Reinforcements,กองกำลังเสริม,Review,,
 10000302,Card Name,Card #131101 (Base Monsters),Carapace,กระดอง,Review,,
-10000305,Card Name,Card #131102 (Base Monsters),Ge'els,Ge'els,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000308,Card Name,Card #132101 (Base Monsters),Draug,Draug,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000311,Card Name,Card #132102 (Base Monsters),Imlerith's Wrath,พิโรธของ Imlerith,Review,,
+10000305,Card Name,Card #131102 (Base Monsters),Ge'els,เกเอลส์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000308,Card Name,Card #132101 (Base Monsters),Draug,ดราอูก,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000311,Card Name,Card #132102 (Base Monsters),Imlerith's Wrath,พิโรธของอิมเลอริธ,Review,,
 10000314,Card Name,Card #132103 (Base Monsters),Force of Nature,พลังธรรมชาติ,Review,,
-10000317,Card Name,Card #132104 (Base Monsters),Caranthir Ar-Feiniel,Caranthir Ar-Feiniel,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000320,Card Name,Card #132105 (Base Monsters),Avallac'h,Avallac'h,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10000317,Card Name,Card #132104 (Base Monsters),Caranthir Ar-Feiniel,คารานเธียร์อาร์-เฟนิเอล,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000320,Card Name,Card #132105 (Base Monsters),Avallac'h,อวาลแลค,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10000323,Card Name,Card #132106 (Base Monsters),Caretaker,ผู้ดูแล,Review,,
-10000326,Card Name,Card #132107 (Base Monsters),Kayran,Kayran,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000329,Card Name,Card #132108 (Base Monsters),Miruna,Miruna,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10000326,Card Name,Card #132107 (Base Monsters),Kayran,ไครัน,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000329,Card Name,Card #132108 (Base Monsters),Miruna,มิรูนา,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10000332,Card Name,Card #132201 (Base Monsters),Arachas Behemoth,อาราคาสยักษ์,Review,,
 10000335,Card Name,Card #132202 (Base Monsters),Mourntart,มอร์นทาร์ท,Review,,
-10000338,Card Name,Card #132203 (Base Monsters),Abaya,Abaya,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000341,Card Name,Card #132204 (Base Monsters),Frightener: Dormant,Frightener: หลับใหล,Review,,
-10000344,Card Name,Card #132205 (Base Monsters),Morvudd,Morvudd,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10000338,Card Name,Card #132203 (Base Monsters),Abaya,อาไบยา,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000341,Card Name,Card #132204 (Base Monsters),Frightener: Dormant,ผู้ข่มขวัญ: หลับใหล,Review,,ลูกเล่นคำ: แปลความหมาย ผู้ข่มขวัญ
+10000344,Card Name,Card #132205 (Base Monsters),Morvudd,มอร์วูดด์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10000347,Card Name,Card #132206 (Base Monsters),Whispess,วิสเปส,Review,,
 10000350,Card Name,Card #132207 (Base Monsters),Brewess,บรูเวส,Review,,
 10000353,Card Name,Card #132208 (Base Monsters),Weavess,วีเวส,Review,,
@@ -122,11 +122,11 @@
 10000362,Card Name,Card #132211 (Base Monsters),Nekker Warrior,นักรบเนกเกอร์,Review,,
 10000365,Card Name,Card #132212 (Base Monsters),Ice Giant,ยักษ์น้ำแข็ง,Review,,
 10000368,Card Name,Card #132213 (Base Monsters),Primordial D'ao,ดาโอโบราณ,Review,,
-10000371,Card Name,Card #132214 (Base Monsters),Nithral,Nithral,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000374,Card Name,Card #132215 (Base Monsters),Gaunter O'Dimm,Gaunter O'Dimm,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10000371,Card Name,Card #132214 (Base Monsters),Nithral,นิทรัล,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000374,Card Name,Card #132215 (Base Monsters),Gaunter O'Dimm,กอนเตอร์โอดิมม์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด | ตรวจทาน: แก้คำอ่านชื่อเฉพาะ
 10000377,Card Name,Card #132216 (Base Monsters),Toad Prince,เจ้าชายคางคก,Review,,
-10000380,Card Name,Card #132217 (Base Monsters),Celaeno Harpy,ฮาร์ปี Celaeno,Review,,
-10000383,Card Name,Card #132218 (Base Monsters),Old Speartip: Asleep,Old Speartip: หลับ,Review,,
+10000380,Card Name,Card #132217 (Base Monsters),Celaeno Harpy,ฮาร์ปีเซลาเอโน,Review,,
+10000383,Card Name,Card #132218 (Base Monsters),Old Speartip: Asleep,ปลายหอกเฒ่า: หลับ,Review,,ลูกเล่นคำ: แปลความหมาย ปลายหอก + เฒ่า
 10000386,Card Name,Card #132220 (Base Monsters),Katakan,คาทาคาน,Review,,
 10000389,Card Name,Card #132301 (Base Monsters),Foglet,ฟอกเล็ต,Review,,
 10000392,Card Name,Card #132302 (Base Monsters),Ancient Foglet,ฟอกเล็ตโบราณ,Review,,
@@ -135,149 +135,149 @@
 10000401,Card Name,Card #132305 (Base Monsters),Nekker,เนกเกอร์,Review,,
 10000404,Card Name,Card #132306 (Base Monsters),Ghoul,กูล,Review,,
 10000407,Card Name,Card #132307 (Base Monsters),Griffin,กริฟฟิน,Review,,
-10000410,Card Name,Card #132308 (Base Monsters),Vran Warrior,นักรบ Vran,Review,,
-10000413,Card Name,Card #132309 (Base Monsters),Wild Hunt Warrior,นักรบ Wild Hunt,Review,,
-10000416,Card Name,Card #132310 (Base Monsters),Wild Hunt Rider,พลขี่ Wild Hunt,Review,,
+10000410,Card Name,Card #132308 (Base Monsters),Vran Warrior,นักรบวราน,Review,,
+10000413,Card Name,Card #132309 (Base Monsters),Wild Hunt Warrior,นักรบไวลด์ฮันต์,Review,,
+10000416,Card Name,Card #132310 (Base Monsters),Wild Hunt Rider,พลขี่ไวลด์ฮันต์,Review,,
 10000419,Card Name,Card #132312 (Base Monsters),Predatory Dive,การโฉบตะครุบ,Review,,
 10000422,Card Name,Card #132313 (Base Monsters),Ekimmara,เอคิมมารา,Review,,
 10000425,Card Name,Card #132314 (Base Monsters),Drowner,ดราวเนอร์,Review,,
 10000428,Card Name,Card #132315 (Base Monsters),Harpy,ฮาร์ปี,Review,,
 10000431,Card Name,Card #132316 (Base Monsters),Harpy Egg,ไข่ฮาร์ปี,Review,,
-10000434,Card Name,Card #132402 (Base Monsters),Wild Hunt Hound,สุนัขล่า Wild Hunt,Review,,
+10000434,Card Name,Card #132402 (Base Monsters),Wild Hunt Hound,สุนัขล่าไวลด์ฮันต์,Review,,
 10000437,Card Name,Card #132403 (Base Monsters),Wolf Pack,ฝูงหมาป่า,Review,,
 10000440,Card Name,Card #132404 (Base Monsters),Enraged Ifrit,อิฟริตพิโรธ,Review,,
 10000443,Card Name,Card #132405 (Base Monsters),Frenzied D'ao,ดาโอคลุ้มคลั่ง,Review,,
-10000446,Card Name,Card #132406 (Base Monsters),Maerolorn,Maerolorn,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10000446,Card Name,Card #132406 (Base Monsters),Maerolorn,แมโรลอร์น,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10000449,Card Name,Card #132407 (Base Monsters),Imperial Golem,โกเลมจักรวรรดิ,Review,,
-10000452,Card Name,Card #132408 (Base Monsters),Old Speartip,Old Speartip,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10000452,Card Name,Card #132408 (Base Monsters),Old Speartip,ปลายหอกเฒ่า,Review,,ลูกเล่นคำ: แปลความหมาย ปลายหอก + เฒ่า
 10000455,Card Name,Card #132409 (Base Monsters),Hideous Feast,งานเลี้ยงน่าสยอง,Review,,
 10000458,Card Name,Card #133301 (Base Monsters),Wyvern Scale Shield,โล่เกล็ดไวเวิร์น,Review,,
 10000461,Card Name,Card #133302 (Base Monsters),Arachas Nest,รังอาราคาส,Review,,
-10000464,Card Name,Card #142101 (Base Scoia'tael),Saesenthessis,Saesenthessis,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000467,Card Name,Card #142102 (Base Scoia'tael),Isengrim Faoiltiarna,Isengrim Faoiltiarna,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000470,Card Name,Card #142103 (Base Scoia'tael),Iorveth,Iorveth,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000473,Card Name,Card #142104 (Base Scoia'tael),Milva,Milva,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000476,Card Name,Card #142105 (Base Scoia'tael),Zoltan Chivay,Zoltan Chivay,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000479,Card Name,Card #142106 (Base Scoia'tael),Aglaïs,Aglaïs,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000482,Card Name,Card #142107 (Base Scoia'tael),Ithlinne Aegli,Ithlinne Aegli,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000485,Card Name,Card #142108 (Base Scoia'tael),Schirrú,Schirrú,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000488,Card Name,Card #142201 (Base Scoia'tael),Dennis Cranmer,Dennis Cranmer,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000491,Card Name,Card #142202 (Base Scoia'tael),Ida Emean aep Sivney,Ida Emean aep Sivney,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000494,Card Name,Card #142203 (Base Scoia'tael),Yaevinn,Yaevinn,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000497,Card Name,Card #142204 (Base Scoia'tael),Toruviel,Toruviel,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000500,Card Name,Card #142205 (Base Scoia'tael),Vrihedd Dragoon,ทหารม้า Vrihedd,Review,,
-10000503,Card Name,Card #142206 (Base Scoia'tael),Ciaran aep Easnillen,Ciaran aep Easnillen,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000506,Card Name,Card #142207 (Base Scoia'tael),Barclay Els,Barclay Els,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000509,Card Name,Card #142208 (Base Scoia'tael),Morenn,Morenn,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000512,Card Name,Card #142209 (Base Scoia'tael),Braenn,Braenn,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000515,Card Name,Card #142210 (Base Scoia'tael),Malena,Malena,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000518,Card Name,Card #142211 (Base Scoia'tael),Aelirenn,Aelirenn,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000521,Card Name,Card #142212 (Base Scoia'tael),Sheldon Skaggs,Sheldon Skaggs,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000524,Card Name,Card #142213 (Base Scoia'tael),Yarpen Zigrin,Yarpen Zigrin,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000527,Card Name,Card #142214 (Base Scoia'tael),Ele'yas,Ele'yas,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10000464,Card Name,Card #142101 (Base Scoia'tael),Saesenthessis,ซาเอสเซนเธสซิส,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000467,Card Name,Card #142102 (Base Scoia'tael),Isengrim Faoiltiarna,อิเซนกริมฟาอิลเทียร์นา,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000470,Card Name,Card #142103 (Base Scoia'tael),Iorveth,ไอออร์เวธ,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000473,Card Name,Card #142104 (Base Scoia'tael),Milva,มิลวา,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000476,Card Name,Card #142105 (Base Scoia'tael),Zoltan Chivay,โซลตานชีวาย,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000479,Card Name,Card #142106 (Base Scoia'tael),Aglaïs,อากลาอิส,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000482,Card Name,Card #142107 (Base Scoia'tael),Ithlinne Aegli,อิธลินเน่เอกลี,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000485,Card Name,Card #142108 (Base Scoia'tael),Schirrú,ชิร์รู,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000488,Card Name,Card #142201 (Base Scoia'tael),Dennis Cranmer,เดนนิสแครนเมอร์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000491,Card Name,Card #142202 (Base Scoia'tael),Ida Emean aep Sivney,อีดาเอเมียนเอปซิฟนีย์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000494,Card Name,Card #142203 (Base Scoia'tael),Yaevinn,ยาเอวินน์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000497,Card Name,Card #142204 (Base Scoia'tael),Toruviel,โทรูเวียล,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000500,Card Name,Card #142205 (Base Scoia'tael),Vrihedd Dragoon,ทหารม้าวรีเฮดด์,Review,,
+10000503,Card Name,Card #142206 (Base Scoia'tael),Ciaran aep Easnillen,เคียแรนเอปเอสนิลเลน,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000506,Card Name,Card #142207 (Base Scoia'tael),Barclay Els,บาร์เคลย์เอลส์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000509,Card Name,Card #142208 (Base Scoia'tael),Morenn,โมเรนน์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000512,Card Name,Card #142209 (Base Scoia'tael),Braenn,แบรนน์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000515,Card Name,Card #142210 (Base Scoia'tael),Malena,มาเลนา,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000518,Card Name,Card #142211 (Base Scoia'tael),Aelirenn,แอริเรนน์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000521,Card Name,Card #142212 (Base Scoia'tael),Sheldon Skaggs,เชลดอนสแคกส์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000524,Card Name,Card #142213 (Base Scoia'tael),Yarpen Zigrin,ยาร์เพนซิกริน,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000527,Card Name,Card #142214 (Base Scoia'tael),Ele'yas,เอเลยาส,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10000530,Card Name,Card #142301 (Base Scoia'tael),Hawker Healer,หมอเร่ร่อน,Review,,
-10000533,Card Name,Card #142302 (Base Scoia'tael),Vrihedd Brigade,กองพล Vrihedd,Review,,
-10000536,Card Name,Card #142303 (Base Scoia'tael),Vrihedd Officer,นายทหาร Vrihedd,Review,,
-10000539,Card Name,Card #142304 (Base Scoia'tael),Dol Blathanna Bomber,วางระเบิด Dol Blathanna,Review,,ย่อชื่อให้พอดีช่องการ์ด
-10000542,Card Name,Card #142305 (Base Scoia'tael),Dwarven Skirmisher,พลตีฉาบฉวยคนแคระ,Review,,
-10000545,Card Name,Card #142306 (Base Scoia'tael),Mahakam Defender,ผู้พิทักษ์ Mahakam,Review,,
-10000548,Card Name,Card #142307 (Base Scoia'tael),Vrihedd Sappers,หน่วยช่างบุกเบิก Vrihedd,Review,,
+10000533,Card Name,Card #142302 (Base Scoia'tael),Vrihedd Brigade,กองพลวรีเฮดด์,Review,,
+10000536,Card Name,Card #142303 (Base Scoia'tael),Vrihedd Officer,นายทหารวรีเฮดด์,Review,,
+10000539,Card Name,Card #142304 (Base Scoia'tael),Dol Blathanna Bomber,มือวางระเบิดดอลบลาธันนา,Review,,ย่อชื่อให้พอดีช่องการ์ด
+10000542,Card Name,Card #142305 (Base Scoia'tael),Dwarven Skirmisher,พลจู่โจมคนแคระ,Review,,ปรับคำ: พลจู่โจม (แทนคำเดิม พลตีฉาบฉวย)
+10000545,Card Name,Card #142306 (Base Scoia'tael),Mahakam Defender,ผู้พิทักษ์มาฮากัม,Review,,
+10000548,Card Name,Card #142307 (Base Scoia'tael),Vrihedd Sappers,หน่วยช่างบุกเบิกวรีเฮดด์,Review,,
 10000551,Card Name,Card #142308 (Base Scoia'tael),Waylay,ซุ่มโจมตี,Review,,
-10000554,Card Name,Card #142309 (Base Scoia'tael),Vrihedd Vanguard,กองหน้า Vrihedd,Review,,
-10000557,Card Name,Card #142310 (Base Scoia'tael),Dol Blathanna Archer,พลธนู Dol Blathanna,Review,,
+10000554,Card Name,Card #142309 (Base Scoia'tael),Vrihedd Vanguard,กองหน้าวรีเฮดด์,Review,,
+10000557,Card Name,Card #142310 (Base Scoia'tael),Dol Blathanna Archer,พลธนูดอลบลาธันนา,Review,,
 10000560,Card Name,Card #142311 (Base Scoia'tael),Dwarven Mercenary,ทหารรับจ้างคนแคระ,Review,,
 10000563,Card Name,Card #142312 (Base Scoia'tael),Hawker Support,หน่วยสนับสนุนพ่อค้าเร่,Review,,
 10000566,Card Name,Card #142313 (Base Scoia'tael),Elven Wardancer,นักรบเต้นรำเอลฟ์,Review,,
-10000569,Card Name,Card #142314 (Base Scoia'tael),Dol Blathanna Bowman,พลยิงธนู Dol Blathanna,Review,,
+10000569,Card Name,Card #142314 (Base Scoia'tael),Dol Blathanna Bowman,พลยิงธนูดอลบลาธันนา,Review,,
 10000572,Card Name,Card #142315 (Base Scoia'tael),Hawker Smuggler,พ่อค้าเถื่อนเร่ร่อน,Review,,
-10000575,Card Name,Card #142316 (Base Scoia'tael),Blue Mountain Elite,ชั้นยอด Blue Mountain,Review,,ย่อชื่อให้พอดีช่องการ์ด
-10000578,Card Name,Card #142317 (Base Scoia'tael),Mahakam Guard,ทหารรักษา Mahakam,Review,,
-10000581,Card Name,Card #142401 (Base Scoia'tael),Scoia'tael Neophyte,ผู้เริ่มต้น Scoia'tael,Review,,
+10000575,Card Name,Card #142316 (Base Scoia'tael),Blue Mountain Elite,หน่วยชั้นยอดภูเขาสีน้ำเงิน,Review,,ย่อชื่อให้พอดีช่องการ์ด | ตรวจทาน: ปรับคำต่อท้ายให้ตรงอภิธาน (Elite = หน่วยชั้นยอด)
+10000578,Card Name,Card #142317 (Base Scoia'tael),Mahakam Guard,ทหารรักษามาฮากัม,Review,,
+10000581,Card Name,Card #142401 (Base Scoia'tael),Scoia'tael Neophyte,ผู้เริ่มต้นสกอียาเทล,Review,,
 10000584,Card Name,Card #143201 (Base Scoia'tael),Serpent Trap,กับดักอสรพิษ,Review,,
 10000587,Card Name,Card #143301 (Base Scoia'tael),Incinerating Trap,กับดักเผาไหม้,Review,,
-10000590,Card Name,Card #152101 (Base Skellige),Hjalmar an Craite,Hjalmar an Craite,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000593,Card Name,Card #152103 (Base Skellige),Ermion,Ermion,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000596,Card Name,Card #152104 (Base Skellige),Kambi,Kambi,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000599,Card Name,Card #152105 (Base Skellige),Birna Bran,Birna Bran,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000602,Card Name,Card #152106 (Base Skellige),Madman Lugos,Lugos ผู้บ้า,Review,,
-10000605,Card Name,Card #152107 (Base Skellige),Coral,Coral,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10000590,Card Name,Card #152101 (Base Skellige),Hjalmar an Craite,ฮยาลมาร์อันไครต์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000593,Card Name,Card #152103 (Base Skellige),Ermion,เออร์เมียน,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000596,Card Name,Card #152104 (Base Skellige),Kambi,แคมบี,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000599,Card Name,Card #152105 (Base Skellige),Birna Bran,เบอร์นาบราน,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000602,Card Name,Card #152106 (Base Skellige),Madman Lugos,ลูโกสผู้บ้า,Review,,
+10000605,Card Name,Card #152107 (Base Skellige),Coral,คอรัล,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10000608,Card Name,Card #152109 (Base Skellige),Wild Boar of the Sea,หมูป่าแห่งทะเล,Review,,
-10000611,Card Name,Card #152201 (Base Skellige),Blueboy Lugos,Lugos หนุ่ม,Review,,
+10000611,Card Name,Card #152201 (Base Skellige),Blueboy Lugos,ลูโกสหนุ่ม,Review,,
 10000614,Card Name,Card #152202 (Base Skellige),Champion's Charge,การบุกของแชมป์,Review,,
-10000617,Card Name,Card #152203 (Base Skellige),Djenge Frett,Djenge Frett,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000620,Card Name,Card #152204 (Base Skellige),Donar an Hindar,Donar an Hindar,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000623,Card Name,Card #152205 (Base Skellige),Draig Bon-Dhu,Draig Bon-Dhu,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000626,Card Name,Card #152206 (Base Skellige),Gremist,Gremist,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000629,Card Name,Card #152207 (Base Skellige),Holger Blackhand,Holger มือดำ,Review,,
-10000632,Card Name,Card #152208 (Base Skellige),Jutta an Dimun,Jutta an Dimun,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000635,Card Name,Card #152209 (Base Skellige),Morkvarg,Morkvarg,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10000617,Card Name,Card #152203 (Base Skellige),Djenge Frett,เจงเก้เฟรตต์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000620,Card Name,Card #152204 (Base Skellige),Donar an Hindar,โดนาร์อันฮินดาร์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000623,Card Name,Card #152205 (Base Skellige),Draig Bon-Dhu,ไดรก์บอน-ดู,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000626,Card Name,Card #152206 (Base Skellige),Gremist,เกรมิสต์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000629,Card Name,Card #152207 (Base Skellige),Holger Blackhand,โฮลเกอร์มือดำ,Review,,
+10000632,Card Name,Card #152208 (Base Skellige),Jutta an Dimun,ยูตตาอันดีมุน,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000635,Card Name,Card #152209 (Base Skellige),Morkvarg,มอร์ควาร์ก,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10000638,Card Name,Card #152210 (Base Skellige),Savage Bear,หมีดุร้าย,Review,,
-10000641,Card Name,Card #152211 (Base Skellige),Sigrdrifa's Rite,พิธีของ Sigrdrifa,Review,,
-10000644,Card Name,Card #152213 (Base Skellige),Svanrige Tuirseach,Svanrige Tuirseach,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000647,Card Name,Card #152214 (Base Skellige),Udalryk an Brokvar,Udalryk an Brokvar,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000650,Card Name,Card #152301 (Base Skellige),Svalblod Ravager,ผู้ทำลายล้าง Svalblod,Review,,
-10000653,Card Name,Card #152302 (Base Skellige),Svalblod Butcher,คนเชือด Svalblod,Review,,
-10000656,Card Name,Card #152303 (Base Skellige),An Craite Warrior,นักรบ An Craite,Review,,
-10000659,Card Name,Card #152304 (Base Skellige),Brokvar Hunter,นายพราน Brokvar,Review,,
-10000662,Card Name,Card #152305 (Base Skellige),Dimun Pirate,โจรสลัด Dimun,Review,,
-10000665,Card Name,Card #152306 (Base Skellige),Dimun Pirate Captain,กัปตันโจรสลัด Dimun,Review,,
-10000668,Card Name,Card #152307 (Base Skellige),Drummond Queensguard,ราชองครักษ์ Drummond,Review,,
-10000671,Card Name,Card #152308 (Base Skellige),Heymaey Skald,กวี Heymaey,Review,,
-10000674,Card Name,Card #152309 (Base Skellige),Dimun Light Longship,เรือยาวเบา Dimun,Review,,
-10000677,Card Name,Card #152310 (Base Skellige),Freya's Blessing,พรของ Freya,Review,,
-10000680,Card Name,Card #152311 (Base Skellige),An Craite Blacksmith,ช่างตีเหล็ก An Craite,Review,,
-10000683,Card Name,Card #152312 (Base Skellige),Tuirseach Axeman,พลขวาน Tuirseach,Review,,
-10000686,Card Name,Card #152313 (Base Skellige),Tuirseach Skirmisher,พลตีฉาบฉวย Tuirseach,Review,,
-10000689,Card Name,Card #152314 (Base Skellige),An Craite Longship,เรือยาว An Craite,Review,,
-10000692,Card Name,Card #152315 (Base Skellige),Brokvar Archer,พลธนู Brokvar,Review,,
+10000641,Card Name,Card #152211 (Base Skellige),Sigrdrifa's Rite,พิธีของซิกดริฟา,Review,,
+10000644,Card Name,Card #152213 (Base Skellige),Svanrige Tuirseach,สวานริเก้เทียร์เสค,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด | ตรวจทาน: แก้คำอ่านชื่อเฉพาะ (Tuirseach = เทียร์เสค)
+10000647,Card Name,Card #152214 (Base Skellige),Udalryk an Brokvar,อูดัลรีกอันโบรควาร์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000650,Card Name,Card #152301 (Base Skellige),Svalblod Ravager,ผู้ทำลายล้างสวาลบลอด,Review,,
+10000653,Card Name,Card #152302 (Base Skellige),Svalblod Butcher,คนเชือดสวาลบลอด,Review,,
+10000656,Card Name,Card #152303 (Base Skellige),An Craite Warrior,นักรบอันไครต์,Review,,
+10000659,Card Name,Card #152304 (Base Skellige),Brokvar Hunter,นายพรานโบรควาร์,Review,,
+10000662,Card Name,Card #152305 (Base Skellige),Dimun Pirate,โจรสลัดดีมุน,Review,,
+10000665,Card Name,Card #152306 (Base Skellige),Dimun Pirate Captain,กัปตันโจรสลัดดีมุน,Review,,
+10000668,Card Name,Card #152307 (Base Skellige),Drummond Queensguard,ราชองครักษ์ดรัมมอนด์,Review,,
+10000671,Card Name,Card #152308 (Base Skellige),Heymaey Skald,กวีเฮย์เมย์,Review,,
+10000674,Card Name,Card #152309 (Base Skellige),Dimun Light Longship,เรือยาวเบาดีมุน,Review,,
+10000677,Card Name,Card #152310 (Base Skellige),Freya's Blessing,พรของเฟรยา,Review,,
+10000680,Card Name,Card #152311 (Base Skellige),An Craite Blacksmith,ช่างตีเหล็กอันไครต์,Review,,
+10000683,Card Name,Card #152312 (Base Skellige),Tuirseach Axeman,พลขวานเทียร์เสค,Review,,ตรวจทาน: แก้คำอ่านชื่อเฉพาะ (Tuirseach = เทียร์เสค)
+10000686,Card Name,Card #152313 (Base Skellige),Tuirseach Skirmisher,พลจู่โจมเทียร์เสค,Review,,ปรับคำ: พลจู่โจม (แทนคำเดิม พลตีฉาบฉวย) | ตรวจทาน: แก้คำอ่านชื่อเฉพาะ (Tuirseach = เทียร์เสค)
+10000689,Card Name,Card #152314 (Base Skellige),An Craite Longship,เรือยาวอันไครต์,Review,,
+10000692,Card Name,Card #152315 (Base Skellige),Brokvar Archer,พลธนูโบรควาร์,Review,,
 10000695,Card Name,Card #152316 (Base Skellige),Gutting Slash,ฟันคว้านท้อง,Review,,
-10000698,Card Name,Card #152317 (Base Skellige),An Craite Armorsmith,ช่างเกราะ An Craite,Review,,
-10000701,Card Name,Card #152318 (Base Skellige),Drummond Shieldmaiden,หญิงโล่ Drummond,Review,,
-10000704,Card Name,Card #152402 (Base Skellige),Hemdall,Hemdall,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10000698,Card Name,Card #152317 (Base Skellige),An Craite Armorsmith,ช่างเกราะอันไครต์,Review,,
+10000701,Card Name,Card #152318 (Base Skellige),Drummond Shieldmaiden,หญิงโล่ดรัมมอนด์,Review,,
+10000704,Card Name,Card #152402 (Base Skellige),Hemdall,เฮมดัลล์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10000707,Card Name,Card #152403 (Base Skellige),Delirium,เพ้อคลั่ง,Review,,
 10000710,Card Name,Card #152405 (Base Skellige),Elder Bear,หมีแก่,Review,,
 10000713,Card Name,Card #152406 (Base Skellige),Raging Bear,หมีคลั่ง,Review,,
 10000716,Card Name,Card #153201 (Base Skellige),Restore,ฟื้นฟู,Review,,
 10000719,Card Name,Card #153301 (Base Skellige),Lacerate,ฉีกกระชาก,Review,,
-10000722,Card Name,Card #162101 (Base Nilfgaard),Letho of Gulet,Letho แห่ง Gulet,Review,,
-10000725,Card Name,Card #162102 (Base Nilfgaard),Menno Coehoorn,Menno Coehoorn,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000728,Card Name,Card #162103 (Base Nilfgaard),Vattier de Rideaux,Vattier de Rideaux,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000731,Card Name,Card #162104 (Base Nilfgaard),Cahir Dyffryn,Cahir Dyffryn,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000734,Card Name,Card #162105 (Base Nilfgaard),Vilgefortz,Vilgefortz,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000737,Card Name,Card #162106 (Base Nilfgaard),Stefan Skellen,Stefan Skellen,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000740,Card Name,Card #162107 (Base Nilfgaard),Tibor Eggebracht,Tibor Eggebracht,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000743,Card Name,Card #162108 (Base Nilfgaard),Xarthisius,Xarthisius,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000746,Card Name,Card #162201 (Base Nilfgaard),Albrich,Albrich,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000749,Card Name,Card #162202 (Base Nilfgaard),Assire var Anahid,Assire var Anahid,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000752,Card Name,Card #162203 (Base Nilfgaard),Cynthia,Cynthia,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000755,Card Name,Card #162204 (Base Nilfgaard),Peter Saar Gwynleve,Peter Saar Gwynleve,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000758,Card Name,Card #162205 (Base Nilfgaard),Fringilla Vigo,Fringilla Vigo,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000761,Card Name,Card #162206 (Base Nilfgaard),Sweers,Sweers,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000764,Card Name,Card #162207 (Base Nilfgaard),Vanhemar,Vanhemar,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000767,Card Name,Card #162208 (Base Nilfgaard),Auckes,Auckes,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000770,Card Name,Card #162209 (Base Nilfgaard),Serrit,Serrit,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000773,Card Name,Card #162210 (Base Nilfgaard),Cantarella,Cantarella,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000776,Card Name,Card #162211 (Base Nilfgaard),Joachim de Wett,Joachim de Wett,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000779,Card Name,Card #162212 (Base Nilfgaard),False Ciri,Ciri ปลอม,Review,,
-10000782,Card Name,Card #162213 (Base Nilfgaard),Ceallach Dyffryn,Ceallach Dyffryn,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000785,Card Name,Card #162301 (Base Nilfgaard),Daerlan Soldier,ทหาร Daerlan,Review,,
+10000722,Card Name,Card #162101 (Base Nilfgaard),Letho of Gulet,เลโธแห่งกูเลต์,Review,,
+10000725,Card Name,Card #162102 (Base Nilfgaard),Menno Coehoorn,เมนโนคูฮอร์น,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000728,Card Name,Card #162103 (Base Nilfgaard),Vattier de Rideaux,วัตติเยร์เดอริโด,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000731,Card Name,Card #162104 (Base Nilfgaard),Cahir Dyffryn,คาฮีร์ดิฟฟริน,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000734,Card Name,Card #162105 (Base Nilfgaard),Vilgefortz,วิลเกฟอร์ตซ์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000737,Card Name,Card #162106 (Base Nilfgaard),Stefan Skellen,สเตฟานสเคลเลน,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000740,Card Name,Card #162107 (Base Nilfgaard),Tibor Eggebracht,ทิเบอร์เอ็กเกอบราคต์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000743,Card Name,Card #162108 (Base Nilfgaard),Xarthisius,ซาร์ธิเซียส,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000746,Card Name,Card #162201 (Base Nilfgaard),Albrich,อัลบริช,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000749,Card Name,Card #162202 (Base Nilfgaard),Assire var Anahid,แอสซีร์วาร์อานาฮิด,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000752,Card Name,Card #162203 (Base Nilfgaard),Cynthia,ซินเทีย,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000755,Card Name,Card #162204 (Base Nilfgaard),Peter Saar Gwynleve,ปีเตอร์ซาร์กวินเลฟ,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000758,Card Name,Card #162205 (Base Nilfgaard),Fringilla Vigo,ฟรินจิลลาวีโก,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000761,Card Name,Card #162206 (Base Nilfgaard),Sweers,สเวียร์ส,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000764,Card Name,Card #162207 (Base Nilfgaard),Vanhemar,แวนเฮมาร์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000767,Card Name,Card #162208 (Base Nilfgaard),Auckes,ออคเคส,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000770,Card Name,Card #162209 (Base Nilfgaard),Serrit,เซอร์ริท,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000773,Card Name,Card #162210 (Base Nilfgaard),Cantarella,แคนทาเรลลา,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000776,Card Name,Card #162211 (Base Nilfgaard),Joachim de Wett,โยอาคิมเดอเวตต์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000779,Card Name,Card #162212 (Base Nilfgaard),False Ciri,ซีรีปลอม,Review,,
+10000782,Card Name,Card #162213 (Base Nilfgaard),Ceallach Dyffryn,เคียลลัคดิฟฟริน,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000785,Card Name,Card #162301 (Base Nilfgaard),Daerlan Soldier,ทหารแดร์ลาน,Review,,
 10000788,Card Name,Card #162302 (Base Nilfgaard),Rot Tosser,หน่วยโยนซากเน่า,Review,,
 10000791,Card Name,Card #162303 (Base Nilfgaard),Spotter,พลสอดแนม,Review,,
 10000794,Card Name,Card #162304 (Base Nilfgaard),Experimental Remedy,ยารักษาทดลอง,Review,,
-10000797,Card Name,Card #162305 (Base Nilfgaard),Deithwen Arbalest,พลหน้าไม้ Deithwen,Review,,
+10000797,Card Name,Card #162305 (Base Nilfgaard),Deithwen Arbalest,พลหน้าไม้เดธเวน,Review,,
 10000800,Card Name,Card #162306 (Base Nilfgaard),Fire Scorpion,แมงป่องไฟ,Review,,
-10000803,Card Name,Card #162307 (Base Nilfgaard),Impera Brigade,กองพล Impera,Review,,
-10000806,Card Name,Card #162308 (Base Nilfgaard),Impera Enforcers,หน่วยบังคับการ Impera,Review,,
-10000809,Card Name,Card #162309 (Base Nilfgaard),Nauzicaa Sergeant,จ่า Nauzicaa,Review,,
-10000812,Card Name,Card #162310 (Base Nilfgaard),Nauzicaa Brigade,กองพล Nauzicaa,Review,,
-10000815,Card Name,Card #162311 (Base Nilfgaard),Alba Pikeman,พลหอกยาว Alba,Review,,
-10000818,Card Name,Card #162312 (Base Nilfgaard),Alba Spearman,พลหอก Alba,Review,,
+10000803,Card Name,Card #162307 (Base Nilfgaard),Impera Brigade,กองพลอิมเพอรา,Review,,
+10000806,Card Name,Card #162308 (Base Nilfgaard),Impera Enforcers,หน่วยบังคับการอิมเพอรา,Review,,
+10000809,Card Name,Card #162309 (Base Nilfgaard),Nauzicaa Sergeant,จ่านอซิกา,Review,,
+10000812,Card Name,Card #162310 (Base Nilfgaard),Nauzicaa Brigade,กองพลนอซิกา,Review,,
+10000815,Card Name,Card #162311 (Base Nilfgaard),Alba Pikeman,พลหอกยาวอัลบา,Review,,
+10000818,Card Name,Card #162312 (Base Nilfgaard),Alba Spearman,พลหอกอัลบา,Review,,
 10000821,Card Name,Card #162313 (Base Nilfgaard),Combat Engineer,ช่างเครื่องรบ,Review,,
 10000824,Card Name,Card #162314 (Base Nilfgaard),Emissary,ทูต,Review,,
 10000827,Card Name,Card #162315 (Base Nilfgaard),Imperial Diplomacy,การทูตจักรวรรดิ,Review,,
 10000830,Card Name,Card #162316 (Base Nilfgaard),Alchemist,นักแปรธาตุ,Review,,
 10000833,Card Name,Card #162317 (Base Nilfgaard),Mangonel,เครื่องยิงหิน,Review,,
-10000836,Card Name,Card #162318 (Base Nilfgaard),Nilfgaardian Knight,อัศวิน Nilfgaard,Review,,
+10000836,Card Name,Card #162318 (Base Nilfgaard),Nilfgaardian Knight,อัศวินไนล์ฟกอร์ด,Review,,
 10000839,Card Name,Card #162401 (Base Nilfgaard),The Guardian,ผู้พิทักษ์,Review,,
 10000842,Card Name,Card #162402 (Base Nilfgaard),Cow Carcass,ซากวัว,Review,,
 10000845,Card Name,Card #163101 (Base Nilfgaard),Treason,กบฏ,Review,,
@@ -289,53 +289,53 @@
 10000863,Card Name,Card #200005 (Expansion / Leader / Token),Shieldwall,กำแพงโล่,Review,,
 10000866,Card Name,Card #200006 (Expansion / Leader / Token),Stockpile,การกักตุน,Review,,
 10000868,Card Name,Card #200007 (Expansion / Leader / Token),Uprising,การลุกฮือ,Review,,
-10000871,Card Name,Card #200008 (Expansion / Leader / Token),Petri's Philter,ยาเสน่ห์ของ Petri,Review,,
-10000874,Card Name,Card #200018 (Expansion / Leader / Token),Korathi Heatwave,คลื่นความร้อน Korathi,Review,,
+10000871,Card Name,Card #200008 (Expansion / Leader / Token),Petri's Philter,ยาเสน่ห์ของเปตรี,Review,,
+10000874,Card Name,Card #200018 (Expansion / Leader / Token),Korathi Heatwave,คลื่นความร้อนโคราธิ,Review,,
 10000877,Card Name,Card #200019 (Expansion / Leader / Token),Marching Orders,คำสั่งเดินทัพ,Review,,
 10000880,Card Name,Card #200020 (Expansion / Leader / Token),Necromancy,เวทเรียกวิญญาณ,Review,,
 10000883,Card Name,Card #200022 (Expansion / Leader / Token),Summoning Circle,วงเวทอัญเชิญ,Review,,
 10000886,Card Name,Card #200023 (Expansion / Leader / Token),Arachas Venom,พิษอาราคาส,Review,,
-10000889,Card Name,Card #200026 (Expansion / Leader / Token),Wild Hunt Navigator,นักเดินเรือ Wild Hunt,Review,,
-10000892,Card Name,Card #200028 (Expansion / Leader / Token),Vabjorn,Vabjorn,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000895,Card Name,Card #200030 (Expansion / Leader / Token),Milaen,Milaen,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000898,Card Name,Card #200031 (Expansion / Leader / Token),Leo Bonhart,Leo Bonhart,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000901,Card Name,Card #200032 (Expansion / Leader / Token),Rainfarn of Attre,Rainfarn แห่ง Attre,Review,,
-10000904,Card Name,Card #200033 (Expansion / Leader / Token),Aretuza Adept,ธิดา Aretuza,Review,,
-10000907,Card Name,Card #200036 (Expansion / Leader / Token),Drummond Warmonger,ผู้กระหายสงคราม Drummond,Review,,
+10000889,Card Name,Card #200026 (Expansion / Leader / Token),Wild Hunt Navigator,นักเดินเรือไวลด์ฮันต์,Review,,
+10000892,Card Name,Card #200028 (Expansion / Leader / Token),Vabjorn,วับยอร์น,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000895,Card Name,Card #200030 (Expansion / Leader / Token),Milaen,มิเลน,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000898,Card Name,Card #200031 (Expansion / Leader / Token),Leo Bonhart,ลีโอบอนฮาร์ต,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000901,Card Name,Card #200032 (Expansion / Leader / Token),Rainfarn of Attre,เรนฟาร์นแห่งแอตเทร,Review,,
+10000904,Card Name,Card #200033 (Expansion / Leader / Token),Aretuza Adept,ธิดาอาเรทูซา,Review,,
+10000907,Card Name,Card #200036 (Expansion / Leader / Token),Drummond Warmonger,ผู้กระหายสงครามดรัมมอนด์,Review,,
 10000910,Card Name,Card #200037 (Expansion / Leader / Token),Cyclops,ไซคลอปส์,Review,,
 10000913,Card Name,Card #200038 (Expansion / Leader / Token),Archespore,อาร์คสปอร์,Review,,
-10000916,Card Name,Card #200039 (Expansion / Leader / Token),Dol Blathanna Sentry,ยาม Dol Blathanna,Review,,
-10000919,Card Name,Card #200040 (Expansion / Leader / Token),An Craite Greatsword,ดาบใหญ่ An Craite,Review,,
-10000922,Card Name,Card #200041 (Expansion / Leader / Token),Hefty Helge,Helge ตัวใหญ่,Review,,
-10000925,Card Name,Card #200042 (Expansion / Leader / Token),Mahakam Marauder,นักปล้น Mahakam,Review,,
-10000928,Card Name,Card #200043 (Expansion / Leader / Token),Harald Houndsnout,Harald จมูกสุนัข,Review,,
-10000931,Card Name,Card #200044 (Expansion / Leader / Token),Magne Division,กองพล Magne,Review,,
-10000934,Card Name,Card #200046 (Expansion / Leader / Token),Tuirseach Veteran,ทหารผ่านศึก Tuirseach,Review,,
-10000937,Card Name,Card #200048 (Expansion / Leader / Token),Ban Ard Tutor,ครูฝึก Ban Ard,Review,,
+10000916,Card Name,Card #200039 (Expansion / Leader / Token),Dol Blathanna Sentry,ยามดอลบลาธันนา,Review,,
+10000919,Card Name,Card #200040 (Expansion / Leader / Token),An Craite Greatsword,ดาบใหญ่อันไครต์,Review,,
+10000922,Card Name,Card #200041 (Expansion / Leader / Token),Hefty Helge,เฮลเก้ตัวใหญ่,Review,,
+10000925,Card Name,Card #200042 (Expansion / Leader / Token),Mahakam Marauder,นักปล้นมาฮากัม,Review,,
+10000928,Card Name,Card #200043 (Expansion / Leader / Token),Harald Houndsnout,ฮารัลด์จมูกสุนัข,Review,,
+10000931,Card Name,Card #200044 (Expansion / Leader / Token),Magne Division,กองพลแมกน์,Review,,
+10000934,Card Name,Card #200046 (Expansion / Leader / Token),Tuirseach Veteran,ทหารผ่านศึกเทียร์เสค,Review,,ตรวจทาน: แก้คำอ่านชื่อเฉพาะ (Tuirseach = เทียร์เสค)
+10000937,Card Name,Card #200048 (Expansion / Leader / Token),Ban Ard Tutor,ครูฝึกแบนอาร์ด,Review,,
 10000940,Card Name,Card #200049 (Expansion / Leader / Token),Battering Ram,แท่งกระทุ้งประตู,Review,,
-10000943,Card Name,Card #200050 (Expansion / Leader / Token),Vreemde,Vreemde,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000946,Card Name,Card #200052 (Expansion / Leader / Token),Golyat,Golyat,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10000943,Card Name,Card #200050 (Expansion / Leader / Token),Vreemde,ฟรีมเด้,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000946,Card Name,Card #200052 (Expansion / Leader / Token),Golyat,โกเลียต,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10000949,Card Name,Card #200053 (Expansion / Leader / Token),Artefact Compression,การอัดโบราณวัตถุ,Review,,
 10000952,Card Name,Card #200055 (Expansion / Leader / Token),White Frost,น้ำค้างแข็งขาว,Review,,
-10000955,Card Name,Card #200056 (Expansion / Leader / Token),Aguara: True Form,Aguara: ร่างจริง,Review,,
-10000958,Card Name,Card #200058 (Expansion / Leader / Token),Uma's Curse,คำสาปของ Uma,Review,,
-10000961,Card Name,Card #200062 (Expansion / Leader / Token),Aguara,Aguara,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000964,Card Name,Card #200071 (Expansion / Leader / Token),Shilard Fitz-Oesterlen,Shilard Fitz-Oesterlen,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000967,Card Name,Card #200073 (Expansion / Leader / Token),Adda: Striga,Adda: สตรีกา,Review,,
+10000955,Card Name,Card #200056 (Expansion / Leader / Token),Aguara: True Form,อากัวรา: ร่างจริง,Review,,
+10000958,Card Name,Card #200058 (Expansion / Leader / Token),Uma's Curse,คำสาปของอูมา,Review,,
+10000961,Card Name,Card #200062 (Expansion / Leader / Token),Aguara,อากัวรา,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000964,Card Name,Card #200071 (Expansion / Leader / Token),Shilard Fitz-Oesterlen,ชิลาร์ดฟิตซ์-เอสเตอร์เลน,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000967,Card Name,Card #200073 (Expansion / Leader / Token),Adda: Striga,แอดดา: สตรีกา,Review,,
 10000970,Card Name,Card #200078 (Expansion / Leader / Token),Trial of the Grasses,การทดสอบหญ้า,Review,,
-10000973,Card Name,Card #200079 (Expansion / Leader / Token),Hanmarvyn's Blue Dream,ฝันสีน้ำเงินของ Hanmarvyn,Review,,ย่อชื่อให้พอดีช่องการ์ด
-10000976,Card Name,Card #200080 (Expansion / Leader / Token),Xavier Moran,Xavier Moran,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000979,Card Name,Card #200081 (Expansion / Leader / Token),Heymaey Herbalist,นักสมุนไพร Heymaey,Review,,
-10000982,Card Name,Card #200083 (Expansion / Leader / Token),Iris' Companions,สหายของ Iris,Review,,
-10000985,Card Name,Card #200087 (Expansion / Leader / Token),Dorregaray of Vole,Dorregaray แห่ง Vole,Review,,
-10000988,Card Name,Card #200088 (Expansion / Leader / Token),Hubert Rejk,Hubert Rejk,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000991,Card Name,Card #200089 (Expansion / Leader / Token),Nivellen,Nivellen,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000994,Card Name,Card #200091 (Expansion / Leader / Token),Stregobor,Stregobor,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10000997,Card Name,Card #200098 (Expansion / Leader / Token),Vincent Meis,Vincent Meis,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10000973,Card Name,Card #200079 (Expansion / Leader / Token),Hanmarvyn's Blue Dream,ฝันสีน้ำเงินของฮันมาร์วิน,Review,,ย่อชื่อให้พอดีช่องการ์ด
+10000976,Card Name,Card #200080 (Expansion / Leader / Token),Xavier Moran,เซเวียร์โมแรน,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000979,Card Name,Card #200081 (Expansion / Leader / Token),Heymaey Herbalist,นักสมุนไพรเฮย์เมย์,Review,,
+10000982,Card Name,Card #200083 (Expansion / Leader / Token),Iris' Companions,สหายของไอริส,Review,,
+10000985,Card Name,Card #200087 (Expansion / Leader / Token),Dorregaray of Vole,ดอร์เรการายแห่งโวล,Review,,
+10000988,Card Name,Card #200088 (Expansion / Leader / Token),Hubert Rejk,ฮิวเบิร์ตไรค์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000991,Card Name,Card #200089 (Expansion / Leader / Token),Nivellen,นิเวลเลน,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000994,Card Name,Card #200091 (Expansion / Leader / Token),Stregobor,สเตรโกบอร์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10000997,Card Name,Card #200098 (Expansion / Leader / Token),Vincent Meis,วินเซนต์ไมส์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10001000,Card Name,Card #200102 (Expansion / Leader / Token),Hym,ฮิม,Review,,
-10001003,Card Name,Card #200103 (Expansion / Leader / Token),Olaf,Olaf,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10001006,Card Name,Card #200104 (Expansion / Leader / Token),Ulfhedinn,Ulfhedinn,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10001009,Card Name,Card #200105 (Expansion / Leader / Token),Dimun Warship,เรือรบ Dimun,Review,,
+10001003,Card Name,Card #200103 (Expansion / Leader / Token),Olaf,โอลาฟ,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10001006,Card Name,Card #200104 (Expansion / Leader / Token),Ulfhedinn,อูล์ฟเฮดดินน์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10001009,Card Name,Card #200105 (Expansion / Leader / Token),Dimun Warship,เรือรบดีมุน,Review,,
 10001012,Card Name,Card #200112 (Expansion / Leader / Token),Siren,ไซเรน,Review,,
 10001015,Card Name,Card #200114 (Expansion / Leader / Token),Alpha Werewolf,หมาป่าอัลฟา,Review,,
 10001018,Card Name,Card #200115 (Expansion / Leader / Token),Assassination,ลอบสังหาร,Review,,
@@ -345,11 +345,11 @@
 10001030,Card Name,Card #200136 (Expansion / Leader / Token),Farseer,ผู้หยั่งเห็นไกล,Review,,
 10001033,Card Name,Card #200138 (Expansion / Leader / Token),Elven Scribe,อาลักษณ์เอลฟ์,Review,,
 10001036,Card Name,Card #200139 (Expansion / Leader / Token),Panther,เสือดำ,Review,,
-10001039,Card Name,Card #200144 (Expansion / Leader / Token),Tuirseach Bearmaster,ผู้ฝึกหมี Tuirseach,Review,,
-10001042,Card Name,Card #200145 (Expansion / Leader / Token),Dimun Corsair,โจรสลัด Dimun,Review,,
-10001045,Card Name,Card #200146 (Expansion / Leader / Token),Dimun Smuggler,พ่อค้าเถื่อน Dimun,Review,,
-10001048,Card Name,Card #200147 (Expansion / Leader / Token),Heymaey Flaminica,นักบวชหญิง Heymaey,Review,,
-10001051,Card Name,Card #200149 (Expansion / Leader / Token),Heymaey Protector,ผู้พิทักษ์ Heymaey,Review,,
+10001039,Card Name,Card #200144 (Expansion / Leader / Token),Tuirseach Bearmaster,ผู้ฝึกหมีเทียร์เสค,Review,,ตรวจทาน: แก้คำอ่านชื่อเฉพาะ (Tuirseach = เทียร์เสค)
+10001042,Card Name,Card #200145 (Expansion / Leader / Token),Dimun Corsair,โจรสลัดดีมุน,Review,,
+10001045,Card Name,Card #200146 (Expansion / Leader / Token),Dimun Smuggler,พ่อค้าเถื่อนดีมุน,Review,,
+10001048,Card Name,Card #200147 (Expansion / Leader / Token),Heymaey Flaminica,นักบวชหญิงเฮย์เมย์,Review,,
+10001051,Card Name,Card #200149 (Expansion / Leader / Token),Heymaey Protector,ผู้พิทักษ์เฮย์เมย์,Review,,
 10001054,Card Name,Card #200154 (Expansion / Leader / Token),Royal Decree,พระราชโองการ,Review,,
 10001057,Card Name,Card #200159 (Expansion / Leader / Token),Battle Trance,ภวังค์ศึก,Review,,
 10001060,Card Name,Card #200160 (Expansion / Leader / Token),Onslaught,การจู่โจม,Review,,
@@ -360,205 +360,205 @@
 10001075,Card Name,Card #200165 (Expansion / Leader / Token),Nature's Gift,ของขวัญธรรมชาติ,Review,,
 10001078,Card Name,Card #200166 (Expansion / Leader / Token),Precision Strike,การโจมตีแม่นยำ,Review,,
 10001081,Card Name,Card #200167 (Expansion / Leader / Token),Guerilla Tactics,ยุทธวิธีกองโจร,Review,,
-10001084,Card Name,Card #200171 (Expansion / Leader / Token),Tridam Infantry,ทหารราบ Tridam,Review,,
-10001087,Card Name,Card #200177 (Expansion / Leader / Token),Cerys an Craite,Cerys an Craite,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10001090,Card Name,Card #200209 (Expansion / Leader / Token),Saskia,Saskia,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10001093,Card Name,Card #200212 (Expansion / Leader / Token),Skjall,Skjall,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10001096,Card Name,Card #200218 (Expansion / Leader / Token),Jotunn,Jotunn,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10001099,Card Name,Card #200220 (Expansion / Leader / Token),Whispess: Tribute,Whispess: เครื่องสังเวย,Review,,
-10001102,Card Name,Card #200221 (Expansion / Leader / Token),Brewess: Ritual,Brewess: พิธีกรรม,Review,,
-10001105,Card Name,Card #200222 (Expansion / Leader / Token),Weavess: Incantation,Weavess: คาถา,Review,,
+10001084,Card Name,Card #200171 (Expansion / Leader / Token),Tridam Infantry,ทหารราบทริแดม,Review,,
+10001087,Card Name,Card #200177 (Expansion / Leader / Token),Cerys an Craite,เซริสอันไครต์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10001090,Card Name,Card #200209 (Expansion / Leader / Token),Saskia,ซัสเกีย,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10001093,Card Name,Card #200212 (Expansion / Leader / Token),Skjall,สเกียลล์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10001096,Card Name,Card #200218 (Expansion / Leader / Token),Jotunn,โยตุนน์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10001099,Card Name,Card #200220 (Expansion / Leader / Token),Whispess: Tribute,วิสเพส: เครื่องสังเวย,Review,,
+10001102,Card Name,Card #200221 (Expansion / Leader / Token),Brewess: Ritual,บรูเวส: พิธีกรรม,Review,,
+10001105,Card Name,Card #200222 (Expansion / Leader / Token),Weavess: Incantation,วีเวส: คาถา,Review,,
 10001108,Card Name,Card #200223 (Expansion / Leader / Token),Mandrake,มันเดรก,Review,,
 10001111,Card Name,Card #200224 (Expansion / Leader / Token),Crow's Eye,ดวงตากา,Review,,
-10001114,Card Name,Card #200225 (Expansion / Leader / Token),Vigo's Muzzle,ตะกร้อปากของ Vigo,Review,,
+10001114,Card Name,Card #200225 (Expansion / Leader / Token),Vigo's Muzzle,ตะกร้อปากของวีโก,Review,,
 10001117,Card Name,Card #200226 (Expansion / Leader / Token),Wolfsbane,วูล์ฟสเบน,Review,,
 10001120,Card Name,Card #200228 (Expansion / Leader / Token),Pitfall Trap,กับดักหลุม,Review,,
 10001123,Card Name,Card #200233 (Expansion / Leader / Token),Cockatrice,ค็อกคาทริซ,Review,,
 10001126,Card Name,Card #200234 (Expansion / Leader / Token),Poor Fucking Infantry,ทหารราบจนๆ,Review,,
-10001129,Card Name,Card #200235 (Expansion / Leader / Token),Lambert: Swordmaster,Lambert: จอมดาบ,Review,,
-10001132,Card Name,Card #200236 (Expansion / Leader / Token),Eskel: Pathfinder,Eskel: ผู้เปิดทาง,Review,,
-10001135,Card Name,Card #200237 (Expansion / Leader / Token),Vesemir: Mentor,Vesemir: อาจารย์,Review,,
+10001129,Card Name,Card #200235 (Expansion / Leader / Token),Lambert: Swordmaster,แลมเบิร์ต: จอมดาบ,Review,,
+10001132,Card Name,Card #200236 (Expansion / Leader / Token),Eskel: Pathfinder,เอสเคล: ผู้เปิดทาง,Review,,
+10001135,Card Name,Card #200237 (Expansion / Leader / Token),Vesemir: Mentor,เวเซเมียร์: อาจารย์,Review,,
 10001138,Card Name,Card #200293 (Expansion / Leader / Token),Dwarven Agitator,ผู้ยุยงคนแคระ,Review,,
 10001141,Card Name,Card #200294 (Expansion / Leader / Token),Standard Bearer,ผู้ถือธง,Review,,
 10001144,Card Name,Card #200295 (Expansion / Leader / Token),Rotfiend,รอทฟีนด์,Review,,
-10001147,Card Name,Card #200296 (Expansion / Leader / Token),Alba Armored Cavalry,ทัพหุ้มเกราะ Alba,Review,,
-10001150,Card Name,Card #200299 (Expansion / Leader / Token),Temerian Drummer,กลองศึก Temeria,Review,,
+10001147,Card Name,Card #200296 (Expansion / Leader / Token),Alba Armored Cavalry,ทัพม้าหุ้มเกราะอัลบา,Review,,ตรวจทาน: ปรับคำต่อท้ายให้ตรงอภิธาน (Cavalry = ทัพม้า)
+10001150,Card Name,Card #200299 (Expansion / Leader / Token),Temerian Drummer,กลองศึกเทเมเรีย,Review,,
 10001153,Card Name,Card #200300 (Expansion / Leader / Token),Whale Harpooner,พลฉมวกวาฬ,Review,,
-10001156,Card Name,Card #200301 (Expansion / Leader / Token),The Naglfar,Naglfar,Review,,
+10001156,Card Name,Card #200301 (Expansion / Leader / Token),The Naglfar,นากลฟาร์,Review,,
 10001159,Card Name,Card #200320 (Expansion / Leader / Token),Chort,ชอร์ท,Review,,
 10001162,Card Name,Card #200502 (Expansion / Leader / Token),Ice Troll,โทรลน้ำแข็ง,Review,,
-10001165,Card Name,Card #200518 (Expansion / Leader / Token),Venendal Elite,หน่วยชั้นยอด Venendal,Review,,
-10001168,Card Name,Card #200519 (Expansion / Leader / Token),Mahakam Ale,เบียร์ Mahakam,Review,,
-10001171,Card Name,Card #200520 (Expansion / Leader / Token),Éibhear Hattori,Éibhear Hattori,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10001174,Card Name,Card #200523 (Expansion / Leader / Token),Germain Piquant,Germain Piquant,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10001177,Card Name,Card #200528 (Expansion / Leader / Token),Heymaey Spearmaiden,หญิงหอก Heymaey,Review,,
-10001180,Card Name,Card #200529 (Expansion / Leader / Token),Ronvid the Incessant,Ronvid ผู้ไม่หยุด,Review,,
+10001165,Card Name,Card #200518 (Expansion / Leader / Token),Venendal Elite,หน่วยชั้นยอดเวเนนดัล,Review,,
+10001168,Card Name,Card #200519 (Expansion / Leader / Token),Mahakam Ale,เบียร์มาฮากัม,Review,,
+10001171,Card Name,Card #200520 (Expansion / Leader / Token),Éibhear Hattori,เอเบียร์ฮัตโตริ,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10001174,Card Name,Card #200523 (Expansion / Leader / Token),Germain Piquant,แชร์แมงพิคองต์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10001177,Card Name,Card #200528 (Expansion / Leader / Token),Heymaey Spearmaiden,หญิงหอกเฮย์เมย์,Review,,
+10001180,Card Name,Card #200529 (Expansion / Leader / Token),Ronvid the Incessant,รอนวิดผู้ไม่รู้จักหยุด,Review,,ปรับคำให้อ่านลื่น: ผู้ไม่รู้จักหยุด
 10001183,Card Name,Card #200530 (Expansion / Leader / Token),Tainted Ale,เบียร์ผสมยาพิษ,Review,,
 10001186,Card Name,Card #200532 (Expansion / Leader / Token),Ale of the Ancestors,เบียร์บรรพบุรุษ,Review,,
-10001189,Card Name,Card #200534 (Expansion / Leader / Token),She-Troll of Vergen,โทรลสาวแห่ง Vergen,Review,,
+10001189,Card Name,Card #200534 (Expansion / Leader / Token),She-Troll of Vergen,โทรลสาวแห่งเวอร์เกน,Review,,
 10001192,Card Name,Card #200535 (Expansion / Leader / Token),Elven Swordmaster,จอมดาบเอลฟ์,Review,,
 10001195,Card Name,Card #200539 (Expansion / Leader / Token),Slyzard,สไลซาร์ด,Review,,
-10001198,Card Name,Card #200540 (Expansion / Leader / Token),Aedirnian Mauler,นักชก Aedirn,Review,,
-10001201,Card Name,Card #201523 (Expansion / Leader / Token),Geralt: Yrden,Geralt: Yrden,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10001204,Card Name,Card #201559 (Expansion / Leader / Token),Mahakam Volunteers,อาสาสมัคร Mahakam,Review,,
-10001207,Card Name,Card #201574 (Expansion / Leader / Token),Harald's Pal,เพื่อนของ Harald,Review,,
+10001198,Card Name,Card #200540 (Expansion / Leader / Token),Aedirnian Mauler,นักชกเอดิร์น,Review,,
+10001201,Card Name,Card #201523 (Expansion / Leader / Token),Geralt: Yrden,เกรัลต์: เยอร์เดน,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10001204,Card Name,Card #201559 (Expansion / Leader / Token),Mahakam Volunteers,อาสาสมัครมาฮากัม,Review,,
+10001207,Card Name,Card #201574 (Expansion / Leader / Token),Harald's Pal,เพื่อนของฮารัลด์,Review,,
 10001210,Card Name,Card #201576 (Expansion / Leader / Token),Cow,วัว,Review,,
-10001213,Card Name,Card #201578 (Expansion / Leader / Token),An Craite Marauder,นักปล้น An Craite,Review,,
+10001213,Card Name,Card #201578 (Expansion / Leader / Token),An Craite Marauder,นักปล้นอันไครต์,Review,,
 10001216,Card Name,Card #201579 (Expansion / Leader / Token),Phoenix,ฟีนิกซ์,Review,,
-10001219,Card Name,Card #201580 (Expansion / Leader / Token),Toussaintois Hospitality,การต้อนรับแบบ Toussaint,Review,,
-10001222,Card Name,Card #201581 (Expansion / Leader / Token),Stribog Runestone,ศิลาจารึก Stribog,Review,,
-10001225,Card Name,Card #201582 (Expansion / Leader / Token),Zoria Runestone,ศิลาจารึก Zoria,Review,,
-10001228,Card Name,Card #201583 (Expansion / Leader / Token),Dazhbog Runestone,ศิลาจารึก Dazhbog,Review,,
-10001231,Card Name,Card #201584 (Expansion / Leader / Token),Devana Runestone,ศิลาจารึก Devana,Review,,
-10001234,Card Name,Card #201585 (Expansion / Leader / Token),Morana Runestone,ศิลาจารึก Morana,Review,,
+10001219,Card Name,Card #201580 (Expansion / Leader / Token),Toussaintois Hospitality,การต้อนรับแบบทูแซนต์,Review,,
+10001222,Card Name,Card #201581 (Expansion / Leader / Token),Stribog Runestone,ศิลาจารึกสตรีบ็อก,Review,,
+10001225,Card Name,Card #201582 (Expansion / Leader / Token),Zoria Runestone,ศิลาจารึกโซเรีย,Review,,
+10001228,Card Name,Card #201583 (Expansion / Leader / Token),Dazhbog Runestone,ศิลาจารึกดาซบ็อก,Review,,
+10001231,Card Name,Card #201584 (Expansion / Leader / Token),Devana Runestone,ศิลาจารึกเดวานา,Review,,
+10001234,Card Name,Card #201585 (Expansion / Leader / Token),Morana Runestone,ศิลาจารึกโมรานา,Review,,
 10001237,Card Name,Card #201587 (Expansion / Leader / Token),Whispering Hillock,เนินกระซิบ,Review,,
 10001240,Card Name,Card #201589 (Expansion / Leader / Token),Invigorate,ปลุกเร้า,Review,,
 10001243,Card Name,Card #201597 (Expansion / Leader / Token),Rage of the Sea,พิโรธแห่งทะเล,Review,,
 10001246,Card Name,Card #201598 (Expansion / Leader / Token),Bone Talisman,เครื่องรางกระดูก,Review,,
 10001249,Card Name,Card #201599 (Expansion / Leader / Token),Werecat,แมวสมิง,Review,,
 10001252,Card Name,Card #201600 (Expansion / Leader / Token),Werewolf,มนุษย์หมาป่า,Review,,
-10001255,Card Name,Card #201601 (Expansion / Leader / Token),Yennefer's Invocation,คาถาเรียกของ Yennefer,Review,,
-10001258,Card Name,Card #201603 (Expansion / Leader / Token),Letho: Kingslayer,Letho: ฆาตกรราชา,Review,,
+10001255,Card Name,Card #201601 (Expansion / Leader / Token),Yennefer's Invocation,คาถาเรียกของเยนเนเฟอร์,Review,,
+10001258,Card Name,Card #201603 (Expansion / Leader / Token),Letho: Kingslayer,เลโธ: ฆาตกรราชา,Review,,
 10001261,Card Name,Card #201606 (Expansion / Leader / Token),Forktail,ฟอร์กเทล,Review,,
-10001264,Card Name,Card #201609 (Expansion / Leader / Token),Slave Hunter,นายล่าทาส,Review,,
+10001264,Card Name,Card #201609 (Expansion / Leader / Token),Slave Hunter,นักล่าทาส,Review,,ตรวจทาน: ปรับคำให้อ่านลื่น (Hunter = นักล่า)
 10001267,Card Name,Card #201610 (Expansion / Leader / Token),Slave Infantry,ทหารราบทาส,Review,,
-10001270,Card Name,Card #201611 (Expansion / Leader / Token),Iorveth's Gambit,กลเกมของ Iorveth,Review,,
+10001270,Card Name,Card #201611 (Expansion / Leader / Token),Iorveth's Gambit,กลเกมของไอออร์เวธ,Review,,
 10001273,Card Name,Card #201612 (Expansion / Leader / Token),Slave Driver,ผู้คุมทาส,Review,,
-10001276,Card Name,Card #201613 (Expansion / Leader / Token),Saesenthessis: Blaze,Saesenthessis: เพลิงผลาญ,Review,,
-10001279,Card Name,Card #201615 (Expansion / Leader / Token),Isengrim's Council,สภาของ Isengrim,Review,,
+10001276,Card Name,Card #201613 (Expansion / Leader / Token),Saesenthessis: Blaze,ซาเอสเซนเธสซิส: เพลิงผลาญ,Review,,
+10001279,Card Name,Card #201615 (Expansion / Leader / Token),Isengrim's Council,สภาของอิเซนกริม,Review,,
 10001282,Card Name,Card #201616 (Expansion / Leader / Token),Master of Disguise,จอมปลอมตัว,Review,,
 10001285,Card Name,Card #201617 (Expansion / Leader / Token),Recruit,ทหารใหม่,Review,,
-10001288,Card Name,Card #201618 (Expansion / Leader / Token),Seltkirk of Gulet,Seltkirk แห่ง Gulet,Review,,
+10001288,Card Name,Card #201618 (Expansion / Leader / Token),Seltkirk of Gulet,เซลต์เคิร์กแห่งกูเลต์,Review,,
 10001291,Card Name,Card #201619 (Expansion / Leader / Token),Ointment,ยาขี้ผึ้ง,Review,,
-10001294,Card Name,Card #201620 (Expansion / Leader / Token),Vandergrift,Vandergrift,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10001297,Card Name,Card #201621 (Expansion / Leader / Token),Mad Kiyan,Kiyan ผู้บ้า,Review,,
-10001300,Card Name,Card #201622 (Expansion / Leader / Token),Kaedweni Knight,อัศวิน Kaedwen,Review,,
+10001294,Card Name,Card #201620 (Expansion / Leader / Token),Vandergrift,แวนเดอร์กริฟต์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10001297,Card Name,Card #201621 (Expansion / Leader / Token),Mad Kiyan,คียันผู้บ้า,Review,,
+10001300,Card Name,Card #201622 (Expansion / Leader / Token),Kaedweni Knight,อัศวินเคดเวน,Review,,
 10001303,Card Name,Card #201623 (Expansion / Leader / Token),Giant Boar,หมูป่ายักษ์,Review,,
-10001306,Card Name,Card #201624 (Expansion / Leader / Token),Kaedweni Revenant,ผีคืนชีพ Kaedwen,Review,,
+10001306,Card Name,Card #201624 (Expansion / Leader / Token),Kaedweni Revenant,ผีคืนชีพเคดเวน,Review,,
 10001309,Card Name,Card #201625 (Expansion / Leader / Token),Cursed Knight,อัศวินต้องสาป,Review,,
-10001312,Card Name,Card #201626 (Expansion / Leader / Token),Ciri: Nova,Ciri: ดวงดาวใหม่,Review,,
-10001315,Card Name,Card #201627 (Expansion / Leader / Token),Shupe's Day Off,วันหยุดของ Shupe,Review,,
+10001312,Card Name,Card #201626 (Expansion / Leader / Token),Ciri: Nova,ซีรี: ดวงดาวใหม่,Review,,
+10001315,Card Name,Card #201627 (Expansion / Leader / Token),Shupe's Day Off,วันหยุดของชูป,Review,,
 10001318,Card Name,Card #201628 (Expansion / Leader / Token),Forbidden Magic,เวทต้องห้าม,Review,,
 10001321,Card Name,Card #201630 (Expansion / Leader / Token),Damned Sorceress,จอมเวทหญิงต้องสาป,Review,,
 10001324,Card Name,Card #201631 (Expansion / Leader / Token),Doppler,ดอปเปลอร์,Review,,
-10001327,Card Name,Card #201632 (Expansion / Leader / Token),Sihil,Sihil,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10001327,Card Name,Card #201632 (Expansion / Leader / Token),Sihil,สิฮิล,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10001330,Card Name,Card #201633 (Expansion / Leader / Token),Bloody Flail,กระบองหนามเปื้อนเลือด,Review,,
-10001333,Card Name,Card #201634 (Expansion / Leader / Token),Bekker's Rockslide,ดินถล่มของ Bekker,Review,,
+10001333,Card Name,Card #201634 (Expansion / Leader / Token),Bekker's Rockslide,ดินถล่มของเบคเกอร์,Review,,
 10001336,Card Name,Card #201635 (Expansion / Leader / Token),Glorious Hunt,การล่าอันรุ่งโรจน์,Review,,
 10001339,Card Name,Card #201636 (Expansion / Leader / Token),Half-Elf Hunter,นายพรานครึ่งเอลฟ์,Review,,
 10001342,Card Name,Card #201637 (Expansion / Leader / Token),Dragon's Dream,ความฝันของมังกร,Review,,
 10001345,Card Name,Card #201638 (Expansion / Leader / Token),Elven Scout,พลสำรวจเอลฟ์,Review,,
 10001348,Card Name,Card #201639 (Expansion / Leader / Token),Garrison,กองทหารรักษาการณ์,Review,,
-10001351,Card Name,Card #201644 (Expansion / Leader / Token),Yoana,Yoana,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10001351,Card Name,Card #201644 (Expansion / Leader / Token),Yoana,โยอานา,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10001354,Card Name,Card #201645 (Expansion / Leader / Token),Crushing Trap,กับดักบดขยี้,Review,,
-10001357,Card Name,Card #201646 (Expansion / Leader / Token),Derran,Derran,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10001357,Card Name,Card #201646 (Expansion / Leader / Token),Derran,แดร์แรน,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10001360,Card Name,Card #201647 (Expansion / Leader / Token),Rock Barrage,การยิงหินถล่ม,Review,,
-10001363,Card Name,Card #201648 (Expansion / Leader / Token),Vandergrift's Blade,ดาบของ Vandergrift,Review,,
-10001366,Card Name,Card #201650 (Expansion / Leader / Token),Sabrina's Inferno,นรกไฟของ Sabrina,Review,,
-10001369,Card Name,Card #201653 (Expansion / Leader / Token),Mahakam Horn,เขา Mahakam,Review,,
+10001363,Card Name,Card #201648 (Expansion / Leader / Token),Vandergrift's Blade,ดาบของแวนเดอร์กริฟต์,Review,,
+10001366,Card Name,Card #201650 (Expansion / Leader / Token),Sabrina's Inferno,นรกไฟของซาบรินา,Review,,
+10001369,Card Name,Card #201653 (Expansion / Leader / Token),Mahakam Horn,แตรมาฮากัม,Review,,ตรวจทาน: ปรับความหมาย horn = แตร
 10001372,Card Name,Card #201656 (Expansion / Leader / Token),Mastercrafted Spear,หอกฝีมือชั้นครู,Review,,
 10001375,Card Name,Card #201657 (Expansion / Leader / Token),Parasite,ปรสิต,Review,,
 10001378,Card Name,Card #201659 (Expansion / Leader / Token),Winch,เครื่องกว้าน,Review,,
-10001381,Card Name,Card #201660 (Expansion / Leader / Token),Ruehin,Ruehin,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10001381,Card Name,Card #201660 (Expansion / Leader / Token),Ruehin,รูเฮน,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10001384,Card Name,Card #201661 (Expansion / Leader / Token),Watchman,ยามเฝ้า,Review,,
 10001387,Card Name,Card #201662 (Expansion / Leader / Token),Cadaverine,คาดาเวอรีน,Review,,
-10001390,Card Name,Card #201664 (Expansion / Leader / Token),Vrygheff,Vrygheff,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10001393,Card Name,Card #201676 (Expansion / Leader / Token),Pavko Gale,Pavko Gale,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10001396,Card Name,Card #201696 (Expansion / Leader / Token),Paulie Dahlberg,Paulie Dahlberg,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10001390,Card Name,Card #201664 (Expansion / Leader / Token),Vrygheff,วรีเกฟ,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10001393,Card Name,Card #201676 (Expansion / Leader / Token),Pavko Gale,พาฟโกเกล,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10001396,Card Name,Card #201696 (Expansion / Leader / Token),Paulie Dahlberg,พอลลีดาห์ลเบิร์ก,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10001399,Card Name,Card #201697 (Expansion / Leader / Token),Black Blood,เลือดดำ,Review,,
-10001402,Card Name,Card #201698 (Expansion / Leader / Token),Ozzrel,Ozzrel,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10001402,Card Name,Card #201698 (Expansion / Leader / Token),Ozzrel,ออซเรล,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10001405,Card Name,Card #201700 (Expansion / Leader / Token),Bridge Troll,โทรลใต้สะพาน,Review,,
 10001408,Card Name,Card #201701 (Expansion / Leader / Token),Barbegazi,บาร์บีกาซี,Review,,
 10001411,Card Name,Card #201704 (Expansion / Leader / Token),Scout,พลสำรวจ,Review,,
 10001414,Card Name,Card #201709 (Expansion / Leader / Token),Gigascorpion Decoction: Condense,ยาต้มแมงป่องยักษ์: รวมพลัง,Review,,
 10001417,Card Name,Card #201710 (Expansion / Leader / Token),Gigascorpion Decoction: Spread,ยาต้มแมงป่องยักษ์: กระจาย,Review,,
-10001420,Card Name,Card #201725 (Expansion / Leader / Token),Shupe: Mage,Shupe: จอมเวท,Review,,
-10001423,Card Name,Card #201726 (Expansion / Leader / Token),Shupe: Mage,Shupe: จอมเวท,Review,,
-10001426,Card Name,Card #201727 (Expansion / Leader / Token),Shupe: Mage,Shupe: จอมเวท,Review,,
-10001429,Card Name,Card #201728 (Expansion / Leader / Token),Shupe: Mage,Shupe: จอมเวท,Review,,
-10001432,Card Name,Card #201729 (Expansion / Leader / Token),Shupe: Mage,Shupe: จอมเวท,Review,,
-10001435,Card Name,Card #201730 (Expansion / Leader / Token),Shupe: Mage,Shupe: จอมเวท,Review,,
-10001438,Card Name,Card #201731 (Expansion / Leader / Token),Shupe: Hunter,Shupe: นายพราน,Review,,
-10001441,Card Name,Card #201732 (Expansion / Leader / Token),Shupe: Hunter,Shupe: นายพราน,Review,,
-10001444,Card Name,Card #201733 (Expansion / Leader / Token),Shupe: Hunter,Shupe: นายพราน,Review,,
-10001447,Card Name,Card #201734 (Expansion / Leader / Token),Shupe: Hunter,Shupe: นายพราน,Review,,
-10001450,Card Name,Card #201735 (Expansion / Leader / Token),Shupe: Hunter,Shupe: นายพราน,Review,,
-10001453,Card Name,Card #201736 (Expansion / Leader / Token),Shupe: Hunter,Shupe: นายพราน,Review,,
-10001456,Card Name,Card #201737 (Expansion / Leader / Token),Shupe: Knight,Shupe: อัศวิน,Review,,
-10001459,Card Name,Card #201738 (Expansion / Leader / Token),Shupe: Knight,Shupe: อัศวิน,Review,,
-10001462,Card Name,Card #201739 (Expansion / Leader / Token),Shupe: Knight,Shupe: อัศวิน,Review,,
-10001465,Card Name,Card #201740 (Expansion / Leader / Token),Shupe: Knight,Shupe: อัศวิน,Review,,
-10001468,Card Name,Card #201741 (Expansion / Leader / Token),Shupe: Knight,Shupe: อัศวิน,Review,,
-10001471,Card Name,Card #201742 (Expansion / Leader / Token),Shupe: Knight,Shupe: อัศวิน,Review,,
+10001420,Card Name,Card #201725 (Expansion / Leader / Token),Shupe: Mage,ชูป: จอมเวท,Review,,
+10001423,Card Name,Card #201726 (Expansion / Leader / Token),Shupe: Mage,ชูป: จอมเวท,Review,,
+10001426,Card Name,Card #201727 (Expansion / Leader / Token),Shupe: Mage,ชูป: จอมเวท,Review,,
+10001429,Card Name,Card #201728 (Expansion / Leader / Token),Shupe: Mage,ชูป: จอมเวท,Review,,
+10001432,Card Name,Card #201729 (Expansion / Leader / Token),Shupe: Mage,ชูป: จอมเวท,Review,,
+10001435,Card Name,Card #201730 (Expansion / Leader / Token),Shupe: Mage,ชูป: จอมเวท,Review,,
+10001438,Card Name,Card #201731 (Expansion / Leader / Token),Shupe: Hunter,ชูป: นายพราน,Review,,
+10001441,Card Name,Card #201732 (Expansion / Leader / Token),Shupe: Hunter,ชูป: นายพราน,Review,,
+10001444,Card Name,Card #201733 (Expansion / Leader / Token),Shupe: Hunter,ชูป: นายพราน,Review,,
+10001447,Card Name,Card #201734 (Expansion / Leader / Token),Shupe: Hunter,ชูป: นายพราน,Review,,
+10001450,Card Name,Card #201735 (Expansion / Leader / Token),Shupe: Hunter,ชูป: นายพราน,Review,,
+10001453,Card Name,Card #201736 (Expansion / Leader / Token),Shupe: Hunter,ชูป: นายพราน,Review,,
+10001456,Card Name,Card #201737 (Expansion / Leader / Token),Shupe: Knight,ชูป: อัศวิน,Review,,
+10001459,Card Name,Card #201738 (Expansion / Leader / Token),Shupe: Knight,ชูป: อัศวิน,Review,,
+10001462,Card Name,Card #201739 (Expansion / Leader / Token),Shupe: Knight,ชูป: อัศวิน,Review,,
+10001465,Card Name,Card #201740 (Expansion / Leader / Token),Shupe: Knight,ชูป: อัศวิน,Review,,
+10001468,Card Name,Card #201741 (Expansion / Leader / Token),Shupe: Knight,ชูป: อัศวิน,Review,,
+10001471,Card Name,Card #201742 (Expansion / Leader / Token),Shupe: Knight,ชูป: อัศวิน,Review,,
 10001474,Card Name,Card #201743 (Expansion / Leader / Token),Arachas Swarm,ฝูงอาราคาส,Review,,
 10001477,Card Name,Card #201744 (Expansion / Leader / Token),Spores,สปอร์,Review,,
-10001480,Card Name,Card #201748 (Expansion / Leader / Token),Foltest's Pride,ความภูมิใจของ Foltest,Review,,
+10001480,Card Name,Card #201748 (Expansion / Leader / Token),Foltest's Pride,ความภูมิใจของโฟลเทสต์,Review,,
 10001483,Card Name,Card #201749 (Expansion / Leader / Token),Golden Froth,ฟองทอง,Review,,
 10001486,Card Name,Card #201753 (Expansion / Leader / Token),Peasant Militia,กองอาสาชาวนา,Review,,
-10001489,Card Name,Card #201772 (Expansion / Leader / Token),Geralt: Professional,Geralt: มืออาชีพ,Review,,
-10001492,Card Name,Card #201773 (Expansion / Leader / Token),Triss: Telekinesis,Triss: เวทขยับของ,Review,,
-10001495,Card Name,Card #201774 (Expansion / Leader / Token),Dandelion: Vainglory,Dandelion: ยโสโอหัง,Review,,
-10001498,Card Name,Card #201776 (Expansion / Leader / Token),Dandelion: Poet,Dandelion: กวี,Review,,
-10001501,Card Name,Card #201777 (Expansion / Leader / Token),Roche: Merciless,Roche: ไร้เมตตา,Review,,
+10001489,Card Name,Card #201772 (Expansion / Leader / Token),Geralt: Professional,เกรัลต์: มืออาชีพ,Review,,
+10001492,Card Name,Card #201773 (Expansion / Leader / Token),Triss: Telekinesis,ทริส: เวทขยับวัตถุ,Review,,ตรวจทาน: ปรับคำให้อ่านลื่น
+10001495,Card Name,Card #201774 (Expansion / Leader / Token),Dandelion: Vainglory,แดนดิไลออน: ยโสโอหัง,Review,,
+10001498,Card Name,Card #201776 (Expansion / Leader / Token),Dandelion: Poet,แดนดิไลออน: กวี,Review,,
+10001501,Card Name,Card #201777 (Expansion / Leader / Token),Roche: Merciless,โรช: ไร้เมตตา,Review,,
 10001504,Card Name,Card #201779 (Expansion / Leader / Token),Call of the Forest,เสียงเรียกแห่งป่า,Review,,
-10001507,Card Name,Card #201780 (Expansion / Leader / Token),Yennefer: Divination,Yennefer: ทำนาย,Review,,
-10001510,Card Name,Card #201781 (Expansion / Leader / Token),Imlerith,Imlerith,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10001513,Card Name,Card #201817 (Expansion / Leader / Token),Ihuarraquax,Ihuarraquax,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10001516,Card Name,Card #202044 (Expansion / Leader / Token),Gimpy Gerwin,Gerwin ขาเป๋,Review,,
-10001519,Card Name,Card #202054 (Expansion / Leader / Token),Elf and Onion Soup,ซุปหัวหอมเอลฟ์,Review,,
-10001522,Card Name,Card #202064 (Expansion / Leader / Token),Ivo of Belhaven,Ivo แห่ง Belhaven,Review,,
-10001525,Card Name,Card #202098 (Expansion / Leader / Token),Eyck of Denesle,Eyck แห่ง Denesle,Review,,
-10001528,Card Name,Card #202099 (Expansion / Leader / Token),Gascon,Gascon,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10001531,Card Name,Card #202100 (Expansion / Leader / Token),Prince Villem,เจ้าชาย Villem,Review,,
-10001534,Card Name,Card #202101 (Expansion / Leader / Token),Count Caldwell,เคานต์ Caldwell,Review,,
-10001537,Card Name,Card #202102 (Expansion / Leader / Token),Xavier Lemmens,Xavier Lemmens,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10001540,Card Name,Card #202103 (Expansion / Leader / Token),Keltullis,Keltullis,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10001543,Card Name,Card #202104 (Expansion / Leader / Token),Frightener: Awakened,Frightener: ตื่นขึ้น,Review,,
-10001546,Card Name,Card #202105 (Expansion / Leader / Token),Glustyworp,Glustyworp,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10001549,Card Name,Card #202106 (Expansion / Leader / Token),Gabor Zigrin,Gabor Zigrin,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10001552,Card Name,Card #202107 (Expansion / Leader / Token),Barnabas Beckenbauer,Barnabas Beckenbauer,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10001555,Card Name,Card #202108 (Expansion / Leader / Token),Isbel of Hagge,Isbel แห่ง Hagge,Review,,
-10001558,Card Name,Card #202109 (Expansion / Leader / Token),Lippy Gudmund,Gudmund ปากเปราะ,Review,,
-10001561,Card Name,Card #202110 (Expansion / Leader / Token),Dagur Two Blades,Dagur สองดาบ,Review,,
-10001564,Card Name,Card #202111 (Expansion / Leader / Token),Traheaern var Vdyffir,Traheaern var Vdyffir,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10001567,Card Name,Card #202112 (Expansion / Leader / Token),Reynard Odo,Reynard Odo,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10001570,Card Name,Card #202113 (Expansion / Leader / Token),Black Rayla,Rayla ดำ,Review,,
+10001507,Card Name,Card #201780 (Expansion / Leader / Token),Yennefer: Divination,เยนเนเฟอร์: ทำนาย,Review,,
+10001510,Card Name,Card #201781 (Expansion / Leader / Token),Imlerith,อิมเลอริธ,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10001513,Card Name,Card #201817 (Expansion / Leader / Token),Ihuarraquax,อีฮูอาร์รากวักซ์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10001516,Card Name,Card #202044 (Expansion / Leader / Token),Gimpy Gerwin,เกอร์วินขาเป๋,Review,,
+10001519,Card Name,Card #202054 (Expansion / Leader / Token),Elf and Onion Soup,ซุปหัวหอมกับเอลฟ์,Review,,ตรวจทาน: ปรับคำให้ตรงความหมาย
+10001522,Card Name,Card #202064 (Expansion / Leader / Token),Ivo of Belhaven,อีโวแห่งเบลเฮเวน,Review,,
+10001525,Card Name,Card #202098 (Expansion / Leader / Token),Eyck of Denesle,ไอค์แห่งเดอเนล,Review,,
+10001528,Card Name,Card #202099 (Expansion / Leader / Token),Gascon,แกสคอน,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10001531,Card Name,Card #202100 (Expansion / Leader / Token),Prince Villem,เจ้าชายวิลเลม,Review,,
+10001534,Card Name,Card #202101 (Expansion / Leader / Token),Count Caldwell,เคานต์คาลด์เวลล์,Review,,
+10001537,Card Name,Card #202102 (Expansion / Leader / Token),Xavier Lemmens,เซเวียร์เลมเมนส์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10001540,Card Name,Card #202103 (Expansion / Leader / Token),Keltullis,เคลทูลลิส,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10001543,Card Name,Card #202104 (Expansion / Leader / Token),Frightener: Awakened,ผู้ข่มขวัญ: ตื่นขึ้น,Review,,ลูกเล่นคำ: แปลความหมาย ผู้ข่มขวัญ
+10001546,Card Name,Card #202105 (Expansion / Leader / Token),Glustyworp,กลัสตีวอร์ป,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10001549,Card Name,Card #202106 (Expansion / Leader / Token),Gabor Zigrin,กาบอร์ซิกริน,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10001552,Card Name,Card #202107 (Expansion / Leader / Token),Barnabas Beckenbauer,บาร์นาบัสเบคเคนบาวเออร์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10001555,Card Name,Card #202108 (Expansion / Leader / Token),Isbel of Hagge,อิสเบลแห่งแฮกเก้,Review,,
+10001558,Card Name,Card #202109 (Expansion / Leader / Token),Lippy Gudmund,กุดมุนด์ปากเปราะ,Review,,
+10001561,Card Name,Card #202110 (Expansion / Leader / Token),Dagur Two Blades,ดากูร์สองดาบ,Review,,
+10001564,Card Name,Card #202111 (Expansion / Leader / Token),Traheaern var Vdyffir,ทราฮาเอิร์นวาร์วดีฟเฟียร์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10001567,Card Name,Card #202112 (Expansion / Leader / Token),Reynard Odo,เรย์นาร์ดโอโด,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10001570,Card Name,Card #202113 (Expansion / Leader / Token),Black Rayla,เรย์ลาดำ,Review,,
 10001573,Card Name,Card #202114 (Expansion / Leader / Token),Phoenix Hatchling,ลูกฟีนิกซ์,Review,,
 10001576,Card Name,Card #202115 (Expansion / Leader / Token),Deadeye Ambush,การซุ่มยิงพลแม่นธนู,Review,,
-10001579,Card Name,Card #202117 (Expansion / Leader / Token),Fruits of Ysgith,ผลไม้แห่ง Ysgith,Review,,
+10001579,Card Name,Card #202117 (Expansion / Leader / Token),Fruits of Ysgith,ผลไม้แห่งอีสกิธ,Review,,
 10001582,Card Name,Card #202118 (Expansion / Leader / Token),Enslave,จับเป็นทาส,Review,,
 10001585,Card Name,Card #202119 (Expansion / Leader / Token),Patricidal Fury,พิโรธฆ่าบิดา,Review,,
-10001588,Card Name,Card #202121 (Expansion / Leader / Token),Strays of Spalla,พวกเร่ร่อน Spalla,Review,,
+10001588,Card Name,Card #202121 (Expansion / Leader / Token),Strays of Spalla,พวกเร่ร่อนสปัลลา,Review,,
 10001591,Card Name,Card #202122 (Expansion / Leader / Token),Bomb Heaver,หน่วยขว้างระเบิด,Review,,
 10001594,Card Name,Card #202140 (Expansion / Leader / Token),Tactical Advantage,ความได้เปรียบทางยุทธ์,Review,,
-10001597,Card Name,Card #202149 (Expansion / Leader / Token),Angoulême,Angoulême,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10001600,Card Name,Card #202150 (Expansion / Leader / Token),Vysogota of Corvo,Vysogota แห่ง Corvo,Review,,
-10001603,Card Name,Card #202151 (Expansion / Leader / Token),Falibor,Falibor,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10001606,Card Name,Card #202152 (Expansion / Leader / Token),Anna Strenger,Anna Strenger,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10001609,Card Name,Card #202153 (Expansion / Leader / Token),Lyrian Cavalry,ทัพม้า Lyria,Review,,
-10001612,Card Name,Card #202154 (Expansion / Leader / Token),Rivian Pikeman,พลหอกยาว Rivia,Review,,
-10001615,Card Name,Card #202155 (Expansion / Leader / Token),Lyrian Arbalest,พลหน้าไม้ Lyria,Review,,
-10001618,Card Name,Card #202156 (Expansion / Leader / Token),Lyrian Landsknecht,ทหารรับจ้าง Lyria,Review,,
-10001621,Card Name,Card #202161 (Expansion / Leader / Token),Lyrian Scytheman,พลเคียว Lyria,Review,,
+10001597,Card Name,Card #202149 (Expansion / Leader / Token),Angoulême,อองกูแลม,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10001600,Card Name,Card #202150 (Expansion / Leader / Token),Vysogota of Corvo,วีโซโกตาแห่งคอร์โว,Review,,
+10001603,Card Name,Card #202151 (Expansion / Leader / Token),Falibor,ฟาลิบอร์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10001606,Card Name,Card #202152 (Expansion / Leader / Token),Anna Strenger,แอนนาสเตรงเกอร์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10001609,Card Name,Card #202153 (Expansion / Leader / Token),Lyrian Cavalry,ทัพม้าลิเรีย,Review,,
+10001612,Card Name,Card #202154 (Expansion / Leader / Token),Rivian Pikeman,พลหอกยาวริเวีย,Review,,
+10001615,Card Name,Card #202155 (Expansion / Leader / Token),Lyrian Arbalest,พลหน้าไม้ลิเรีย,Review,,
+10001618,Card Name,Card #202156 (Expansion / Leader / Token),Lyrian Landsknecht,ทหารรับจ้างลิเรีย,Review,,
+10001621,Card Name,Card #202161 (Expansion / Leader / Token),Lyrian Scytheman,พลเคียวลิเรีย,Review,,
 10001624,Card Name,Card #202181 (Expansion / Leader / Token),Deafening Siren,ไซเรนเสียงก้อง,Review,,
-10001627,Card Name,Card #202182 (Expansion / Leader / Token),Arnjolf the Patricide,Arnjolf ผู้ฆ่าบิดา,Review,,
-10001630,Card Name,Card #202183 (Expansion / Leader / Token),Gernichora's Fruit,ผลไม้ของ Gernichora,Review,,
+10001627,Card Name,Card #202182 (Expansion / Leader / Token),Arnjolf the Patricide,อาร์นยอล์ฟผู้ฆ่าบิดา,Review,,
+10001630,Card Name,Card #202183 (Expansion / Leader / Token),Gernichora's Fruit,ผลไม้ของเกอร์นิโครา,Review,,
 10001633,Card Name,Card #202184 (Expansion / Leader / Token),Elven Deadeye,พลแม่นธนูเอลฟ์,Review,,
 10001636,Card Name,Card #202185 (Expansion / Leader / Token),Blood Scent,กลิ่นเลือด,Review,,
 10001639,Card Name,Card #202186 (Expansion / Leader / Token),Double Cross,ทรยศสองหน้า,Review,,
 10001642,Card Name,Card #202188 (Expansion / Leader / Token),Call of Harmony,เสียงเรียกแห่งไมตรี,Review,,ย่อชื่อให้พอดีช่องการ์ด
-10001645,Card Name,Card #202189 (Expansion / Leader / Token),Ursine Ritual,พิธีหมี,Review,,
+10001645,Card Name,Card #202189 (Expansion / Leader / Token),Ursine Ritual,พิธีกรรมหมี,Review,,ตรวจทาน: ปรับคำต่อท้ายให้ตรงอภิธาน (Ritual = พิธีกรรม)
 10001648,Card Name,Card #202190 (Expansion / Leader / Token),Crimson Curse,คำสาปสีชาด,Review,,
-10001651,Card Name,Card #202191 (Expansion / Leader / Token),Tesham Mutna Sword,ดาบ Tesham Mutna,Review,,
-10001654,Card Name,Card #202192 (Expansion / Leader / Token),Hen Gaidth Sword,ดาบ Hen Gaidth,Review,,
+10001651,Card Name,Card #202191 (Expansion / Leader / Token),Tesham Mutna Sword,ดาบเทชามมุตนา,Review,,
+10001654,Card Name,Card #202192 (Expansion / Leader / Token),Hen Gaidth Sword,ดาบเฮนไกด์,Review,,
 10001657,Card Name,Card #202193 (Expansion / Leader / Token),Land of a Thousand Fables,ดินแดนพันนิทาน,Review,,
-10001660,Card Name,Card #202194 (Expansion / Leader / Token),Syanna,Syanna,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10001663,Card Name,Card #202195 (Expansion / Leader / Token),Regis: Bloodlust,Regis: กระหายเลือด,Review,,
+10001660,Card Name,Card #202194 (Expansion / Leader / Token),Syanna,ซีแอนนา,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10001663,Card Name,Card #202195 (Expansion / Leader / Token),Regis: Bloodlust,เรจิส: กระหายเลือด,Review,,
 10001666,Card Name,Card #202196 (Expansion / Leader / Token),Lady of the Lake,สตรีแห่งทะเลสาบ,Review,,
 10001669,Card Name,Card #202197 (Expansion / Leader / Token),Fisher King,ราชาชาวประมง,Review,,
-10001672,Card Name,Card #202198 (Expansion / Leader / Token),Vivienne: Oriole,Vivienne: นกออริโอล,Review,,
-10001675,Card Name,Card #202199 (Expansion / Leader / Token),Gregoire de Gorgon,Gregoire de Gorgon,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10001678,Card Name,Card #202200 (Expansion / Leader / Token),Musicians of Blaviken,นักดนตรีแห่ง Blaviken,Review,,
+10001672,Card Name,Card #202198 (Expansion / Leader / Token),Vivienne: Oriole,วิเวียน: นกออริโอล,Review,,
+10001675,Card Name,Card #202199 (Expansion / Leader / Token),Gregoire de Gorgon,เกรกัวร์เดอกอร์กอน,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10001678,Card Name,Card #202200 (Expansion / Leader / Token),Musicians of Blaviken,นักดนตรีแห่งบลาวิเคน,Review,,
 10001681,Card Name,Card #202201 (Expansion / Leader / Token),Portal,ประตูมิติ,Review,,
 10001684,Card Name,Card #202202 (Expansion / Leader / Token),Sangreal,จอกศักดิ์สิทธิ์,Review,,
 10001687,Card Name,Card #202203 (Expansion / Leader / Token),Tempest,พายุคลั่ง,Review,,
@@ -575,14 +575,14 @@
 10001720,Card Name,Card #202215 (Expansion / Leader / Token),Traveling Merchant,พ่อค้าเร่,Review,,
 10001723,Card Name,Card #202216 (Expansion / Leader / Token),Pellar,เพลลาร์,Review,,
 10001726,Card Name,Card #202217 (Expansion / Leader / Token),Cutthroat,นักฆ่า,Review,,
-10001729,Card Name,Card #202218 (Expansion / Leader / Token),Oxenfurt Scholar,นักวิชาการ Oxenfurt,Review,,
+10001729,Card Name,Card #202218 (Expansion / Leader / Token),Oxenfurt Scholar,นักวิชาการโอเซนเฟิร์ต,Review,,
 10001732,Card Name,Card #202219 (Expansion / Leader / Token),Spring Equinox,วสันตวิษุวัต,Review,,
 10001735,Card Name,Card #202220 (Expansion / Leader / Token),Scepter of Storms,คทาแห่งพายุ,Review,,
 10001738,Card Name,Card #202221 (Expansion / Leader / Token),Queen of the Night,ราชินีรัตติกาล,Review,,
-10001741,Card Name,Card #202222 (Expansion / Leader / Token),Orianna,Orianna,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10001741,Card Name,Card #202222 (Expansion / Leader / Token),Orianna,ออเรียนนา,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10001744,Card Name,Card #202223 (Expansion / Leader / Token),Protofleder,โปรโตเฟลเดอร์,Review,,
 10001747,Card Name,Card #202224 (Expansion / Leader / Token),Garkain,การ์เคน,Review,,
-10001750,Card Name,Card #202226 (Expansion / Leader / Token),Gael,Gael,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10001750,Card Name,Card #202226 (Expansion / Leader / Token),Gael,เกล,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10001753,Card Name,Card #202227 (Expansion / Leader / Token),Undying Thirst,ความกระหายไม่สิ้นสุด,Review,,
 10001756,Card Name,Card #202228 (Expansion / Leader / Token),Feast of Blood,งานเลี้ยงเลือด,Review,,
 10001759,Card Name,Card #202229 (Expansion / Leader / Token),Fleder,เฟลเดอร์,Review,,
@@ -590,86 +590,86 @@
 10001765,Card Name,Card #202231 (Expansion / Leader / Token),Plumard,พลูมาร์ด,Review,,
 10001768,Card Name,Card #202233 (Expansion / Leader / Token),Nekurat,เนคูรัต,Review,,
 10001771,Card Name,Card #202234 (Expansion / Leader / Token),Bruxa,บรูกซา,Review,,
-10001774,Card Name,Card #202235 (Expansion / Leader / Token),Vivienne de Tabris,Vivienne de Tabris,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10001777,Card Name,Card #202236 (Expansion / Leader / Token),Damien de la Tour,Damien de la Tour,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10001780,Card Name,Card #202237 (Expansion / Leader / Token),Palmerin de Launfal,Palmerin de Launfal,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10001783,Card Name,Card #202238 (Expansion / Leader / Token),Milton de Peyrac-Peyran,Milton de Peyrac-Peyran,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10001786,Card Name,Card #202239 (Expansion / Leader / Token),Artorius Vigo,Artorius Vigo,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10001789,Card Name,Card #202240 (Expansion / Leader / Token),Roderick of Dun Tynne,Roderick แห่ง Dun Tynne,Review,,
-10001792,Card Name,Card #202241 (Expansion / Leader / Token),Tourney Shaelmaar,Shaelmaar ประลอง,Review,,
+10001774,Card Name,Card #202235 (Expansion / Leader / Token),Vivienne de Tabris,วิเวียนเดอทาบริส,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10001777,Card Name,Card #202236 (Expansion / Leader / Token),Damien de la Tour,ดาเมียนเดอลาตูร์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10001780,Card Name,Card #202237 (Expansion / Leader / Token),Palmerin de Launfal,พาลเมอรินเดอลอนฟอล,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10001783,Card Name,Card #202238 (Expansion / Leader / Token),Milton de Peyrac-Peyran,มิลตันเดอเปรัก-เปรอง,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10001786,Card Name,Card #202239 (Expansion / Leader / Token),Artorius Vigo,อาร์ตอเรียสวีโก,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10001789,Card Name,Card #202240 (Expansion / Leader / Token),Roderick of Dun Tynne,โรดเดอริกแห่งดันทินน์,Review,,
+10001792,Card Name,Card #202241 (Expansion / Leader / Token),Tourney Shaelmaar,แชลมาร์ประลอง,Review,,
 10001795,Card Name,Card #202242 (Expansion / Leader / Token),Tourney Joust,การประลองทวน,Review,,
-10001798,Card Name,Card #202243 (Expansion / Leader / Token),Toussaintois Knight-Errant,อัศวินพเนจร Toussaint,Review,,
+10001798,Card Name,Card #202243 (Expansion / Leader / Token),Toussaintois Knight-Errant,อัศวินพเนจรทูแซนต์,Review,,
 10001801,Card Name,Card #202244 (Expansion / Leader / Token),Ducal Guard,องครักษ์ดยุก,Review,,
 10001804,Card Name,Card #202245 (Expansion / Leader / Token),Menagerie Keeper,ผู้ดูแลสวนสัตว์,Review,,
 10001807,Card Name,Card #202246 (Expansion / Leader / Token),Imperial Diviner,ผู้ทำนายจักรวรรดิ,Review,,
 10001810,Card Name,Card #202247 (Expansion / Leader / Token),Fangs of the Empire,เขี้ยวแห่งจักรวรรดิ,Review,,
 10001813,Card Name,Card #202248 (Expansion / Leader / Token),Duchess' Informant,สายลับของดัชเชส,Review,,
-10001816,Card Name,Card #202249 (Expansion / Leader / Token),King Roegner,ราชา Roegner,Review,,
-10001819,Card Name,Card #202250 (Expansion / Leader / Token),Queen Adalia,ราชินี Adalia,Review,,
-10001822,Card Name,Card #202251 (Expansion / Leader / Token),Prince Anséis,เจ้าชาย Anséis,Review,,
-10001825,Card Name,Card #202252 (Expansion / Leader / Token),Vissegerd,Vissegerd,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10001828,Card Name,Card #202253 (Expansion / Leader / Token),Coodcoodak,Coodcoodak,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10001831,Card Name,Card #202254 (Expansion / Leader / Token),Windhalm of Attre,Windhalm แห่ง Attre,Review,,
+10001816,Card Name,Card #202249 (Expansion / Leader / Token),King Roegner,ราชาเริกเนอร์,Review,,
+10001819,Card Name,Card #202250 (Expansion / Leader / Token),Queen Adalia,ราชินีอาเดเลีย,Review,,
+10001822,Card Name,Card #202251 (Expansion / Leader / Token),Prince Anséis,เจ้าชายอองเซอิส,Review,,
+10001825,Card Name,Card #202252 (Expansion / Leader / Token),Vissegerd,วิสเซเกิร์ด,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10001828,Card Name,Card #202253 (Expansion / Leader / Token),Coodcoodak,คูดคูดัค,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10001831,Card Name,Card #202254 (Expansion / Leader / Token),Windhalm of Attre,วินด์ฮาล์มแห่งแอตเทร,Review,,
 10001834,Card Name,Card #202255 (Expansion / Leader / Token),Runeword,คำรูน,Review,,
-10001837,Card Name,Card #202256 (Expansion / Leader / Token),Cintrian Spellweaver,ช่างทอเวท Cintra,Review,,
-10001840,Card Name,Card #202257 (Expansion / Leader / Token),Cintrian Enchantress,จอมเวทหญิง Cintra,Review,,
-10001843,Card Name,Card #202258 (Expansion / Leader / Token),Cintrian Artificer,ช่างประดิษฐ์ Cintra,Review,,
-10001846,Card Name,Card #202259 (Expansion / Leader / Token),Cintrian Knight,อัศวิน Cintra,Review,,
-10001849,Card Name,Card #202260 (Expansion / Leader / Token),Cintrian Royal Guard,ราชองครักษ์ Cintra,Review,,
-10001852,Card Name,Card #202261 (Expansion / Leader / Token),Cintrian Envoy,ทูต Cintra,Review,,
+10001837,Card Name,Card #202256 (Expansion / Leader / Token),Cintrian Spellweaver,ช่างทอเวทซินทรา,Review,,
+10001840,Card Name,Card #202257 (Expansion / Leader / Token),Cintrian Enchantress,จอมเวทหญิงซินทรา,Review,,
+10001843,Card Name,Card #202258 (Expansion / Leader / Token),Cintrian Artificer,ช่างประดิษฐ์ซินทรา,Review,,
+10001846,Card Name,Card #202259 (Expansion / Leader / Token),Cintrian Knight,อัศวินซินทรา,Review,,
+10001849,Card Name,Card #202260 (Expansion / Leader / Token),Cintrian Royal Guard,ราชองครักษ์ซินทรา,Review,,
+10001852,Card Name,Card #202261 (Expansion / Leader / Token),Cintrian Envoy,ทูตซินทรา,Review,,
 10001855,Card Name,Card #202262 (Expansion / Leader / Token),Knighthood,ความเป็นอัศวิน,Review,,
-10001858,Card Name,Card #202263 (Expansion / Leader / Token),Fauve,Fauve,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10001858,Card Name,Card #202263 (Expansion / Leader / Token),Fauve,โฟฟ,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10001861,Card Name,Card #202264 (Expansion / Leader / Token),The Great Oak,ต้นโอ๊กใหญ่,Review,,
 10001864,Card Name,Card #202265 (Expansion / Leader / Token),Weeping Willow,หลิวร่ำไห้,Review,,
-10001867,Card Name,Card #202266 (Expansion / Leader / Token),Water of Brokilon,น้ำแห่ง Brokilon,Review,,
-10001870,Card Name,Card #202267 (Expansion / Leader / Token),Sirssa,Sirssa,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10001867,Card Name,Card #202266 (Expansion / Leader / Token),Water of Brokilon,น้ำแห่งโบรคิลอน,Review,,
+10001870,Card Name,Card #202267 (Expansion / Leader / Token),Sirssa,เซอร์สา,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10001873,Card Name,Card #202268 (Expansion / Leader / Token),Treant Boar,หมูป่าตรีแอนท์,Review,,
 10001876,Card Name,Card #202269 (Expansion / Leader / Token),Dryad's Caress,สัมผัสของดรายแอด,Review,,
 10001879,Card Name,Card #202270 (Expansion / Leader / Token),Dryad Grovekeeper,ผู้ดูแลป่าดรายแอด,Review,,
 10001882,Card Name,Card #202271 (Expansion / Leader / Token),Treant Mantis: Stalk,ตั๊กแตนตรีแอนท์: ย่างก้าว,Review,,ย่อชื่อให้พอดีช่องการ์ด
 10001885,Card Name,Card #202272 (Expansion / Leader / Token),Forest Whisperer,ผู้กระซิบแห่งป่า,Review,,
-10001888,Card Name,Card #202273 (Expansion / Leader / Token),Brokilon Sentinel,ยาม Brokilon,Review,,
+10001888,Card Name,Card #202273 (Expansion / Leader / Token),Brokilon Sentinel,ยามโบรคิลอน,Review,,
 10001891,Card Name,Card #202274 (Expansion / Leader / Token),Dryad Ranger,พลพรานดรายแอด,Review,,
 10001894,Card Name,Card #202275 (Expansion / Leader / Token),Dryad Matron,มารดาดรายแอด,Review,,
 10001897,Card Name,Card #202276 (Expansion / Leader / Token),Dryad Fledgling,ดรายแอดฝึกหัด,Review,,
-10001900,Card Name,Card #202277 (Expansion / Leader / Token),Knut the Callous,Knut ผู้ไร้หัวใจ,Review,,
-10001903,Card Name,Card #202278 (Expansion / Leader / Token),Svalblod Totem,โทเทม Svalblod,Review,,
-10001906,Card Name,Card #202279 (Expansion / Leader / Token),Artis,Artis,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10001909,Card Name,Card #202280 (Expansion / Leader / Token),Vildkaarl,Vildkaarl,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10001912,Card Name,Card #202281 (Expansion / Leader / Token),Arnvald,Arnvald,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10001915,Card Name,Card #202282 (Expansion / Leader / Token),Sigvald,Sigvald,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10001900,Card Name,Card #202277 (Expansion / Leader / Token),Knut the Callous,คนุตผู้ไร้หัวใจ,Review,,
+10001903,Card Name,Card #202278 (Expansion / Leader / Token),Svalblod Totem,โทเทมสวาลบลอด,Review,,
+10001906,Card Name,Card #202279 (Expansion / Leader / Token),Artis,อาร์ติส,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10001909,Card Name,Card #202280 (Expansion / Leader / Token),Vildkaarl,วิลด์คาร์ล,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10001912,Card Name,Card #202281 (Expansion / Leader / Token),Arnvald,อาร์นวัลด์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10001915,Card Name,Card #202282 (Expansion / Leader / Token),Sigvald,ซิกวัลด์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10001918,Card Name,Card #202283 (Expansion / Leader / Token),Corrupted Flaminica,นักบวชหญิงแปดเปื้อน,Review,,
-10001921,Card Name,Card #202284 (Expansion / Leader / Token),Svalblod Priest,นักบวช Svalblod,Review,,
-10001924,Card Name,Card #202285 (Expansion / Leader / Token),Svalblod Cultist,สมาชิกลัทธิ Svalblod,Review,,
-10001927,Card Name,Card #202286 (Expansion / Leader / Token),Svalblod Fanatic,ผู้คลั่งลัทธิ Svalblod,Review,,
+10001921,Card Name,Card #202284 (Expansion / Leader / Token),Svalblod Priest,นักบวชสวาลบลอด,Review,,
+10001924,Card Name,Card #202285 (Expansion / Leader / Token),Svalblod Cultist,สมาชิกลัทธิสวาลบลอด,Review,,
+10001927,Card Name,Card #202286 (Expansion / Leader / Token),Svalblod Fanatic,ผู้คลั่งลัทธิสวาลบลอด,Review,,
 10001930,Card Name,Card #202287 (Expansion / Leader / Token),Primal Savagery,ความดุร้ายดึกดำบรรพ์,Review,,
 10001933,Card Name,Card #202288 (Expansion / Leader / Token),Disgraced Brawler,นักชกตกอับ,Review,,
 10001936,Card Name,Card #202289 (Expansion / Leader / Token),Bear Abomination,หมีวิปริต,Review,,
-10001939,Card Name,Card #202291 (Expansion / Leader / Token),Dettlaff: Higher Vampire,Dettlaff: แวมไพร์ชั้นสูง,Review,,
-10001942,Card Name,Card #202292 (Expansion / Leader / Token),Champion of Svalblod,แชมป์ของ Svalblod,Review,,
+10001939,Card Name,Card #202291 (Expansion / Leader / Token),Dettlaff: Higher Vampire,เดตต์ลาฟ: แวมไพร์ชั้นสูง,Review,,
+10001942,Card Name,Card #202292 (Expansion / Leader / Token),Champion of Svalblod,แชมป์ของสวาลบลอด,Review,,
 10001945,Card Name,Card #202293 (Expansion / Leader / Token),Treant Mantis: Strike,ตั๊กแตนตรีแอนท์: จู่โจม,Review,,ย่อชื่อให้พอดีช่องการ์ด
 10001948,Card Name,Card #202294 (Expansion / Leader / Token),Courier,ผู้ส่งสาร,Review,,
-10001951,Card Name,Card #202317 (Expansion / Leader / Token),Rico Meiersdorf,Rico Meiersdorf,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10001954,Card Name,Card #202326 (Expansion / Leader / Token),Doadrick Leumaerts,Doadrick Leumaerts,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10001951,Card Name,Card #202317 (Expansion / Leader / Token),Rico Meiersdorf,ริโก้ไมเออร์สดอร์ฟ,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10001954,Card Name,Card #202326 (Expansion / Leader / Token),Doadrick Leumaerts,โดดริกลูมาร์ตส์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10001957,Card Name,Card #202327 (Expansion / Leader / Token),Tatterwing,ปีกขาด,Review,,
-10001960,Card Name,Card #202331 (Expansion / Leader / Token),Tidecloak Hideaway,ที่ซ่อน Tidecloak,Review,,
-10001963,Card Name,Card #202332 (Expansion / Leader / Token),Pugo Boom-Breaker,Pugo ผู้ทุบพัง,Review,,
+10001960,Card Name,Card #202331 (Expansion / Leader / Token),Tidecloak Hideaway,ที่ซ่อนไทด์โคลก,Review,,
+10001963,Card Name,Card #202332 (Expansion / Leader / Token),Pugo Boom-Breaker,ปูโกผู้ทลาย,Review,,ปรับคำให้กระชับ: ผู้ทลาย
 10001966,Card Name,Card #202342 (Expansion / Leader / Token),Kikimore Warrior,นักรบคิคิมอร์,Review,,
-10001969,Card Name,Card #202348 (Expansion / Leader / Token),Prophet Lebioda,ศาสดา Lebioda,Review,,
-10001972,Card Name,Card #202353 (Expansion / Leader / Token),Nathaniel Pastodi,Nathaniel Pastodi,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10001975,Card Name,Card #202355 (Expansion / Leader / Token),Sukrus,Sukrus,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10001978,Card Name,Card #202364 (Expansion / Leader / Token),Hammond,Hammond,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10001969,Card Name,Card #202348 (Expansion / Leader / Token),Prophet Lebioda,ศาสดาเลบิโอด้า,Review,,
+10001972,Card Name,Card #202353 (Expansion / Leader / Token),Nathaniel Pastodi,นาธาเนียลพาสโตดี,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10001975,Card Name,Card #202355 (Expansion / Leader / Token),Sukrus,ซูครุส,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10001978,Card Name,Card #202364 (Expansion / Leader / Token),Hammond,แฮมมอนด์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10001981,Card Name,Card #202372 (Expansion / Leader / Token),Temple Guard,องครักษ์วิหาร,Review,,
-10001984,Card Name,Card #202381 (Expansion / Leader / Token),Cleaver's Muscle,กำลังของ Cleaver,Review,,
-10001987,Card Name,Card #202383 (Expansion / Leader / Token),Harald Gord,Harald Gord,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10001990,Card Name,Card #202384 (Expansion / Leader / Token),Novigradian Justice,ความยุติธรรม Novigrad,Review,,
-10001993,Card Name,Card #202396 (Expansion / Leader / Token),Geralt: Axii,Geralt: Axii,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10001996,Card Name,Card #202397 (Expansion / Leader / Token),Knickers,Knickers,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10001999,Card Name,Card #202398 (Expansion / Leader / Token),Olgierd: Immortal,Olgierd: อมตะ,Review,,
-10002002,Card Name,Card #202399 (Expansion / Leader / Token),Iris: Shade,Iris: เงา,Review,,
-10002005,Card Name,Card #202400 (Expansion / Leader / Token),Gascon: Iron Falcon,Gascon: เหยี่ยวเหล็ก,Review,,
-10002008,Card Name,Card #202401 (Expansion / Leader / Token),One-Eyed Betsy,Betsy ตาเดียว,Review,,
-10002011,Card Name,Card #202402 (Expansion / Leader / Token),Vlodimir von Everec,Vlodimir von Everec,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10001984,Card Name,Card #202381 (Expansion / Leader / Token),Cleaver's Muscle,กำลังของคลีเวอร์,Review,,
+10001987,Card Name,Card #202383 (Expansion / Leader / Token),Harald Gord,ฮารัลด์กอร์ด,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10001990,Card Name,Card #202384 (Expansion / Leader / Token),Novigradian Justice,ความยุติธรรมโนวิกราด,Review,,
+10001993,Card Name,Card #202396 (Expansion / Leader / Token),Geralt: Axii,เกรัลต์: แอกซี,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10001996,Card Name,Card #202397 (Expansion / Leader / Token),Knickers,กางเกงใน,Review,,ลูกเล่นคำ: แปลตรงตัวแบบขำ ๆ กางเกงใน
+10001999,Card Name,Card #202398 (Expansion / Leader / Token),Olgierd: Immortal,โอลเกียร์ด: อมตะ,Review,,
+10002002,Card Name,Card #202399 (Expansion / Leader / Token),Iris: Shade,ไอริส: เงา,Review,,
+10002005,Card Name,Card #202400 (Expansion / Leader / Token),Gascon: Iron Falcon,แกสคอน: เหยี่ยวเหล็ก,Review,,
+10002008,Card Name,Card #202401 (Expansion / Leader / Token),One-Eyed Betsy,เบ็ตซีตาเดียว,Review,,
+10002011,Card Name,Card #202402 (Expansion / Leader / Token),Vlodimir von Everec,วโลดิเมียร์ฟอนเอเวเรค,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10002014,Card Name,Card #202403 (Expansion / Leader / Token),Free Company,กองทหารอิสระ,Review,,
 10002017,Card Name,Card #202404 (Expansion / Leader / Token),Living Armor,เกราะมีชีวิต,Review,,
 10002020,Card Name,Card #202405 (Expansion / Leader / Token),Armory,คลังอาวุธ,Review,,
@@ -684,12 +684,12 @@
 10002047,Card Name,Card #202414 (Expansion / Leader / Token),Sapper,ช่างบุกเบิก,Review,,
 10002050,Card Name,Card #202415 (Expansion / Leader / Token),Highwaymen,โจรกลางทาง,Review,,
 10002053,Card Name,Card #202416 (Expansion / Leader / Token),Armorer's Workshop,โรงงานช่างเกราะ,Review,,
-10002056,Card Name,Card #202417 (Expansion / Leader / Token),Philippa: Blind Fury,Philippa: พิโรธบอด,Review,,
-10002059,Card Name,Card #202418 (Expansion / Leader / Token),Donimir of Troy,Donimir แห่ง Troy,Review,,
-10002062,Card Name,Card #202419 (Expansion / Leader / Token),Voymir,Voymir,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10002056,Card Name,Card #202417 (Expansion / Leader / Token),Philippa: Blind Fury,ฟิลิปปา: พิโรธบอด,Review,,
+10002059,Card Name,Card #202418 (Expansion / Leader / Token),Donimir of Troy,โดนิเมียร์แห่งทรอย,Review,,
+10002062,Card Name,Card #202419 (Expansion / Leader / Token),Voymir,วอยเมียร์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10002065,Card Name,Card #202420 (Expansion / Leader / Token),Mad Charge,การบุกบ้าคลั่ง,Review,,
-10002068,Card Name,Card #202421 (Expansion / Leader / Token),Radovid's Royal Guards,ราชองครักษ์ Radovid,Review,,
-10002071,Card Name,Card #202422 (Expansion / Leader / Token),Redanian Archer,พลธนู Redania,Review,,
+10002068,Card Name,Card #202421 (Expansion / Leader / Token),Radovid's Royal Guards,ราชองครักษ์ราดอวิด,Review,,
+10002071,Card Name,Card #202422 (Expansion / Leader / Token),Redanian Archer,พลธนูเรดาเนีย,Review,,
 10002074,Card Name,Card #202435 (Expansion / Leader / Token),Kikimore Queen,ราชินีคิคิมอร์,Review,,
 10002077,Card Name,Card #202436 (Expansion / Leader / Token),Cave Troll,โทรลถ้ำ,Review,,
 10002080,Card Name,Card #202437 (Expansion / Leader / Token),Yghern,อิกเฮิร์น,Review,,
@@ -700,19 +700,19 @@
 10002095,Card Name,Card #202442 (Expansion / Leader / Token),Natural Selection,การคัดเลือกตามธรรมชาติ,Review,,
 10002098,Card Name,Card #202443 (Expansion / Leader / Token),Kikimore Worker,คิคิมอร์งาน,Review,,
 10002101,Card Name,Card #202444 (Expansion / Leader / Token),Endrega Eggs,ไข่เอนเดรกา,Review,,
-10002104,Card Name,Card #202445 (Expansion / Leader / Token),Affan Hillergrand,Affan Hillergrand,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10002107,Card Name,Card #202446 (Expansion / Leader / Token),Ramon Tyrconnel,Ramon Tyrconnel,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10002104,Card Name,Card #202445 (Expansion / Leader / Token),Affan Hillergrand,แอฟฟานฮิลเลอร์แกรนด์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10002107,Card Name,Card #202446 (Expansion / Leader / Token),Ramon Tyrconnel,รามอนเทอร์คอนเนล,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10002110,Card Name,Card #202447 (Expansion / Leader / Token),War Council,สภาสงคราม,Review,,
-10002113,Card Name,Card #202448 (Expansion / Leader / Token),Ffion var Gaernel,Ffion var Gaernel,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10002116,Card Name,Card #202449 (Expansion / Leader / Token),Glynnis aep Loernach,Glynnis aep Loernach,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10002119,Card Name,Card #202450 (Expansion / Leader / Token),Ard Feainn Crossbowman,พลหน้าไม้ Ard Feainn,Review,,
-10002122,Card Name,Card #202451 (Expansion / Leader / Token),Ard Feainn Tortoise,โล่เต่า Ard Feainn,Review,,
-10002125,Card Name,Card #202452 (Expansion / Leader / Token),Ard Feainn Light Cavalry,ทัพม้าเบา Ard Feainn,Review,,
-10002128,Card Name,Card #202453 (Expansion / Leader / Token),Ard Feainn Heavy Cavalry,ทัพม้าหนัก Ard Feainn,Review,,
+10002113,Card Name,Card #202448 (Expansion / Leader / Token),Ffion var Gaernel,ฟฟิออนวาร์แกเนล,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10002116,Card Name,Card #202449 (Expansion / Leader / Token),Glynnis aep Loernach,กลินนิสเอปลอร์นาค,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10002119,Card Name,Card #202450 (Expansion / Leader / Token),Ard Feainn Crossbowman,พลหน้าไม้อาร์ดเฟนน์,Review,,
+10002122,Card Name,Card #202451 (Expansion / Leader / Token),Ard Feainn Tortoise,โล่เต่าอาร์ดเฟนน์,Review,,
+10002125,Card Name,Card #202452 (Expansion / Leader / Token),Ard Feainn Light Cavalry,ทัพม้าเบาอาร์ดเฟนน์,Review,,
+10002128,Card Name,Card #202453 (Expansion / Leader / Token),Ard Feainn Heavy Cavalry,ทัพม้าหนักอาร์ดเฟนน์,Review,,
 10002131,Card Name,Card #202454 (Expansion / Leader / Token),Battle Preparation,การเตรียมศึก,Review,,
 10002134,Card Name,Card #202456 (Expansion / Leader / Token),Dracoturtle,เต่ามังกร,Review,,
 10002137,Card Name,Card #202457 (Expansion / Leader / Token),Covenant of Steel,พันธสัญญาเหล็ก,Review,,
-10002140,Card Name,Card #202458 (Expansion / Leader / Token),Morkvarg: Heart of Terror,Morkvarg: หัวใจแห่งความสยอง,Review,,
+10002140,Card Name,Card #202458 (Expansion / Leader / Token),Morkvarg: Heart of Terror,มอร์ควาร์ก: หัวใจสยองขวัญ,Review,,ตรวจทาน: ย่อชื่อให้พอดีช่องการ์ด
 10002143,Card Name,Card #202459 (Expansion / Leader / Token),Raiding Fleet,กองเรือปล้น,Review,,
 10002146,Card Name,Card #202460 (Expansion / Leader / Token),Terror of the Seas,ความสยองแห่งทะเล,Review,,
 10002149,Card Name,Card #202461 (Expansion / Leader / Token),Armored Drakkar,เรือดรักการ์หุ้มเกราะ,Review,,
@@ -720,27 +720,27 @@
 10002155,Card Name,Card #202463 (Expansion / Leader / Token),Boatbuilders,ช่างต่อเรือ,Review,,
 10002158,Card Name,Card #202464 (Expansion / Leader / Token),Terror Crew Axe-wielder,พลขวานลูกเรือสยอง,Review,,
 10002161,Card Name,Card #202465 (Expansion / Leader / Token),Stunning Blow,การโจมตีชะงัด,Review,,
-10002164,Card Name,Card #202467 (Expansion / Leader / Token),Zoltan: Warrior,Zoltan: นักรบ,Review,,
-10002167,Card Name,Card #202468 (Expansion / Leader / Token),Percival Schuttenbach,Percival Schuttenbach,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10002170,Card Name,Card #202469 (Expansion / Leader / Token),Munro Bruys,Munro Bruys,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10002173,Card Name,Card #202470 (Expansion / Leader / Token),Figgis Merluzzo,Figgis Merluzzo,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10002176,Card Name,Card #202471 (Expansion / Leader / Token),Zoltan's Company,กองกำลังของ Zoltan,Review,,
+10002164,Card Name,Card #202467 (Expansion / Leader / Token),Zoltan: Warrior,โซลตาน: นักรบ,Review,,
+10002167,Card Name,Card #202468 (Expansion / Leader / Token),Percival Schuttenbach,เพอร์ซิวัลชุทเทนบาค,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10002170,Card Name,Card #202469 (Expansion / Leader / Token),Munro Bruys,มันโรบรูอิส,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10002173,Card Name,Card #202470 (Expansion / Leader / Token),Figgis Merluzzo,ฟิกกิสเมอร์ลุซโซ,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10002176,Card Name,Card #202471 (Expansion / Leader / Token),Zoltan's Company,กองกำลังของโซลตาน,Review,,
 10002179,Card Name,Card #202472 (Expansion / Leader / Token),Dwarven Chariot,รถศึกคนแคระ,Review,,
 10002182,Card Name,Card #202473 (Expansion / Leader / Token),Tempering,การชุบแข็ง,Review,,
 10002185,Card Name,Card #202474 (Expansion / Leader / Token),Miner,คนงานเหมือง,Review,,
-10002188,Card Name,Card #202475 (Expansion / Leader / Token),Dryad Enchantress,จอมเวทดรายแอด,Review,,
+10002188,Card Name,Card #202475 (Expansion / Leader / Token),Dryad Enchantress,จอมเวทหญิงดรายแอด,Review,,ตรวจทาน: ปรับคำต่อท้ายให้ตรงอภิธาน (Enchantress = จอมเวทหญิง)
 10002191,Card Name,Card #202476 (Expansion / Leader / Token),Dwarf Berserker,นักรบคลั่งคนแคระ,Review,,
 10002194,Card Name,Card #202477 (Expansion / Leader / Token),Rowdy Dwarf,คนแคระเกเร,Review,,
-10002197,Card Name,Card #202478 (Expansion / Leader / Token),Radeyah,Radeyah,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10002200,Card Name,Card #202479 (Expansion / Leader / Token),Maraal,Maraal,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10002203,Card Name,Card #202480 (Expansion / Leader / Token),Matta Hu'uri,Matta Hu'uri,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10002206,Card Name,Card #202481 (Expansion / Leader / Token),Dulla kh'Amanni,Dulla kh'Amanni,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10002197,Card Name,Card #202478 (Expansion / Leader / Token),Radeyah,ราเดียห์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10002200,Card Name,Card #202479 (Expansion / Leader / Token),Maraal,มาราล,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10002203,Card Name,Card #202480 (Expansion / Leader / Token),Matta Hu'uri,มัตตาฮูอูรี,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10002206,Card Name,Card #202481 (Expansion / Leader / Token),Dulla kh'Amanni,ดุลลาคามันนี,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10002209,Card Name,Card #202482 (Expansion / Leader / Token),Runewright,ช่างสลักรูน,Review,,
-10002212,Card Name,Card #202483 (Expansion / Leader / Token),Saer Qu'an,Saer Qu'an,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10002212,Card Name,Card #202483 (Expansion / Leader / Token),Saer Qu'an,แซร์ควาน,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10002215,Card Name,Card #202484 (Expansion / Leader / Token),Caravan Vanguard,กองหน้ากองคาราวาน,Review,,
 10002218,Card Name,Card #202485 (Expansion / Leader / Token),Caravan Guard,ยามกองคาราวาน,Review,,
 10002221,Card Name,Card #202486 (Expansion / Leader / Token),King Cobra,งูจงอาง,Review,,
-10002224,Card Name,Card #202487 (Expansion / Leader / Token),Ofiri Merchant,พ่อค้า Ofir,Review,,
+10002224,Card Name,Card #202487 (Expansion / Leader / Token),Ofiri Merchant,พ่อค้าโอเฟียร์,Review,,
 10002227,Card Name,Card #202491 (Expansion / Leader / Token),Basilisk Venom,พิษบาซิลิสก์,Review,,
 10002230,Card Name,Card #202493 (Expansion / Leader / Token),Crystal Skull,กะโหลกคริสตัล,Review,,
 10002233,Card Name,Card #202497 (Expansion / Leader / Token),Enchanted Armor,เกราะต้องเวท,Review,,
@@ -756,11 +756,11 @@
 10002263,Card Name,Card #202509 (Expansion / Leader / Token),Immortal Cavalry,ทัพม้าอมตะ,Review,,
 10002266,Card Name,Card #202510 (Expansion / Leader / Token),Carroballista,หน้าไม้กลบนรถลาก,Review,,
 10002269,Card Name,Card #202511 (Expansion / Leader / Token),Boiling Oil,น้ำมันเดือด,Review,,
-10002272,Card Name,Card #202512 (Expansion / Leader / Token),Mask of Uroboros,หน้ากาก Uroboros,Review,,
-10002275,Card Name,Card #202513 (Expansion / Leader / Token),In Gedyneith's Shadow,ใต้เงา Gedyneith,Review,,
+10002272,Card Name,Card #202512 (Expansion / Leader / Token),Mask of Uroboros,หน้ากากอูโรโบรอส,Review,,
+10002275,Card Name,Card #202513 (Expansion / Leader / Token),In Gedyneith's Shadow,ใต้เงาเกดิดเนธ,Review,,
 10002278,Card Name,Card #202514 (Expansion / Leader / Token),Crowmother,มารดากา,Review,,
 10002281,Card Name,Card #202515 (Expansion / Leader / Token),Gigascorpion Decoction,ยาต้มแมงป่องยักษ์,Review,,
-10002284,Card Name,Card #202516 (Expansion / Leader / Token),Axel Three-Eyes,Axel สามตา,Review,,
+10002284,Card Name,Card #202516 (Expansion / Leader / Token),Axel Three-Eyes,แอกเซลสามตา,Review,,
 10002287,Card Name,Card #202517 (Expansion / Leader / Token),Crow Clan Druid,ดรูอิดตระกูลกา,Review,,
 10002290,Card Name,Card #202518 (Expansion / Leader / Token),Crow Clan Preacher,นักเทศน์ตระกูลกา,Review,,
 10002293,Card Name,Card #202520 (Expansion / Leader / Token),Crow's-eye Rhizome,เหง้าตากา,Review,,
@@ -774,23 +774,23 @@
 10002317,Card Name,Card #202529 (Expansion / Leader / Token),Desert Banshee,แบนชีทะเลทราย,Review,,
 10002320,Card Name,Card #202530 (Expansion / Leader / Token),Noonwraith,ผีเที่ยง,Review,,
 10002323,Card Name,Card #202531 (Expansion / Leader / Token),Nightwraith,ผีราตรี,Review,,
-10002326,Card Name,Card #202532 (Expansion / Leader / Token),Aen Seidhe Saber,ดาบ Aen Seidhe,Review,,
-10002329,Card Name,Card #202533 (Expansion / Leader / Token),Etriel,Etriel,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10002332,Card Name,Card #202534 (Expansion / Leader / Token),Muirlega,Muirlega,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10002335,Card Name,Card #202535 (Expansion / Leader / Token),Vernossiel,Vernossiel,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10002326,Card Name,Card #202532 (Expansion / Leader / Token),Aen Seidhe Saber,ดาบเอ็นไซเด้,Review,,
+10002329,Card Name,Card #202533 (Expansion / Leader / Token),Etriel,เอทริเอล,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10002332,Card Name,Card #202534 (Expansion / Leader / Token),Muirlega,มัวร์เลกา,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10002335,Card Name,Card #202535 (Expansion / Leader / Token),Vernossiel,เวอร์นอสซีเอล,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10002338,Card Name,Card #202536 (Expansion / Leader / Token),Feign Death,แกล้งตาย,Review,,
-10002341,Card Name,Card #202537 (Expansion / Leader / Token),Vernossiel's Commando,คอมมานโด Vernossiel,Review,,ย่อชื่อให้พอดีช่องการ์ด
-10002344,Card Name,Card #202538 (Expansion / Leader / Token),Vrihedd Saboteur,ผู้ก่อวินาศกรรม Vrihedd,Review,,
+10002341,Card Name,Card #202537 (Expansion / Leader / Token),Vernossiel's Commando,คอมมานโดเวอร์นอสซีเอล,Review,,ย่อชื่อให้พอดีช่องการ์ด
+10002344,Card Name,Card #202538 (Expansion / Leader / Token),Vrihedd Saboteur,ผู้ก่อวินาศกรรมวรีเฮดด์,Review,,
 10002347,Card Name,Card #202539 (Expansion / Leader / Token),Nature's Rebuke,การลงโทษของธรรมชาติ,Review,,
 10002350,Card Name,Card #202540 (Expansion / Leader / Token),Trained Hawk,เหยี่ยวฝึกแล้ว,Review,,
 10002353,Card Name,Card #202542 (Expansion / Leader / Token),Collar,ปลอกคอ,Review,,
-10002356,Card Name,Card #202543 (Expansion / Leader / Token),Vincent van Moorlehem,Vincent van Moorlehem,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10002356,Card Name,Card #202543 (Expansion / Leader / Token),Vincent van Moorlehem,วินเซนต์ฟานมอร์เลเฮม,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10002359,Card Name,Card #202544 (Expansion / Leader / Token),Masquerade Ball,งานเลี้ยงสวมหน้ากาก,Review,,
-10002362,Card Name,Card #202545 (Expansion / Leader / Token),Philippe van Moorlehem,Philippe van Moorlehem,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10002365,Card Name,Card #202546 (Expansion / Leader / Token),Van Moorlehem's Cupbearer,คนรินเหล้า van Moorlehem,Review,,ย่อชื่อให้พอดีช่องการ์ด
-10002368,Card Name,Card #202547 (Expansion / Leader / Token),Van Moorlehem Hunter,นายพราน van Moorlehem,Review,,
+10002362,Card Name,Card #202545 (Expansion / Leader / Token),Philippe van Moorlehem,ฟิลิปป์ฟานมอร์เลเฮม,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10002365,Card Name,Card #202546 (Expansion / Leader / Token),Van Moorlehem's Cupbearer,คนรินเหล้าฟานมอร์เลเฮม,Review,,ย่อชื่อให้พอดีช่องการ์ด
+10002368,Card Name,Card #202547 (Expansion / Leader / Token),Van Moorlehem Hunter,นายพรานฟานมอร์เลเฮม,Review,,
 10002371,Card Name,Card #202549 (Expansion / Leader / Token),Hunting Pack,ฝูงล่า,Review,,
-10002374,Card Name,Card #202550 (Expansion / Leader / Token),Van Moorlehem Servant,คนรับใช้ van Moorlehem,Review,,
+10002374,Card Name,Card #202550 (Expansion / Leader / Token),Van Moorlehem Servant,คนรับใช้ฟานมอร์เลเฮม,Review,,
 10002377,Card Name,Card #202551 (Expansion / Leader / Token),Thirsty Dame,สตรีกระหายเลือด,Review,,
 10002380,Card Name,Card #202566 (Expansion / Leader / Token),Lamp Djinn,จินน์ตะเกียง,Review,,
 10002383,Card Name,Card #202567 (Expansion / Leader / Token),Rat,หนู,Review,,
@@ -798,147 +798,147 @@
 10002389,Card Name,Card #202569 (Expansion / Leader / Token),Desert Treasure,สมบัติทะเลทราย,Review,,
 10002391,Card Name,Card #202572 (Expansion / Leader / Token),Overwhelming Hunger,ความหิวโหยท่วมท้น,Review,,
 10002393,Card Name,Card #202573 (Expansion / Leader / Token),Imposter,ผู้แอบอ้าง,Review,,
-10002395,Card Name,Card #202575 (Expansion / Leader / Token),Mahakam Forge,โรงตีเหล็ก Mahakam,Review,,
+10002395,Card Name,Card #202575 (Expansion / Leader / Token),Mahakam Forge,โรงตีเหล็กมาฮากัม,Review,,
 10002397,Card Name,Card #202576 (Expansion / Leader / Token),Blaze of Glory,เพลิงเกียรติยศ,Review,,
 10002400,Card Name,Card #202592 (Expansion / Leader / Token),Master Mirror,จอมกระจก,Review,,
 10002403,Card Name,Card #202593 (Expansion / Leader / Token),Ethereal,ผู้ไร้ร่าง,Review,,
 10002406,Card Name,Card #202594 (Expansion / Leader / Token),Oneiromancy,เวททำนายฝัน,Review,,
-10002409,Card Name,Card #202595 (Expansion / Leader / Token),Siegfried of Denesle,Siegfried แห่ง Denesle,Review,,
+10002409,Card Name,Card #202595 (Expansion / Leader / Token),Siegfried of Denesle,ซิกฟรีดแห่งเดอเนล,Review,,
 10002412,Card Name,Card #202596 (Expansion / Leader / Token),Allgod,พระเจ้ารวม,Review,,
-10002415,Card Name,Card #202597 (Expansion / Leader / Token),Marlene de Trastamara,Marlene de Trastamara,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10002415,Card Name,Card #202597 (Expansion / Leader / Token),Marlene de Trastamara,มาร์ลีนเดอทรัสตามารา,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10002418,Card Name,Card #202598 (Expansion / Leader / Token),Pact,พันธสัญญา,Review,,
 10002421,Card Name,Card #202599 (Expansion / Leader / Token),Will o' the wisp,ผีไฟพเนจร,Review,,
 10002424,Card Name,Card #202600 (Expansion / Leader / Token),Squirrel,กระรอก,Review,,
 10002427,Card Name,Card #202601 (Expansion / Leader / Token),Offering,เครื่องสังเวย,Review,,
 10002430,Card Name,Card #202602 (Expansion / Leader / Token),Fortune Teller,หมอดู,Review,,
-10002433,Card Name,Card #202603 (Expansion / Leader / Token),Auberon: King,Auberon: ราชา,Review,,
-10002436,Card Name,Card #202604 (Expansion / Leader / Token),Auberon: Invader,Auberon: ผู้รุกราน,Review,,
-10002439,Card Name,Card #202605 (Expansion / Leader / Token),Auberon: Conqueror,Auberon: ผู้พิชิต,Review,,
-10002442,Card Name,Card #202606 (Expansion / Leader / Token),Eredin Bréacc Glas,Eredin Bréacc Glas,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10002445,Card Name,Card #202607 (Expansion / Leader / Token),Ard Gaeth,Ard Gaeth,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10002433,Card Name,Card #202603 (Expansion / Leader / Token),Auberon: King,ออเบอรอน: ราชา,Review,,
+10002436,Card Name,Card #202604 (Expansion / Leader / Token),Auberon: Invader,ออเบอรอน: ผู้รุกราน,Review,,
+10002439,Card Name,Card #202605 (Expansion / Leader / Token),Auberon: Conqueror,ออเบอรอน: ผู้พิชิต,Review,,
+10002442,Card Name,Card #202606 (Expansion / Leader / Token),Eredin Bréacc Glas,เอเรดินเบรคกลาส,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10002445,Card Name,Card #202607 (Expansion / Leader / Token),Ard Gaeth,อาร์ดเกธ,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10002448,Card Name,Card #202608 (Expansion / Leader / Token),Winter Queen,ราชินีเหมันต์,Review,,
 10002451,Card Name,Card #202609 (Expansion / Leader / Token),The Apiarian Phantom,ผีไร่น้ำผึ้ง,Review,,
 10002454,Card Name,Card #202610 (Expansion / Leader / Token),Red Riders,นักขี่สีแดง,Review,,
-10002457,Card Name,Card #202611 (Expansion / Leader / Token),Wild Hunt Bruiser,นักบุก Wild Hunt,Review,,
-10002460,Card Name,Card #202612 (Expansion / Leader / Token),Naglfar Crew,ลูกเรือ Naglfar,Review,,
-10002463,Card Name,Card #202613 (Expansion / Leader / Token),Naglfar Taskmaster,ผู้คุมงาน Naglfar,Review,,
-10002466,Card Name,Card #202614 (Expansion / Leader / Token),Aen Elle Conqueror,ผู้พิชิต Aen Elle,Review,,
-10002469,Card Name,Card #202615 (Expansion / Leader / Token),Harald an Craite,Harald an Craite,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10002472,Card Name,Card #202616 (Expansion / Leader / Token),Harald: Warmonger,Harald: ผู้กระหายสงคราม,Review,,
-10002475,Card Name,Card #202617 (Expansion / Leader / Token),Harald the Cripple,Harald ขาเป๋,Review,,
-10002478,Card Name,Card #202618 (Expansion / Leader / Token),Tyrggvi Tuirseach,Tyrggvi Tuirseach,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10002457,Card Name,Card #202611 (Expansion / Leader / Token),Wild Hunt Bruiser,นักบุกไวลด์ฮันต์,Review,,
+10002460,Card Name,Card #202612 (Expansion / Leader / Token),Naglfar Crew,ลูกเรือนากลฟาร์,Review,,
+10002463,Card Name,Card #202613 (Expansion / Leader / Token),Naglfar Taskmaster,ผู้คุมงานนากลฟาร์,Review,,
+10002466,Card Name,Card #202614 (Expansion / Leader / Token),Aen Elle Conqueror,ผู้พิชิตเอ็นเอลเล,Review,,
+10002469,Card Name,Card #202615 (Expansion / Leader / Token),Harald an Craite,ฮารัลด์อันไครต์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10002472,Card Name,Card #202616 (Expansion / Leader / Token),Harald: Warmonger,ฮารัลด์: ผู้กระหายสงคราม,Review,,
+10002475,Card Name,Card #202617 (Expansion / Leader / Token),Harald the Cripple,ฮารัลด์ขาเป๋,Review,,
+10002478,Card Name,Card #202618 (Expansion / Leader / Token),Tyrggvi Tuirseach,ทิร์กวีเทียร์เสค,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด | ตรวจทาน: แก้คำอ่านชื่อเฉพาะ (Tuirseach = เทียร์เสค)
 10002481,Card Name,Card #202619 (Expansion / Leader / Token),Blood Eagle,อินทรีเลือด,Review,,
-10002484,Card Name,Card #202620 (Expansion / Leader / Token),Skjordal Drummond,Skjordal Drummond,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10002487,Card Name,Card #202621 (Expansion / Leader / Token),Herkja Drummond,Herkja Drummond,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10002484,Card Name,Card #202620 (Expansion / Leader / Token),Skjordal Drummond,สเกียร์ดัลดรัมมอนด์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10002487,Card Name,Card #202621 (Expansion / Leader / Token),Herkja Drummond,แฮร์กยาดรัมมอนด์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10002490,Card Name,Card #202622 (Expansion / Leader / Token),War of Clans,สงครามตระกูล,Review,,
-10002493,Card Name,Card #202623 (Expansion / Leader / Token),Tuirseach Invader,ผู้รุกราน Tuirseach,Review,,
-10002496,Card Name,Card #202624 (Expansion / Leader / Token),An Craite Raiders,กองปล้น An Craite,Review,,
-10002499,Card Name,Card #202625 (Expansion / Leader / Token),Drummond Villager,ชาวบ้าน Drummond,Review,,
-10002502,Card Name,Card #202626 (Expansion / Leader / Token),Drummond Berserker,นักรบคลั่ง Drummond,Review,,
-10002505,Card Name,Card #202642 (Expansion / Leader / Token),Viraxas: Prince,Viraxas: เจ้าชาย,Review,,
-10002508,Card Name,Card #202643 (Expansion / Leader / Token),Viraxas: Outcast,Viraxas: ผู้ถูกขับ,Review,,
-10002511,Card Name,Card #202644 (Expansion / Leader / Token),Viraxas: King,Viraxas: ราชา,Review,,
-10002514,Card Name,Card #202645 (Expansion / Leader / Token),Ildiko,Ildiko,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10002493,Card Name,Card #202623 (Expansion / Leader / Token),Tuirseach Invader,ผู้รุกรานเทียร์เสค,Review,,ตรวจทาน: แก้คำอ่านชื่อเฉพาะ (Tuirseach = เทียร์เสค)
+10002496,Card Name,Card #202624 (Expansion / Leader / Token),An Craite Raiders,กองปล้นอันไครต์,Review,,
+10002499,Card Name,Card #202625 (Expansion / Leader / Token),Drummond Villager,ชาวบ้านดรัมมอนด์,Review,,
+10002502,Card Name,Card #202626 (Expansion / Leader / Token),Drummond Berserker,นักรบคลั่งดรัมมอนด์,Review,,
+10002505,Card Name,Card #202642 (Expansion / Leader / Token),Viraxas: Prince,วีรักซัส: เจ้าชาย,Review,,
+10002508,Card Name,Card #202643 (Expansion / Leader / Token),Viraxas: Outcast,วีรักซัส: ผู้ถูกขับ,Review,,
+10002511,Card Name,Card #202644 (Expansion / Leader / Token),Viraxas: King,วีรักซัส: ราชา,Review,,
+10002514,Card Name,Card #202645 (Expansion / Leader / Token),Ildiko,อิลดีโก,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10002517,Card Name,Card #202646 (Expansion / Leader / Token),Amphibious Assault,การบุกยกพลขึ้นบก,Review,,
-10002520,Card Name,Card #202647 (Expansion / Leader / Token),King Belohun,ราชา Belohun,Review,,
-10002523,Card Name,Card #202648 (Expansion / Leader / Token),Egmund,Egmund,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10002520,Card Name,Card #202647 (Expansion / Leader / Token),King Belohun,ราชาเบโลฮุน,Review,,
+10002523,Card Name,Card #202648 (Expansion / Leader / Token),Egmund,เอ็กมันด์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10002526,Card Name,Card #202649 (Expansion / Leader / Token),Smoke Them Out!,รมควันไล่!,Review,,
-10002529,Card Name,Card #202650 (Expansion / Leader / Token),Kerack Frigate,เรือฟริเกต Kerack,Review,,
-10002532,Card Name,Card #202651 (Expansion / Leader / Token),Kerack City Guard,ยามเมือง Kerack,Review,,
-10002535,Card Name,Card #202652 (Expansion / Leader / Token),Kerack Marine,นาวิก Kerack,Review,,
-10002538,Card Name,Card #202653 (Expansion / Leader / Token),Kerack Cutthroat,นักฆ่า Kerack,Review,,
+10002529,Card Name,Card #202650 (Expansion / Leader / Token),Kerack Frigate,เรือฟริเกตเคอแรก,Review,,
+10002532,Card Name,Card #202651 (Expansion / Leader / Token),Kerack City Guard,ยามเมืองเคอแรก,Review,,
+10002535,Card Name,Card #202652 (Expansion / Leader / Token),Kerack Marine,นาวิกเคอแรก,Review,,
+10002538,Card Name,Card #202653 (Expansion / Leader / Token),Kerack Cutthroat,นักฆ่าเคอแรก,Review,,
 10002541,Card Name,Card #202654 (Expansion / Leader / Token),Volunteer,อาสาสมัคร,Review,,
-10002544,Card Name,Card #202655 (Expansion / Leader / Token),Usurper: Officer,Usurper: นายทหาร,Review,,
-10002547,Card Name,Card #202656 (Expansion / Leader / Token),Usurper: General,Usurper: นายพล,Review,,
-10002550,Card Name,Card #202657 (Expansion / Leader / Token),Usurper: Emperor,Usurper: จักรพรรดิ,Review,,
-10002553,Card Name,Card #202658 (Expansion / Leader / Token),Braathens,Braathens,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10002544,Card Name,Card #202655 (Expansion / Leader / Token),Usurper: Officer,ผู้แย่งชิง: นายทหาร,Review,,ลูกเล่นคำ: แปลความหมาย ผู้แย่งชิง
+10002547,Card Name,Card #202656 (Expansion / Leader / Token),Usurper: General,ผู้แย่งชิง: นายพล,Review,,ลูกเล่นคำ: แปลความหมาย ผู้แย่งชิง
+10002550,Card Name,Card #202657 (Expansion / Leader / Token),Usurper: Emperor,ผู้แย่งชิง: จักรพรรดิ,Review,,ลูกเล่นคำ: แปลความหมาย ผู้แย่งชิง
+10002553,Card Name,Card #202658 (Expansion / Leader / Token),Braathens,บราเธนส์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10002556,Card Name,Card #202659 (Expansion / Leader / Token),Coup de Grâce,การประหารปิดท้าย,Review,,
-10002559,Card Name,Card #202660 (Expansion / Leader / Token),Fergus var Emreis,Fergus var Emreis,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10002562,Card Name,Card #202661 (Expansion / Leader / Token),Urcheon of Erlenwald,Urcheon แห่ง Erlenwald,Review,,
-10002565,Card Name,Card #202662 (Expansion / Leader / Token),Duny,Duny,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10002559,Card Name,Card #202660 (Expansion / Leader / Token),Fergus var Emreis,เฟอร์กัสวาเรมไรส์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด | ตรวจทาน: เขียน var Emreis เป็น วาเรมไรส์ ให้ตรงกันทั้งไฟล์
+10002562,Card Name,Card #202661 (Expansion / Leader / Token),Urcheon of Erlenwald,เออร์ชอนแห่งเออร์เลนวาลด์,Review,,
+10002565,Card Name,Card #202662 (Expansion / Leader / Token),Duny,ดูนี,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10002568,Card Name,Card #202663 (Expansion / Leader / Token),Amnesty,นิรโทษกรรม,Review,,
 10002571,Card Name,Card #202664 (Expansion / Leader / Token),Mage Torturer,จอมเวททรมาน,Review,,
 10002574,Card Name,Card #202665 (Expansion / Leader / Token),Seditious Aristocrats,ขุนนางกบฏ,Review,,
-10002577,Card Name,Card #202666 (Expansion / Leader / Token),Mage Infiltrator,จอมเวทแทรกซึม,Review,,
+10002577,Card Name,Card #202666 (Expansion / Leader / Token),Mage Infiltrator,จอมเวทผู้แทรกซึม,Review,,ตรวจทาน: ปรับคำต่อท้ายให้ตรงอภิธาน (Infiltrator = ผู้แทรกซึม)
 10002580,Card Name,Card #202667 (Expansion / Leader / Token),Angry Mob,ฝูงชนโกรธ,Review,,
 10002583,Card Name,Card #202669 (Expansion / Leader / Token),Operative,สายลับ,Review,,
-10002586,Card Name,Card #202670 (Expansion / Leader / Token),Eithné: Young Queen,Eithné: ราชินีสาว,Review,,
-10002589,Card Name,Card #202671 (Expansion / Leader / Token),Eithné: Mother,Eithné: มารดา,Review,,
-10002592,Card Name,Card #202672 (Expansion / Leader / Token),Eithné: Wrath of Brokilon,Eithné: พิโรธแห่ง Brokilon,Review,,
+10002586,Card Name,Card #202670 (Expansion / Leader / Token),Eithné: Young Queen,เอธเน่: ราชินีสาว,Review,,
+10002589,Card Name,Card #202671 (Expansion / Leader / Token),Eithné: Mother,เอธเน่: มารดา,Review,,
+10002592,Card Name,Card #202672 (Expansion / Leader / Token),Eithné: Wrath of Brokilon,เอธเน่: พิโรธแห่งโบรคิลอน,Review,,
 10002595,Card Name,Card #202673 (Expansion / Leader / Token),Forest Protector,ผู้พิทักษ์ป่า,Review,,
-10002598,Card Name,Card #202674 (Expansion / Leader / Token),Shaping Nature,การปรับแต่งธรรมชาติ,Review,,
-10002601,Card Name,Card #202675 (Expansion / Leader / Token),Freixenet,Freixenet,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10002604,Card Name,Card #202676 (Expansion / Leader / Token),Dunca,Dunca,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10002598,Card Name,Card #202674 (Expansion / Leader / Token),Shaping Nature,ปรับแต่งธรรมชาติ,Review,,ตรวจทาน: ปรับคำนำหน้าให้ตรงกันทั้งชุด
+10002601,Card Name,Card #202675 (Expansion / Leader / Token),Freixenet,เฟร็กซิเนต,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10002604,Card Name,Card #202676 (Expansion / Leader / Token),Dunca,ดุนกา,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10002607,Card Name,Card #202677 (Expansion / Leader / Token),Circle of Life,วัฏจักรชีวิต,Review,,
 10002610,Card Name,Card #202678 (Expansion / Leader / Token),Hamadryad,ฮามาดรายแอด,Review,,
-10002613,Card Name,Card #202679 (Expansion / Leader / Token),Duén Canell Guardian,ผู้พิทักษ์ Duén Canell,Review,,
+10002613,Card Name,Card #202679 (Expansion / Leader / Token),Duén Canell Guardian,ผู้พิทักษ์ดูเอนคาเนลล์,Review,,
 10002616,Card Name,Card #202680 (Expansion / Leader / Token),Oakcritters,สัตว์เล็กต้นโอ๊ก,Review,,
 10002619,Card Name,Card #202681 (Expansion / Leader / Token),Abandoned Girl,เด็กสาวผู้ถูกทอดทิ้ง,Review,,
 10002622,Card Name,Card #202682 (Expansion / Leader / Token),Young Dryad,ดรายแอดสาว,Review,,
 10002625,Card Name,Card #202683 (Expansion / Leader / Token),Wandering Treant,ตรีแอนท์พเนจร,Review,,
-10002628,Card Name,Card #202700 (Expansion / Leader / Token),Shaping Nature: Veil,การปรับแต่งธรรมชาติ: ม่าน,Review,,
-10002631,Card Name,Card #202701 (Expansion / Leader / Token),Shaping Nature: Boost,ปรับแต่งธรรมชาติ: เพิ่มพลัง,Review,,ย่อชื่อให้พอดีช่องการ์ด
-10002634,Card Name,Card #202702 (Expansion / Leader / Token),Shaping Nature: Vitality,การปรับแต่งธรรมชาติ: ชีวิตชีวา,Review,,
+10002628,Card Name,Card #202700 (Expansion / Leader / Token),Shaping Nature: Veil,ปรับแต่งธรรมชาติ: ม่าน,Review,,ตรวจทาน: ปรับคำนำหน้าให้ตรงกันทั้งชุด
+10002631,Card Name,Card #202701 (Expansion / Leader / Token),Shaping Nature: Boost,ปรับแต่งธรรมชาติ: เพิ่มพลัง,Review,,ย่อชื่อให้พอดีช่องการ์ด | ตรวจทาน: ปรับคำนำหน้าให้ตรงกันทั้งชุด + ย่อชื่อให้พอดีช่องการ์ด
+10002634,Card Name,Card #202702 (Expansion / Leader / Token),Shaping Nature: Vitality,ปรับแต่งธรรมชาติ: ชีวิตชีวา,Review,,ตรวจทาน: ปรับคำนำหน้าให้ตรงกันทั้งชุด + ย่อชื่อให้พอดีช่องการ์ด
 10002637,Card Name,Card #202703 (Expansion / Leader / Token),Red Riders: Precision,นักขี่สีแดง: แม่นยำ,Review,,
 10002640,Card Name,Card #202704 (Expansion / Leader / Token),Red Riders: Spread,นักขี่สีแดง: กระจาย,Review,,
-10002643,Card Name,Card #202705 (Expansion / Leader / Token),Dana Méadbh,Dana Méadbh,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10002643,Card Name,Card #202705 (Expansion / Leader / Token),Dana Méadbh,ดานาเมฟ,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10002646,Card Name,Card #202706 (Expansion / Leader / Token),Woodland Spirit,ภูตป่า,Review,,
-10002649,Card Name,Card #202707 (Expansion / Leader / Token),Morvran Voorhis,Morvran Voorhis,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10002652,Card Name,Card #202776 (Expansion / Leader / Token),Alzur,Alzur,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10002649,Card Name,Card #202707 (Expansion / Leader / Token),Morvran Voorhis,มอร์วรันวอร์ฮิส,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10002652,Card Name,Card #202776 (Expansion / Leader / Token),Alzur,อัลซูร์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10002655,Card Name,Card #202778 (Expansion / Leader / Token),Snowdrop,หยดน้ำค้าง,Review,,
-10002658,Card Name,Card #202779 (Expansion / Leader / Token),Cosimo Malaspina,Cosimo Malaspina,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10002661,Card Name,Card #202780 (Expansion / Leader / Token),Idarran of Ulivo,Idarran แห่ง Ulivo,Review,,
-10002664,Card Name,Card #202781 (Expansion / Leader / Token),Geralt: Quen,Geralt: Quen,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10002658,Card Name,Card #202779 (Expansion / Leader / Token),Cosimo Malaspina,โคซิโมมาลาสปินา,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10002661,Card Name,Card #202780 (Expansion / Leader / Token),Idarran of Ulivo,อิดาร์รันแห่งอูลิโว,Review,,
+10002664,Card Name,Card #202781 (Expansion / Leader / Token),Geralt: Quen,เกรัลต์: เควน,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10002667,Card Name,Card #202782 (Expansion / Leader / Token),Selective Mutation,การกลายพันธุ์คัดสรร,Review,,
 10002670,Card Name,Card #202783 (Expansion / Leader / Token),Triangle Within a Triangle,สามเหลี่ยมในสามเหลี่ยม,Review,,
-10002673,Card Name,Card #202784 (Expansion / Leader / Token),Berengar,Berengar,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10002676,Card Name,Card #202785 (Expansion / Leader / Token),Leo,Leo,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10002679,Card Name,Card #202786 (Expansion / Leader / Token),Maxii van Dekkar,Maxii van Dekkar,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10002673,Card Name,Card #202784 (Expansion / Leader / Token),Berengar,เบเรนการ์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10002676,Card Name,Card #202785 (Expansion / Leader / Token),Leo,ลีโอ,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10002679,Card Name,Card #202786 (Expansion / Leader / Token),Maxii van Dekkar,แม็กซีฟานเดคคาร์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10002682,Card Name,Card #202787 (Expansion / Leader / Token),Witcher Student,ศิษย์วิทเชอร์,Review,,
-10002685,Card Name,Card #202791 (Expansion / Leader / Token),Ivar Evil-Eye,Ivar ตาชั่ว,Review,,
+10002685,Card Name,Card #202791 (Expansion / Leader / Token),Ivar Evil-Eye,อีวาร์ตาอาฆาต,Review,,ปรับคำให้มีน้ำหนัก: ตาอาฆาต
 10002688,Card Name,Card #202792 (Expansion / Leader / Token),Vypper,ไวป์เปอร์,Review,,
-10002691,Card Name,Card #202793 (Expansion / Leader / Token),Gorthur Gvaed,Gorthur Gvaed,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10002694,Card Name,Card #202794 (Expansion / Leader / Token),Kolgrim,Kolgrim,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10002697,Card Name,Card #202795 (Expansion / Leader / Token),Warritt the All-Seeing,Warritt ผู้เห็นสิ้น,Review,,
+10002691,Card Name,Card #202793 (Expansion / Leader / Token),Gorthur Gvaed,กอร์เธอร์กเวลด์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10002694,Card Name,Card #202794 (Expansion / Leader / Token),Kolgrim,โคลกริม,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10002697,Card Name,Card #202795 (Expansion / Leader / Token),Warritt the All-Seeing,วาร์ริตต์ผู้เห็นทุกสิ่ง,Review,,ปรับคำให้อ่านลื่น: ผู้เห็นทุกสิ่ง
 10002700,Card Name,Card #202796 (Expansion / Leader / Token),Viper Witcher,วิทเชอร์งูพิษ,Review,,
 10002703,Card Name,Card #202797 (Expansion / Leader / Token),Viper Witcher Mentor,อาจารย์วิทเชอร์งูพิษ,Review,,
 10002706,Card Name,Card #202798 (Expansion / Leader / Token),Viper Witcher Alchemist,นักแปรธาตุวิทเชอร์งูพิษ,Review,,
 10002709,Card Name,Card #202799 (Expansion / Leader / Token),Viper Witcher Adept,ศิษย์วิทเชอร์งูพิษ,Review,,
 10002712,Card Name,Card #202800 (Expansion / Leader / Token),Coated Weapons,อาวุธชุบสาร,Review,,
-10002715,Card Name,Card #202801 (Expansion / Leader / Token),Gezras of Leyda,Gezras แห่ง Leyda,Review,,
+10002715,Card Name,Card #202801 (Expansion / Leader / Token),Gezras of Leyda,เกซราสแห่งเลย์ดา,Review,,
 10002718,Card Name,Card #202802 (Expansion / Leader / Token),Saber-Tooth Tiger,เสือเขี้ยวดาบ,Review,,
-10002721,Card Name,Card #202803 (Expansion / Leader / Token),Stygga Castle,ปราสาท Stygga,Review,,
-10002724,Card Name,Card #202804 (Expansion / Leader / Token),Brehen,Brehen,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10002727,Card Name,Card #202805 (Expansion / Leader / Token),Gaetan,Gaetan,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10002721,Card Name,Card #202803 (Expansion / Leader / Token),Stygga Castle,ปราสาทสติกกา,Review,,
+10002724,Card Name,Card #202804 (Expansion / Leader / Token),Brehen,เบรเฮน,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10002727,Card Name,Card #202805 (Expansion / Leader / Token),Gaetan,เกตัน,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10002730,Card Name,Card #202806 (Expansion / Leader / Token),Cat Witcher,วิทเชอร์แมว,Review,,
 10002733,Card Name,Card #202807 (Expansion / Leader / Token),Cat Witcher Mentor,อาจารย์วิทเชอร์แมว,Review,,
 10002736,Card Name,Card #202808 (Expansion / Leader / Token),Cat Witcher Saboteur,ผู้ก่อวินาศกรรมวิทเชอร์แมว,Review,,
 10002739,Card Name,Card #202809 (Expansion / Leader / Token),Cat Witcher Adept,ศิษย์วิทเชอร์แมว,Review,,
 10002742,Card Name,Card #202810 (Expansion / Leader / Token),Making a Bomb,การทำระเบิด,Review,,
-10002745,Card Name,Card #202811 (Expansion / Leader / Token),Arnaghad,Arnaghad,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10002745,Card Name,Card #202811 (Expansion / Leader / Token),Arnaghad,อาร์นากัด,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10002748,Card Name,Card #202812 (Expansion / Leader / Token),Dire Bear,หมีดุร้าย,Review,,
-10002751,Card Name,Card #202813 (Expansion / Leader / Token),Haern Caduch,Haern Caduch,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10002754,Card Name,Card #202814 (Expansion / Leader / Token),Gerd,Gerd,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10002757,Card Name,Card #202815 (Expansion / Leader / Token),Junod of Belhaven,Junod แห่ง Belhaven,Review,,
+10002751,Card Name,Card #202813 (Expansion / Leader / Token),Haern Caduch,แฮร์นคาดุช,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10002754,Card Name,Card #202814 (Expansion / Leader / Token),Gerd,เกิร์ด,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10002757,Card Name,Card #202815 (Expansion / Leader / Token),Junod of Belhaven,จูโนดแห่งเบลเฮเวน,Review,,
 10002760,Card Name,Card #202816 (Expansion / Leader / Token),Bear Witcher,วิทเชอร์หมี,Review,,
 10002763,Card Name,Card #202817 (Expansion / Leader / Token),Bear Witcher Mentor,อาจารย์วิทเชอร์หมี,Review,,
 10002766,Card Name,Card #202818 (Expansion / Leader / Token),Bear Witcher Quartermaster,พลาธิการวิทเชอร์หมี,Review,,
 10002769,Card Name,Card #202819 (Expansion / Leader / Token),Bear Witcher Adept,ศิษย์วิทเชอร์หมี,Review,,
 10002772,Card Name,Card #202820 (Expansion / Leader / Token),Armor Up,ใส่เกราะ,Review,,
-10002775,Card Name,Card #202821 (Expansion / Leader / Token),Erland of Larvik,Erland แห่ง Larvik,Review,,
+10002775,Card Name,Card #202821 (Expansion / Leader / Token),Erland of Larvik,เออร์แลนด์แห่งลาร์วิก,Review,,
 10002778,Card Name,Card #202822 (Expansion / Leader / Token),Archgriffin,อาร์ชกริฟฟิน,Review,,
-10002781,Card Name,Card #202823 (Expansion / Leader / Token),Kaer Seren,Kaer Seren,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10002784,Card Name,Card #202824 (Expansion / Leader / Token),Coën,Coën,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10002787,Card Name,Card #202825 (Expansion / Leader / Token),Keldar,Keldar,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10002781,Card Name,Card #202823 (Expansion / Leader / Token),Kaer Seren,แคร์เซเรน,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10002784,Card Name,Card #202824 (Expansion / Leader / Token),Coën,โคเอน,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10002787,Card Name,Card #202825 (Expansion / Leader / Token),Keldar,เคลดาร์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10002790,Card Name,Card #202826 (Expansion / Leader / Token),Griffin Witcher,วิทเชอร์กริฟฟิน,Review,,
 10002793,Card Name,Card #202827 (Expansion / Leader / Token),Griffin Witcher Mentor,อาจารย์วิทเชอร์กริฟฟิน,Review,,
 10002796,Card Name,Card #202828 (Expansion / Leader / Token),Griffin Witcher Ranger,พลพรานวิทเชอร์กริฟฟิน,Review,,
 10002799,Card Name,Card #202829 (Expansion / Leader / Token),Griffin Witcher Adept,ศิษย์วิทเชอร์กริฟฟิน,Review,,
 10002802,Card Name,Card #202830 (Expansion / Leader / Token),Target Practice,ฝึกยิงเป้า,Review,,
-10002805,Card Name,Card #202831 (Expansion / Leader / Token),Viy,Viy,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10002808,Card Name,Card #202832 (Expansion / Leader / Token),Koshchey,Koshchey,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10002811,Card Name,Card #202833 (Expansion / Leader / Token),Dol Dhu Lokke,Dol Dhu Lokke,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10002814,Card Name,Card #202834 (Expansion / Leader / Token),Idr,Idr,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10002805,Card Name,Card #202831 (Expansion / Leader / Token),Viy,วี,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10002808,Card Name,Card #202832 (Expansion / Leader / Token),Koshchey,คอชเชย์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10002811,Card Name,Card #202833 (Expansion / Leader / Token),Dol Dhu Lokke,ดอลดูล็อกเก้,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10002814,Card Name,Card #202834 (Expansion / Leader / Token),Idr,อิดร์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10002817,Card Name,Card #202835 (Expansion / Leader / Token),Wererat,หนูสมิง,Review,,
 10002820,Card Name,Card #202836 (Expansion / Leader / Token),Succubus,ซัคคิวบัส,Review,,
 10002823,Card Name,Card #202837 (Expansion / Leader / Token),Phooca,ฟูกา,Review,,
@@ -946,121 +946,121 @@
 10002829,Card Name,Card #202839 (Expansion / Leader / Token),Spontaneous Evolution,วิวัฒนาการทันที,Review,,
 10002832,Card Name,Card #202856 (Expansion / Leader / Token),Hybrid,ลูกผสม,Review,,
 10002835,Card Name,Card #202872 (Expansion / Leader / Token),Saber-Tooth Tiger: Stealth,เสือเขี้ยวดาบ: ซ่อนตัว,Review,,
-10002838,Card Name,Card #202879 (Expansion / Leader / Token),Madoc,Madoc,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10002841,Card Name,Card #202880 (Expansion / Leader / Token),Anna Henrietta,Anna Henrietta,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10002844,Card Name,Card #202881 (Expansion / Leader / Token),Emhyr var Emreis,Emhyr var Emreis,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10002847,Card Name,Card #202882 (Expansion / Leader / Token),Crach an Craite,Crach an Craite,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10002850,Card Name,Card #202883 (Expansion / Leader / Token),Eist Tuirseach,Eist Tuirseach,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10002853,Card Name,Card #202884 (Expansion / Leader / Token),Brouver Hoog,Brouver Hoog,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10002856,Card Name,Card #202885 (Expansion / Leader / Token),Eldain,Eldain,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10002859,Card Name,Card #202886 (Expansion / Leader / Token),King Foltest,ราชา Foltest,Review,,
-10002862,Card Name,Card #202887 (Expansion / Leader / Token),Queen Meve,ราชินี Meve,Review,,
-10002865,Card Name,Card #202888 (Expansion / Leader / Token),Dettlaff van der Eretein,Dettlaff van der Eretein,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10002838,Card Name,Card #202879 (Expansion / Leader / Token),Madoc,มาโดก,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10002841,Card Name,Card #202880 (Expansion / Leader / Token),Anna Henrietta,แอนนาเฮนเรียตตา,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10002844,Card Name,Card #202881 (Expansion / Leader / Token),Emhyr var Emreis,เอ็มฮีร์วาเรมไรส์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด | ตรวจทาน: เขียน var Emreis เป็น วาเรมไรส์ ให้ตรงกันทั้งไฟล์
+10002847,Card Name,Card #202882 (Expansion / Leader / Token),Crach an Craite,แครชอันไครต์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10002850,Card Name,Card #202883 (Expansion / Leader / Token),Eist Tuirseach,ไอส์ตเทียร์เสค,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด | ตรวจทาน: แก้คำอ่านชื่อเฉพาะ (Tuirseach = เทียร์เสค)
+10002853,Card Name,Card #202884 (Expansion / Leader / Token),Brouver Hoog,บรูเวอร์โฮก,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10002856,Card Name,Card #202885 (Expansion / Leader / Token),Eldain,เอลเดน,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10002859,Card Name,Card #202886 (Expansion / Leader / Token),King Foltest,ราชาโฟลเทสต์,Review,,
+10002862,Card Name,Card #202887 (Expansion / Leader / Token),Queen Meve,ราชินีเมเว่,Review,,
+10002865,Card Name,Card #202888 (Expansion / Leader / Token),Dettlaff van der Eretein,เดตต์ลาฟฟานเดอร์เอเรไทน์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10002868,Card Name,Card #202889 (Expansion / Leader / Token),Unseen Elder,ผู้อาวุโสไร้ร่าง,Review,,
-10002871,Card Name,Card #202905 (Expansion / Leader / Token),Rience,Rience,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10002871,Card Name,Card #202905 (Expansion / Leader / Token),Rience,เรียนซ์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10002874,Card Name,Card #202906 (Expansion / Leader / Token),Dead Man's Tongue,ลิ้นคนตาย,Review,,
 10002877,Card Name,Card #202907 (Expansion / Leader / Token),Blightmaker,ผู้สร้างความเน่าเปื่อย,Review,,
 10002880,Card Name,Card #202908 (Expansion / Leader / Token),Mage Assassin,จอมเวทนักฆ่า,Review,,
-10002883,Card Name,Card #202909 (Expansion / Leader / Token),Fulmar,Fulmar,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10002883,Card Name,Card #202909 (Expansion / Leader / Token),Fulmar,ฟุลมาร์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10002886,Card Name,Card #202910 (Expansion / Leader / Token),Bride of the Sea,เจ้าสาวแห่งทะเล,Review,,
-10002889,Card Name,Card #202911 (Expansion / Leader / Token),Melusine Cultist,สมาชิกลัทธิ Melusine,Review,,
+10002889,Card Name,Card #202911 (Expansion / Leader / Token),Melusine Cultist,สมาชิกลัทธิเมลูซีน,Review,,
 10002892,Card Name,Card #202912 (Expansion / Leader / Token),Tears of Siren,น้ำตาของไซเรน,Review,,
-10002895,Card Name,Card #202913 (Expansion / Leader / Token),Francesca Findabair,Francesca Findabair,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10002898,Card Name,Card #202914 (Expansion / Leader / Token),Vanadáin,Vanadáin,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10002901,Card Name,Card #202915 (Expansion / Leader / Token),Sorceress of Dol Blathanna,จอมเวทหญิงแห่ง Dol Blathanna,Review,,
-10002904,Card Name,Card #202916 (Expansion / Leader / Token),Whisperer of Dol Blathanna,ผู้กระซิบแห่ง Dol Blathanna,Review,,
-10002907,Card Name,Card #202917 (Expansion / Leader / Token),Gerhart of Aelle,Gerhart แห่ง Aelle,Review,,
-10002910,Card Name,Card #202918 (Expansion / Leader / Token),Istredd,Istredd,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10002895,Card Name,Card #202913 (Expansion / Leader / Token),Francesca Findabair,ฟรานเชสกาฟินดาแบร์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10002898,Card Name,Card #202914 (Expansion / Leader / Token),Vanadáin,วานาดาอิน,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10002901,Card Name,Card #202915 (Expansion / Leader / Token),Sorceress of Dol Blathanna,จอมเวทหญิงแห่งดอลบลาธันนา,Review,,
+10002904,Card Name,Card #202916 (Expansion / Leader / Token),Whisperer of Dol Blathanna,ผู้กระซิบแห่งดอลบลาธันนา,Review,,
+10002907,Card Name,Card #202917 (Expansion / Leader / Token),Gerhart of Aelle,เกอร์ฮาร์ตแห่งแอลเล,Review,,
+10002910,Card Name,Card #202918 (Expansion / Leader / Token),Istredd,อิสเทรดด์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10002913,Card Name,Card #202919 (Expansion / Leader / Token),Casting Contest,การประกวดร่ายเวท,Review,,
-10002916,Card Name,Card #202920 (Expansion / Leader / Token),Ban Ard Student,ศิษย์ Ban Ard,Review,,
+10002916,Card Name,Card #202920 (Expansion / Leader / Token),Ban Ard Student,ศิษย์แบนอาร์ด,Review,,
 10002919,Card Name,Card #202921 (Expansion / Leader / Token),She Who Knows,ผู้หยั่งรู้,Review,,
 10002922,Card Name,Card #202922 (Expansion / Leader / Token),Rat Catcheress,นางจับหนู,Review,,
-10002925,Card Name,Card #202923 (Expansion / Leader / Token),Gan Ceann,Gan Ceann,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10002925,Card Name,Card #202923 (Expansion / Leader / Token),Gan Ceann,แกนเคียนน์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10002928,Card Name,Card #202924 (Expansion / Leader / Token),Witch Apprentice,ศิษย์แม่มด,Review,,
 10002931,Card Name,Card #202930 (Expansion / Leader / Token),Teleportation,การย้ายมิติ,Review,,
 10002934,Card Name,Card #202931 (Expansion / Leader / Token),Megascope,เมกาสโคป,Review,,
 10002937,Card Name,Card #202941 (Expansion / Leader / Token),Left Fucking Flank,กองปีกซ้ายบ้าเอ๊ย,Review,,
 10002940,Card Name,Card #202942 (Expansion / Leader / Token),Right Fucking Flank,กองปีกขวาบ้าเอ๊ย,Review,,
-10002943,Card Name,Card #202943 (Expansion / Leader / Token),Artaud Terranova,Artaud Terranova,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10002943,Card Name,Card #202943 (Expansion / Leader / Token),Artaud Terranova,อาร์โตเทอร์ราโนวา,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10002946,Card Name,Card #202953 (Expansion / Leader / Token),Sunset Wanderers,พเนจรยามตะวันตกดิน,Review,,
-10002949,Card Name,Card #202978 (Expansion / Leader / Token),Fercart,Fercart,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10002949,Card Name,Card #202978 (Expansion / Leader / Token),Fercart,เฟอร์คาร์ต,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10002952,Card Name,Card #202979 (Expansion / Leader / Token),Master of Puppets,จอมเชิดหุ่น,Review,,
-10002955,Card Name,Card #202980 (Expansion / Leader / Token),Thanedd Turncoat,คนทรยศ Thanedd,Review,,
-10002958,Card Name,Card #202981 (Expansion / Leader / Token),Melusine,Melusine,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10002955,Card Name,Card #202980 (Expansion / Leader / Token),Thanedd Turncoat,คนทรยศธาเนดด์,Review,,
+10002958,Card Name,Card #202981 (Expansion / Leader / Token),Melusine,เมลูซีน,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10002961,Card Name,Card #202982 (Expansion / Leader / Token),Offering to the Sea,เครื่องสังเวยแด่ทะเล,Review,,
-10002964,Card Name,Card #202983 (Expansion / Leader / Token),Havfrue Singer,นักร้อง Havfrue,Review,,
+10002964,Card Name,Card #202983 (Expansion / Leader / Token),Havfrue Singer,นักร้องฮาวฟรู,Review,,ตรวจทาน: แก้คำอ่านชื่อเฉพาะ
 10002967,Card Name,Card #202984 (Expansion / Leader / Token),Hermit,ฤๅษี,Review,,
-10002970,Card Name,Card #202985 (Expansion / Leader / Token),Simlas Finn aep Dabairr,Simlas Finn aep Dabairr,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10002973,Card Name,Card #202986 (Expansion / Leader / Token),Saov Ainmhi'dh,Saov Ainmhi'dh,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10002970,Card Name,Card #202985 (Expansion / Leader / Token),Simlas Finn aep Dabairr,ซิมลาสฟินน์เอปดาแบร์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10002973,Card Name,Card #202986 (Expansion / Leader / Token),Saov Ainmhi'dh,ซอฟแอนวี,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10002976,Card Name,Card #202987 (Expansion / Leader / Token),Orb of Insight,ลูกแก้วหยั่งรู้,Review,,
 10002979,Card Name,Card #202988 (Expansion / Leader / Token),Elven Seer,ผู้หยั่งเห็นเอลฟ์,Review,,
-10002982,Card Name,Card #202989 (Expansion / Leader / Token),Tissaia de Vries,Tissaia de Vries,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10002985,Card Name,Card #202990 (Expansion / Leader / Token),Leticia Charbonneau,Leticia Charbonneau,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10002982,Card Name,Card #202989 (Expansion / Leader / Token),Tissaia de Vries,ทิสไซอาเดอฟรีส์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10002985,Card Name,Card #202990 (Expansion / Leader / Token),Leticia Charbonneau,เลติเซียชาร์บอนโน,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10002988,Card Name,Card #202991 (Expansion / Leader / Token),Practice Makes Perfect,ฝึกฝนจนเชี่ยวชาญ,Review,,
-10002991,Card Name,Card #202992 (Expansion / Leader / Token),Aretuza Student,ศิษย์ Aretuza,Review,,
+10002991,Card Name,Card #202992 (Expansion / Leader / Token),Aretuza Student,ศิษย์อาเรทูซา,Review,,
 10002994,Card Name,Card #202993 (Expansion / Leader / Token),Bloody Mistress,นายหญิงเลือด,Review,,
-10002997,Card Name,Card #202994 (Expansion / Leader / Token),Gernichora,Gernichora,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10003000,Card Name,Card #202995 (Expansion / Leader / Token),Mammuna,Mammuna,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10002997,Card Name,Card #202994 (Expansion / Leader / Token),Gernichora,เกอร์นิโครา,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10003000,Card Name,Card #202995 (Expansion / Leader / Token),Mammuna,แมมมูนา,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10003003,Card Name,Card #202996 (Expansion / Leader / Token),Selfeater,ผู้กลืนตัวเอง,Review,,
 10003006,Card Name,Card #202997 (Expansion / Leader / Token),Bleeding Effigy,รูปปั้นเลือดไหล,Review,,
 10003009,Card Name,Card #203002 (Expansion / Leader / Token),Bearification,การกลายเป็นหมี,Review,,
-10003012,Card Name,Card #203003 (Expansion / Leader / Token),Dwimveandra,Dwimveandra,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10003015,Card Name,Card #203021 (Expansion / Leader / Token),Saov Ainmhi'dh: Unity,Saov Ainmhi'dh: เอกภาพ,Review,,
-10003018,Card Name,Card #203037 (Expansion / Leader / Token),Vilgefortz: Renegade,Vilgefortz: ผู้ทรยศ,Review,,
-10003021,Card Name,Card #203038 (Expansion / Leader / Token),Lydia van Bredevoort,Lydia van Bredevoort,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10003012,Card Name,Card #203003 (Expansion / Leader / Token),Dwimveandra,ดวินเวียนดรา,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10003015,Card Name,Card #203021 (Expansion / Leader / Token),Saov Ainmhi'dh: Unity,ซอฟแอนวี: เอกภาพ,Review,,
+10003018,Card Name,Card #203037 (Expansion / Leader / Token),Vilgefortz: Renegade,วิลเกฟอร์ตซ์: ผู้ทรยศ,Review,,
+10003021,Card Name,Card #203038 (Expansion / Leader / Token),Lydia van Bredevoort,ลิเดียฟานเบรเดอวอร์ท,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10003024,Card Name,Card #203039 (Expansion / Leader / Token),Imperial Practitioner,ผู้ปฏิบัติการจักรวรรดิ,Review,,
 10003027,Card Name,Card #203040 (Expansion / Leader / Token),Illusionist,จอมลวงตา,Review,,
-10003030,Card Name,Card #203041 (Expansion / Leader / Token),Fucusya,Fucusya,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10003033,Card Name,Card #203042 (Expansion / Leader / Token),Rioghan the Undying,Rioghan ผู้อมตะ,Review,,
+10003030,Card Name,Card #203041 (Expansion / Leader / Token),Fucusya,ฟูคูสยา,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10003033,Card Name,Card #203042 (Expansion / Leader / Token),Rioghan the Undying,ริโอคานผู้อมตะ,Review,,
 10003036,Card Name,Card #203043 (Expansion / Leader / Token),Messenger of the Sea,ผู้ส่งสารแห่งทะเล,Review,,
-10003039,Card Name,Card #203044 (Expansion / Leader / Token),Little Havfrue,Havfrue น้อย,Review,,
-10003042,Card Name,Card #203045 (Expansion / Leader / Token),Filavandrel aén Fidháil,Filavandrel aén Fidháil,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10003045,Card Name,Card #203046 (Expansion / Leader / Token),Torque,Torque,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10003039,Card Name,Card #203044 (Expansion / Leader / Token),Little Havfrue,ฮาวฟรูน้อย,Review,,ตรวจทาน: แก้คำอ่านชื่อเฉพาะ
+10003042,Card Name,Card #203045 (Expansion / Leader / Token),Filavandrel aén Fidháil,ฟิลาวันเดรลแอนฟิดฮาอิล,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10003045,Card Name,Card #203046 (Expansion / Leader / Token),Torque,ตอร์ก,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10003048,Card Name,Card #203047 (Expansion / Leader / Token),Bountiful Harvest,การเก็บเกี่ยวมั่งคั่ง,Review,,
 10003051,Card Name,Card #203048 (Expansion / Leader / Token),Watcher of the Valley,ผู้เฝ้าหุบเขา,Review,,
 10003054,Card Name,Card #203049 (Expansion / Leader / Token),Chapter of Wizards,คณะจอมเวท,Review,,
-10003057,Card Name,Card #203050 (Expansion / Leader / Token),Raffard’s Vengeance,การล้างแค้นของ Raffard,Review,,
+10003057,Card Name,Card #203050 (Expansion / Leader / Token),Raffard’s Vengeance,การล้างแค้นของราฟฟาร์ด,Review,,
 10003060,Card Name,Card #203051 (Expansion / Leader / Token),Alumni,ศิษย์เก่า,Review,,
 10003063,Card Name,Card #203052 (Expansion / Leader / Token),Meditating Mage,จอมเวทนั่งสมาธิ,Review,,
-10003066,Card Name,Card #203053 (Expansion / Leader / Token),Yaga,Yaga,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10003066,Card Name,Card #203053 (Expansion / Leader / Token),Yaga,ยากา,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10003069,Card Name,Card #203054 (Expansion / Leader / Token),Witches' Sabbath,วันชุมนุมแม่มด,Review,,
 10003072,Card Name,Card #203055 (Expansion / Leader / Token),Incubus,อินคิวบัส,Review,,
 10003075,Card Name,Card #203056 (Expansion / Leader / Token),Lesser Witch,แม่มดชั้นผู้น้อย,Review,,
 10003078,Card Name,Card #203061 (Expansion / Leader / Token),The Mushy Truffle,เห็ดทรัฟเฟิลนุ่ม,Review,,
-10003081,Card Name,Card #203062 (Expansion / Leader / Token),Alissa Henson,Alissa Henson,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10003081,Card Name,Card #203062 (Expansion / Leader / Token),Alissa Henson,อลิสสาเฮนสัน,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10003084,Card Name,Card #203063 (Expansion / Leader / Token),The Eternal Eclipse,สุริยคราสนิรันดร์,Review,,
 10003087,Card Name,Card #203064 (Expansion / Leader / Token),Master of Ceremonies,พิธีกร,Review,,
 10003090,Card Name,Card #203065 (Expansion / Leader / Token),Eternal Eclipse Deacon,มัคนายกสุริยคราสนิรันดร์,Review,,
 10003093,Card Name,Card #203066 (Expansion / Leader / Token),Eternal Eclipse Initiate,ผู้เริ่มสุริยคราสนิรันดร์,Review,,
 10003096,Card Name,Card #203067 (Expansion / Leader / Token),Endless Voyage,การเดินเรือไม่สิ้นสุด,Review,,
-10003099,Card Name,Card #203068 (Expansion / Leader / Token),Bjorn Stormursson,Bjorn Stormursson,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10003099,Card Name,Card #203068 (Expansion / Leader / Token),Bjorn Stormursson,บียอร์นสตอร์มูร์สัน,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10003102,Card Name,Card #203069 (Expansion / Leader / Token),Deranged Corsair,โจรสลัดคลั่ง,Review,,
 10003105,Card Name,Card #203070 (Expansion / Leader / Token),Seagull,นกนางนวล,Review,,
-10003108,Card Name,Card #203071 (Expansion / Leader / Token),Mysteries of Loc Feainn,ความลึกลับแห่ง Loc Feainn,Review,,
-10003111,Card Name,Card #203072 (Expansion / Leader / Token),Lake Guardian: Dusk Aspect,ผู้พิทักษ์ทะเลสาบ: ร่างพลบค่ำ,Review,,
-10003114,Card Name,Card #203073 (Expansion / Leader / Token),Antherion,Antherion,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10003108,Card Name,Card #203071 (Expansion / Leader / Token),Mysteries of Loc Feainn,ความลึกลับแห่งล็อกเฟนน์,Review,,
+10003111,Card Name,Card #203072 (Expansion / Leader / Token),Lake Guardian: Dusk Aspect,ผู้พิทักษ์ทะเลสาบ: พลบค่ำ,Review,,ตรวจทาน: ย่อชื่อให้พอดีช่องการ์ด
+10003114,Card Name,Card #203073 (Expansion / Leader / Token),Antherion,แอนธีเรียน,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10003117,Card Name,Card #203074 (Expansion / Leader / Token),Chameleon,คามีเลียน,Review,,
 10003120,Card Name,Card #203075 (Expansion / Leader / Token),Damsel in Distress,สตรีตกทุกข์,Review,,
 10003123,Card Name,Card #203076 (Expansion / Leader / Token),The Maiden's Shield,โล่ของหญิงสาว,Review,,
-10003126,Card Name,Card #203077 (Expansion / Leader / Token),Bronwen the Bold,Bronwen ผู้กล้า,Review,,
+10003126,Card Name,Card #203077 (Expansion / Leader / Token),Bronwen the Bold,บรอนเวนผู้กล้า,Review,,
 10003129,Card Name,Card #203078 (Expansion / Leader / Token),Knight-Errant,อัศวินพเนจร,Review,,
 10003132,Card Name,Card #203079 (Expansion / Leader / Token),Squire,ผู้ติดตามอัศวิน,Review,,
 10003135,Card Name,Card #203080 (Expansion / Leader / Token),The Manor’s Dark Secret,ความลับมืดของคฤหาสน์,Review,,
 10003138,Card Name,Card #203081 (Expansion / Leader / Token),Sir Scratch-a-Lot,เซอร์ข่วนเก่ง,Review,,
 10003141,Card Name,Card #203082 (Expansion / Leader / Token),Cursed Damsel,สตรีต้องสาป,Review,,
 10003144,Card Name,Card #203083 (Expansion / Leader / Token),Orchard Mantrap,กับดักสวนผลไม้,Review,,
-10003147,Card Name,Card #203088 (Expansion / Leader / Token),Renfri,Renfri,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10003150,Card Name,Card #203089 (Expansion / Leader / Token),Renfri's Gang,แก๊งของ Renfri,Review,,
-10003153,Card Name,Card #203090 (Expansion / Leader / Token),Saskia: Commander,Saskia: ผู้บัญชาการ,Review,,
-10003156,Card Name,Card #203091 (Expansion / Leader / Token),King Radovid V,ราชา Radovid V,Review,,
-10003159,Card Name,Card #203092 (Expansion / Leader / Token),Jan Calveit,Jan Calveit,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10003147,Card Name,Card #203088 (Expansion / Leader / Token),Renfri,เรนฟรี,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10003150,Card Name,Card #203089 (Expansion / Leader / Token),Renfri's Gang,แก๊งของเรนฟรี,Review,,
+10003153,Card Name,Card #203090 (Expansion / Leader / Token),Saskia: Commander,ซัสเกีย: ผู้บัญชาการ,Review,,
+10003156,Card Name,Card #203091 (Expansion / Leader / Token),King Radovid V,ราชาราดอวิดที่ 5,Review,,
+10003159,Card Name,Card #203092 (Expansion / Leader / Token),Jan Calveit,ยานคาลเวต,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10003162,Card Name,Card #203093 (Expansion / Leader / Token),Arachas Queen,ราชินีอาราคาส,Review,,
-10003165,Card Name,Card #203094 (Expansion / Leader / Token),Ardal aep Dahy,Ardal aep Dahy,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10003168,Card Name,Card #203095 (Expansion / Leader / Token),King Bran,ราชา Bran,Review,,
-10003171,Card Name,Card #203096 (Expansion / Leader / Token),Cerys: Fearless,Cerys: ผู้ไม่กลัว,Review,,
-10003174,Card Name,Card #203097 (Expansion / Leader / Token),Milva: Sharpshooter,Milva: พลแม่นธนู,Review,,
-10003177,Card Name,Card #203098 (Expansion / Leader / Token),King Henselt,ราชา Henselt,Review,,
-10003180,Card Name,Card #203099 (Expansion / Leader / Token),Regis: Reborn,Regis: คืนชีพ,Review,,
+10003165,Card Name,Card #203094 (Expansion / Leader / Token),Ardal aep Dahy,อาร์ดัลเอปดาฮี,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10003168,Card Name,Card #203095 (Expansion / Leader / Token),King Bran,ราชาบราน,Review,,
+10003171,Card Name,Card #203096 (Expansion / Leader / Token),Cerys: Fearless,เซริส: ผู้ไม่กลัว,Review,,
+10003174,Card Name,Card #203097 (Expansion / Leader / Token),Milva: Sharpshooter,มิลวา: พลแม่นธนู,Review,,
+10003177,Card Name,Card #203098 (Expansion / Leader / Token),King Henselt,ราชาเฮนเซลต์,Review,,
+10003180,Card Name,Card #203099 (Expansion / Leader / Token),Regis: Reborn,เรจิส: คืนชีพ,Review,,
 10003183,Card Name,Card #203102 (Expansion / Leader / Token),Aerondight,แอรอนไดท์,Review,,
 10003186,Card Name,Card #203103 (Expansion / Leader / Token),Arcane Tome,ตำราเวท,Review,,
 10003189,Card Name,Card #203104 (Expansion / Leader / Token),Mysterious Puzzle Box,กล่องปริศนาลึกลับ,Review,,
@@ -1083,112 +1083,126 @@
 10003240,Card Name,Card #203123 (Expansion / Leader / Token),Golden Nekker,เนกเกอร์ทอง,Review,,
 10003243,Card Name,Card #203124 (Expansion / Leader / Token),Thing from the Box,สิ่งจากกล่อง,Review,,
 10003246,Card Name,Card #203125 (Expansion / Leader / Token),Red Riders: Charge,นักขี่สีแดง: สะสมพลัง,Review,,
-10003249,Card Name,Card #203126 (Expansion / Leader / Token),Bjorn's Drakkar,เรือดรักการ์ของ Bjorn,Review,,
-10003252,Card Name,Card #203127 (Expansion / Leader / Token),Lake Guardian: Dawn Aspect,ผู้พิทักษ์ทะเลสาบ: ร่างรุ่งอรุณ,Review,,
-10003255,Card Name,Card #203141 (Expansion / Leader / Token),Beauclair,Beauclair,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10003258,Card Name,Card #203142 (Expansion / Leader / Token),Guillaume de Launfal,Guillaume de Launfal,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10003249,Card Name,Card #203126 (Expansion / Leader / Token),Bjorn's Drakkar,เรือดรักการ์ของบียอร์น,Review,,
+10003252,Card Name,Card #203127 (Expansion / Leader / Token),Lake Guardian: Dawn Aspect,ผู้พิทักษ์ทะเลสาบ: รุ่งอรุณ,Review,,ตรวจทาน: ย่อชื่อให้พอดีช่องการ์ด
+10003255,Card Name,Card #203141 (Expansion / Leader / Token),Beauclair,โบแคลร์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10003258,Card Name,Card #203142 (Expansion / Leader / Token),Guillaume de Launfal,กีโยมเดอลอนฟอล,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10003261,Card Name,Card #203143 (Expansion / Leader / Token),Buhurt,การประลองหมู่อัศวิน,Review,,
 10003264,Card Name,Card #203144 (Expansion / Leader / Token),Knight Challenger,อัศวินผู้ท้าชิง,Review,,
-10003267,Card Name,Card #203145 (Expansion / Leader / Token),Sove,Sove,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10003270,Card Name,Card #203146 (Expansion / Leader / Token),Ulula,Ulula,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10003267,Card Name,Card #203145 (Expansion / Leader / Token),Sove,โซฟ,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10003270,Card Name,Card #203146 (Expansion / Leader / Token),Ulula,อูลูลา,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10003273,Card Name,Card #203147 (Expansion / Leader / Token),Feral Bond,พันธะสัตว์ป่า,Review,,
-10003276,Card Name,Card #203148 (Expansion / Leader / Token),Brokvar Warrior,นักรบ Brokvar,Review,,
-10003279,Card Name,Card #203149 (Expansion / Leader / Token),Aucwenn,Aucwenn,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10003276,Card Name,Card #203148 (Expansion / Leader / Token),Brokvar Warrior,นักรบโบรควาร์,Review,,
+10003279,Card Name,Card #203149 (Expansion / Leader / Token),Aucwenn,ออควินน์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10003282,Card Name,Card #203150 (Expansion / Leader / Token),Frog Mating Season,ฤดูผสมพันธุ์กบ,Review,,
 10003285,Card Name,Card #203151 (Expansion / Leader / Token),Naiad Pondkeeper,นางน้ำผู้ดูแลสระ,Review,,
 10003288,Card Name,Card #203152 (Expansion / Leader / Token),Naiad Fledgling,นางน้ำฝึกหัด,Review,,
 10003291,Card Name,Card #203153 (Expansion / Leader / Token),Frog,กบ,Review,,
-10003294,Card Name,Card #203154 (Expansion / Leader / Token),Boholt,Boholt,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10003297,Card Name,Card #203155 (Expansion / Leader / Token),Kennet and Gar,Kennet และ Gar,Review,,
-10003300,Card Name,Card #203156 (Expansion / Leader / Token),Reaver Hunters,นายพราน Reaver,Review,,
-10003303,Card Name,Card #203157 (Expansion / Leader / Token),Reaver Scout,พลสำรวจ Reaver,Review,,
-10003306,Card Name,Card #203158 (Expansion / Leader / Token),Tir ná Lia,Tir ná Lia,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10003309,Card Name,Card #203159 (Expansion / Leader / Token),Caranthir: Golden Child,Caranthir: เด็กทอง,Review,,
-10003312,Card Name,Card #203160 (Expansion / Leader / Token),Aen Elle Aristocrat,ขุนนาง Aen Elle,Review,,
-10003315,Card Name,Card #203161 (Expansion / Leader / Token),Aen Elle Slave Trader,ค้าทาส Aen Elle,Review,,
-10003318,Card Name,Card #203166 (Expansion / Leader / Token),Yennefer: Illusionist,Yennefer: จอมลวงตา,Review,,
-10003321,Card Name,Card #203167 (Expansion / Leader / Token),Yennefer's Illusion,ภาพลวงของ Yennefer,Review,,
-10003324,Card Name,Card #203168 (Expansion / Leader / Token),Triss: Meteor Shower,Triss: ฝนดาวตก,Review,,
-10003327,Card Name,Card #203169 (Expansion / Leader / Token),Loc Feainn: Convergence,Loc Feainn: บรรจบ,Review,,
-10003330,Card Name,Card #203171 (Expansion / Leader / Token),Eltibald,Eltibald,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10003333,Card Name,Card #203187 (Expansion / Leader / Token),Skellige Wolves,หมาป่า Skellige,Review,,
+10003294,Card Name,Card #203154 (Expansion / Leader / Token),Boholt,โบฮอลต์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10003297,Card Name,Card #203155 (Expansion / Leader / Token),Kennet and Gar,เคนเนตและการ์,Review,,
+10003300,Card Name,Card #203156 (Expansion / Leader / Token),Reaver Hunters,นายพรานรีเวอร์,Review,,
+10003303,Card Name,Card #203157 (Expansion / Leader / Token),Reaver Scout,พลสำรวจรีเวอร์,Review,,
+10003306,Card Name,Card #203158 (Expansion / Leader / Token),Tir ná Lia,ทิร์นาลียา,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10003309,Card Name,Card #203159 (Expansion / Leader / Token),Caranthir: Golden Child,คารานเธียร์: เด็กทอง,Review,,
+10003312,Card Name,Card #203160 (Expansion / Leader / Token),Aen Elle Aristocrat,ขุนนางเอ็นเอลเล,Review,,
+10003315,Card Name,Card #203161 (Expansion / Leader / Token),Aen Elle Slave Trader,ค้าทาสเอ็นเอลเล,Review,,
+10003318,Card Name,Card #203166 (Expansion / Leader / Token),Yennefer: Illusionist,เยนเนเฟอร์: จอมลวงตา,Review,,
+10003321,Card Name,Card #203167 (Expansion / Leader / Token),Yennefer's Illusion,ภาพลวงของเยนเนเฟอร์,Review,,
+10003324,Card Name,Card #203168 (Expansion / Leader / Token),Triss: Meteor Shower,ทริส: ฝนดาวตก,Review,,
+10003327,Card Name,Card #203169 (Expansion / Leader / Token),Loc Feainn: Convergence,ล็อกเฟนน์: บรรจบ,Review,,
+10003330,Card Name,Card #203171 (Expansion / Leader / Token),Eltibald,เอลติบัลด์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10003333,Card Name,Card #203187 (Expansion / Leader / Token),Skellige Wolves,หมาป่าสเกลลิเก,Review,,
 10003336,Card Name,Card #203188 (Expansion / Leader / Token),Ace up the Sleeve,ไพ่ในแขนเสื้อ,Review,,
 10003339,Card Name,Card #203190 (Expansion / Leader / Token),Rock,ก้อนหิน,Review,,
-10003342,Card Name,Card #203191 (Expansion / Leader / Token),Ard Feainn,Ard Feainn,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10003345,Card Name,Card #203192 (Expansion / Leader / Token),Torres var Emreis: Founder,Torres var Emreis: ผู้ก่อตั้ง,Review,,
-10003348,Card Name,Card #203193 (Expansion / Leader / Token),Svalblod,Svalblod,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10003351,Card Name,Card #203194 (Expansion / Leader / Token),Tyr: Slayer of Yngvar,Tyr: ผู้สังหาร Yngvar,Review,,
-10003354,Card Name,Card #203195 (Expansion / Leader / Token),Dana Méadbh: Provider,Dana Méadbh: ผู้ประทาน,Review,,
-10003357,Card Name,Card #203196 (Expansion / Leader / Token),Quarixis,Quarixis,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10003360,Card Name,Card #203197 (Expansion / Leader / Token),Melitele,Melitele,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10003363,Card Name,Card #203198 (Expansion / Leader / Token),Temple of Melitele: Congregation,วิหาร Melitele: ชุมนุมศาสนิก,Review,,
-10003366,Card Name,Card #203199 (Expansion / Leader / Token),Dagon: Promised,Dagon: ผู้ได้รับสัญญา,Review,,
-10003369,Card Name,Card #203200 (Expansion / Leader / Token),Lilit's Omen,ลางร้ายของ Lilit,Review,,
-10003372,Card Name,Card #203203 (Expansion / Leader / Token),Masterful Sihil,Sihil ชั้นครู,Review,,
-10003375,Card Name,Card #203204 (Expansion / Leader / Token),Torres var Emreis: Highest Priest,Torres var Emreis: มหาปุโรหิต,Review,,
-10003378,Card Name,Card #203205 (Expansion / Leader / Token),Tyr: Master of An Skellig,Tyr: เจ้าแห่ง An Skellig,Review,,
-10003381,Card Name,Card #203206 (Expansion / Leader / Token),Dana Méadbh: Caretaker,Dana Méadbh: ผู้ดูแล,Review,,
-10003384,Card Name,Card #203207 (Expansion / Leader / Token),Temple of Melitele: Pilgrimage,วิหาร Melitele: แสวงบุญ,Review,,
-10003387,Card Name,Card #203208 (Expansion / Leader / Token),Dagon: Risen,Dagon: คืนชีพ,Review,,
+10003342,Card Name,Card #203191 (Expansion / Leader / Token),Ard Feainn,อาร์ดเฟนน์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10003345,Card Name,Card #203192 (Expansion / Leader / Token),Torres var Emreis: Founder,ทอร์เรสวาเรมไรส์: ผู้ก่อตั้ง,Review,,ตรวจทาน: ย่อชื่อให้พอดีช่องการ์ด
+10003348,Card Name,Card #203193 (Expansion / Leader / Token),Svalblod,สวาลบลอด,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10003351,Card Name,Card #203194 (Expansion / Leader / Token),Tyr: Slayer of Yngvar,ทีร์: ผู้สังหารยิงวาร์,Review,,
+10003354,Card Name,Card #203195 (Expansion / Leader / Token),Dana Méadbh: Provider,ดานาเมฟ: ผู้ประทาน,Review,,
+10003357,Card Name,Card #203196 (Expansion / Leader / Token),Quarixis,ควาริกซิส,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10003360,Card Name,Card #203197 (Expansion / Leader / Token),Melitele,เมลิเทเล,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10003363,Card Name,Card #203198 (Expansion / Leader / Token),Temple of Melitele: Congregation,วิหารเมลิเทเล: ชุมนุมศาสนิก,Review,,
+10003366,Card Name,Card #203199 (Expansion / Leader / Token),Dagon: Promised,ดากอน: ผู้ได้รับสัญญา,Review,,
+10003369,Card Name,Card #203200 (Expansion / Leader / Token),Lilit's Omen,ลางร้ายของลิลิธ,Review,,
+10003372,Card Name,Card #203203 (Expansion / Leader / Token),Masterful Sihil,สิฮิลชั้นครู,Review,,
+10003375,Card Name,Card #203204 (Expansion / Leader / Token),Torres var Emreis: Highest Priest,ทอร์เรสวาเรมไรส์: มหาปุโรหิต,Review,,ตรวจทาน: ย่อชื่อให้พอดีช่องการ์ด
+10003378,Card Name,Card #203205 (Expansion / Leader / Token),Tyr: Master of An Skellig,ทีร์: เจ้าแห่งอันสเกลลิก,Review,,
+10003381,Card Name,Card #203206 (Expansion / Leader / Token),Dana Méadbh: Caretaker,ดานาเมฟ: ผู้ดูแล,Review,,
+10003384,Card Name,Card #203207 (Expansion / Leader / Token),Temple of Melitele: Pilgrimage,วิหารเมลิเทเล: แสวงบุญ,Review,,
+10003387,Card Name,Card #203208 (Expansion / Leader / Token),Dagon: Risen,ดากอน: คืนชีพ,Review,,
 10003390,Card Name,Card #203210 (Expansion / Leader / Token),Abduction,การลักพาตัว,Review,,
-10003393,Card Name,Card #203211 (Expansion / Leader / Token),Sandor de Baccalà,Sandor de Baccalà,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10003393,Card Name,Card #203211 (Expansion / Leader / Token),Sandor de Baccalà,ซานดอร์เดอบัคคาลา,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10003396,Card Name,Card #203212 (Expansion / Leader / Token),Contaminator,ผู้ปนเปื้อน,Review,,
 10003399,Card Name,Card #203213 (Expansion / Leader / Token),Toxicologist,นักพิษวิทยา,Review,,
 10003402,Card Name,Card #203214 (Expansion / Leader / Token),Kraken,คราเคน,Review,,
 10003405,Card Name,Card #203215 (Expansion / Leader / Token),Kelpie,เคลปี,Review,,
 10003408,Card Name,Card #203216 (Expansion / Leader / Token),Sea Serpent,งูทะเล,Review,,
 10003411,Card Name,Card #203217 (Expansion / Leader / Token),Anglerfish,ปลาตกเบ็ด,Review,,
-10003414,Card Name,Card #203218 (Expansion / Leader / Token),Telianyn aep Collen,Telianyn aep Collen,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10003414,Card Name,Card #203218 (Expansion / Leader / Token),Telianyn aep Collen,เทเลียนินเอปคอลเลน,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10003417,Card Name,Card #203219 (Expansion / Leader / Token),The Heist,การปล้นครั้งใหญ่,Review,,
 10003420,Card Name,Card #203220 (Expansion / Leader / Token),Backup Plan,แผนสำรอง,Review,,
 10003423,Card Name,Card #203221 (Expansion / Leader / Token),Trickster,จอมกล,Review,,
-10003426,Card Name,Card #203222 (Expansion / Leader / Token),Sigismund Dijkstra,Sigismund Dijkstra,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10003429,Card Name,Card #203223 (Expansion / Leader / Token),Drakenborg,Drakenborg,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10003432,Card Name,Card #203224 (Expansion / Leader / Token),Redanian Secret Service,หน่วยข่าวลับ Redania,Review,,
-10003435,Card Name,Card #203225 (Expansion / Leader / Token),Redanian Agent,สายลับ Redania,Review,,
+10003426,Card Name,Card #203222 (Expansion / Leader / Token),Sigismund Dijkstra,ซิกিজมุนด์ไดก์สตรา,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10003429,Card Name,Card #203223 (Expansion / Leader / Token),Drakenborg,ดราเคนบอร์ก,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10003432,Card Name,Card #203224 (Expansion / Leader / Token),Redanian Secret Service,หน่วยข่าวลับเรดาเนีย,Review,,
+10003435,Card Name,Card #203225 (Expansion / Leader / Token),Redanian Agent,สายลับเรดาเนีย,Review,,
 10003438,Card Name,Card #203226 (Expansion / Leader / Token),Hive Mind,จิตหมู่,Review,,
 10003441,Card Name,Card #203227 (Expansion / Leader / Token),Acid Spit,การพ่นกรด,Review,,
 10003444,Card Name,Card #203228 (Expansion / Leader / Token),Kikimore Stalker,คิคิมอร์ย่างก้าว,Review,,
 10003447,Card Name,Card #203229 (Expansion / Leader / Token),Kikimore Hatchling,คิคิมอร์แรกเกิด,Review,,
 10003450,Card Name,Card #203234 (Expansion / Leader / Token),Call of the Depths,เสียงเรียกแห่งห้วงลึก,Review,,
 10003453,Card Name,Card #203237 (Expansion / Leader / Token),Cargo,สินค้า,Review,,
-10003456,Card Name,Card #203239 (Expansion / Leader / Token),Baccalà,Baccalà,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10003459,Card Name,Card #203240 (Expansion / Leader / Token),Admiral Rompally,พลเรือเอก Rompally,Review,,
-10003462,Card Name,Card #203241 (Expansion / Leader / Token),The Catriona,Catriona,Review,,
+10003456,Card Name,Card #203239 (Expansion / Leader / Token),Baccalà,บัคคาลา,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10003459,Card Name,Card #203240 (Expansion / Leader / Token),Admiral Rompally,พลเรือเอกรอมพัลลี,Review,,
+10003462,Card Name,Card #203241 (Expansion / Leader / Token),The Catriona,แคทรีโอนา,Review,,
 10003465,Card Name,Card #203242 (Expansion / Leader / Token),Battle Stations!,เข้าประจำที่!,Review,,
 10003468,Card Name,Card #203243 (Expansion / Leader / Token),Imperial Fleet,กองเรือจักรวรรดิ,Review,,
 10003471,Card Name,Card #203244 (Expansion / Leader / Token),Imperial Marine,นาวิกจักรวรรดิ,Review,,
-10003474,Card Name,Card #203245 (Expansion / Leader / Token),Hjalmar: Seawolf,Hjalmar: หมาป่าทะเล,Review,,
-10003477,Card Name,Card #203246 (Expansion / Leader / Token),Kaer Trolde,Kaer Trolde,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10003480,Card Name,Card #203247 (Expansion / Leader / Token),Yustianna an Craite,Yustianna an Craite,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10003474,Card Name,Card #203245 (Expansion / Leader / Token),Hjalmar: Seawolf,ฮยาลมาร์: หมาป่าทะเล,Review,,
+10003477,Card Name,Card #203246 (Expansion / Leader / Token),Kaer Trolde,แคร์โทรลเด,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10003480,Card Name,Card #203247 (Expansion / Leader / Token),Yustianna an Craite,ยัสเทียนนาอันไครต์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10003483,Card Name,Card #203248 (Expansion / Leader / Token),Naval Supremacy,ความเป็นเจ้าแห่งทะเล,Review,,
 10003486,Card Name,Card #203249 (Expansion / Leader / Token),Abordage,การขึ้นเรือประชิด,Review,,
 10003489,Card Name,Card #203250 (Expansion / Leader / Token),Funeral Boat,เรือศพ,Review,,
-10003492,Card Name,Card #203251 (Expansion / Leader / Token),Angus Bri Cri,Angus Bri Cri,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10003495,Card Name,Card #203252 (Expansion / Leader / Token),Riordain,Riordain,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10003492,Card Name,Card #203251 (Expansion / Leader / Token),Angus Bri Cri,แองกัสบรีครี,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10003495,Card Name,Card #203252 (Expansion / Leader / Token),Riordain,เรียร์เดน,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10003498,Card Name,Card #203253 (Expansion / Leader / Token),Deception,การหลอกลวง,Review,,
 10003501,Card Name,Card #203254 (Expansion / Leader / Token),Sticky Situation,สถานการณ์หนืด,Review,,
 10003504,Card Name,Card #203255 (Expansion / Leader / Token),Hostage Taker,ผู้จับตัวประกัน,Review,,
 10003507,Card Name,Card #203256 (Expansion / Leader / Token),Trapmaker,ช่างทำกับดัก,Review,,
-10003510,Card Name,Card #203257 (Expansion / Leader / Token),Ravanen Kimbolt,Ravanen Kimbolt,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10003513,Card Name,Card #203258 (Expansion / Leader / Token),King Demavend III,ราชา Demavend III,Review,,
-10003516,Card Name,Card #203259 (Expansion / Leader / Token),Bernard Loredo,Bernard Loredo,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10003519,Card Name,Card #203260 (Expansion / Leader / Token),Flotsam,Flotsam,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10003510,Card Name,Card #203257 (Expansion / Leader / Token),Ravanen Kimbolt,ราวาเนนคิมโบลต์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10003513,Card Name,Card #203258 (Expansion / Leader / Token),King Demavend III,ราชาเดมาเวนด์ที่ 3,Review,,
+10003516,Card Name,Card #203259 (Expansion / Leader / Token),Bernard Loredo,เบอร์นาร์ดลอเรโด,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10003519,Card Name,Card #203260 (Expansion / Leader / Token),Flotsam,ฟล็อตแซม,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
 10003522,Card Name,Card #203261 (Expansion / Leader / Token),Ship Ballista,หน้าไม้กลเรือ,Review,,
 10003525,Card Name,Card #203262 (Expansion / Leader / Token),Onager,โอเนเจอร์,Review,,
-10003528,Card Name,Card #203263 (Expansion / Leader / Token),King Chrum,ราชา Chrum,Review,,
-10003531,Card Name,Card #203264 (Expansion / Leader / Token),Tugo the Elder,Tugo ผู้อาวุโส,Review,,
-10003534,Card Name,Card #203265 (Expansion / Leader / Token),Lord Riptide,ขุนนาง Riptide,Review,,
+10003528,Card Name,Card #203263 (Expansion / Leader / Token),King Chrum,ราชาครัม,Review,,
+10003531,Card Name,Card #203264 (Expansion / Leader / Token),Tugo the Elder,ทูโกผู้อาวุโส,Review,,
+10003534,Card Name,Card #203265 (Expansion / Leader / Token),Lord Riptide,ขุนนางริพไทด์,Review,,
 10003537,Card Name,Card #203266 (Expansion / Leader / Token),Girdle of Giant Strength,เข็มขัดพลังยักษ์,Review,,
 10003540,Card Name,Card #203267 (Expansion / Leader / Token),Ogre Warrior,นักรบโอเกอร์,Review,,
 10003543,Card Name,Card #203268 (Expansion / Leader / Token),Enraged Cyclops,ไซคลอปส์พิโรธ,Review,,
-10003546,Card Name,Card #203275 (Expansion / Leader / Token),Henry var Attre,Henry var Attre,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10003549,Card Name,Card #203276 (Expansion / Leader / Token),Rosa and Edna var Attre,Rosa และ Edna var Attre,Review,,
-10003552,Card Name,Card #203277 (Expansion / Leader / Token),Otkell,Otkell,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10003555,Card Name,Card #203278 (Expansion / Leader / Token),Heulyn,Heulyn,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10003558,Card Name,Card #203279 (Expansion / Leader / Token),Mahakam Pass,ช่องเขา Mahakam,Review,,
-10003561,Card Name,Card #203280 (Expansion / Leader / Token),Eudora Breckenriggs,Eudora Breckenriggs,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10003564,Card Name,Card #203281 (Expansion / Leader / Token),Princess Adda,เจ้าหญิง Adda,Review,,
-10003567,Card Name,Card #203282 (Expansion / Leader / Token),Radovid: Judgment,Radovid: พิพากษา,Review,,
-10003570,Card Name,Card #203283 (Expansion / Leader / Token),Lara Dorren,Lara Dorren,Review,,ชื่อเฉพาะ คงอักษรเดิม
-10003573,Card Name,Card #203284 (Expansion / Leader / Token),Vereena,Vereena,Review,,ชื่อเฉพาะ คงอักษรเดิม
+10003546,Card Name,Card #203275 (Expansion / Leader / Token),Henry var Attre,เฮนรีวาร์แอตเทร,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10003549,Card Name,Card #203276 (Expansion / Leader / Token),Rosa and Edna var Attre,โรซาและเอ็ดนาวาร์แอตเทร,Review,,
+10003552,Card Name,Card #203277 (Expansion / Leader / Token),Otkell,ออตเคลล์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10003555,Card Name,Card #203278 (Expansion / Leader / Token),Heulyn,เฮย์ลิน,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10003558,Card Name,Card #203279 (Expansion / Leader / Token),Mahakam Pass,ช่องเขามาฮากัม,Review,,
+10003561,Card Name,Card #203280 (Expansion / Leader / Token),Eudora Breckenriggs,ยูโดราเบรคเคนริกส์,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10003564,Card Name,Card #203281 (Expansion / Leader / Token),Princess Adda,เจ้าหญิงแอดดา,Review,,
+10003567,Card Name,Card #203282 (Expansion / Leader / Token),Radovid: Judgment,ราดอวิด: พิพากษา,Review,,
+10003570,Card Name,Card #203283 (Expansion / Leader / Token),Lara Dorren,ลาราดอร์เรน,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10003573,Card Name,Card #203284 (Expansion / Leader / Token),Vereena,เวรีนา,Review,,ถอดเสียงเป็นไทยตามแผนชื่อการ์ด
+10004335,Card Name,Card #203172 (Expansion / Leader / Token),Curse of Lust,คำสาปตัณหา,Review,,Added in 0.2.0
+10004338,Card Name,Card #203173 (Expansion / Leader / Token),Curse of Gluttony,คำสาปตะกละ,Review,,Added in 0.2.0
+10004341,Card Name,Card #203174 (Expansion / Leader / Token),Curse of Greed,คำสาปโลภ,Review,,Added in 0.2.0
+10004344,Card Name,Card #203175 (Expansion / Leader / Token),Curse of Sloth,คำสาปเกียจคร้าน,Review,,Added in 0.2.0
+10004347,Card Name,Card #203176 (Expansion / Leader / Token),Curse of Envy,คำสาปอิจฉา,Review,,Added in 0.2.0
+10004350,Card Name,Card #203177 (Expansion / Leader / Token),Curse of Wrath,คำสาปพิโรธ,Review,,Added in 0.2.0 | ตรวจทาน: ปรับคำต่อท้ายให้ตรงอภิธาน (Wrath = พิโรธ)
+10004353,Card Name,Card #203178 (Expansion / Leader / Token),Curse of Pride,คำสาปหยิ่งทะนง,Review,,Added in 0.2.0
+10004356,Card Name,Card #203179 (Expansion / Leader / Token),Blessing of Chastity,พรแห่งพรหมจรรย์,Review,,Added in 0.2.0
+10004359,Card Name,Card #203180 (Expansion / Leader / Token),Blessing of Temperance,พรแห่งความพอประมาณ,Review,,Added in 0.2.0
+10004362,Card Name,Card #203181 (Expansion / Leader / Token),Blessing of Charity,พรแห่งการให้,Review,,Added in 0.2.0
+10004365,Card Name,Card #203182 (Expansion / Leader / Token),Blessing of Diligence,พรแห่งความขยัน,Review,,Added in 0.2.0
+10004368,Card Name,Card #203183 (Expansion / Leader / Token),Blessing of Kindness,พรแห่งความเมตตา,Review,,Added in 0.2.0
+10004371,Card Name,Card #203184 (Expansion / Leader / Token),Blessing of Patience,พรแห่งความอดทน,Review,,Added in 0.2.0
+10004374,Card Name,Card #203185 (Expansion / Leader / Token),Blessing of Humility,พรแห่งความถ่อมตน,Review,,Added in 0.2.0

@@ -22,9 +22,9 @@
 10003850,UI / Deck Builder,Card Filters,All,ทั้งหมด,Review,,
 10003851,UI / Deck Builder,Card Filters,Monsters,สัตว์ประหลาด,Review,,
 10003852,UI / Deck Builder,Card Filters,Neutral,ฝ่ายเป็นกลาง,Review,,
-10003853,UI / Deck Builder,Card Filters,Nilfgaard,นิลฟ์กอร์ด,Review,,
+10003853,UI / Deck Builder,Card Filters,Nilfgaard,ไนล์ฟกอร์ด,Review,,
 10003854,UI / Deck Builder,Card Filters,Northern Realms,ราชอาณาจักรเหนือ,Review,,
-10003855,UI / Deck Builder,Card Filters,Scoia'tael,สกอยเอเทล,Review,,
+10003855,UI / Deck Builder,Card Filters,Scoia'tael,สกอียาเทล,Review,,
 10003856,UI / Deck Builder,Card Filters,Skellige,สเกลลิเก,Review,,
 10003857,UI / Deck Builder,Card Filters,Multiple,หลายค่า,Review,,
 10003858,UI / Deck Builder,Card Filters,All,ทั้งหมด,Review,,
@@ -98,9 +98,9 @@
 10003926,UI / Deck Builder,Deck Builder Labels & Tooltips,All,ทั้งหมด,Review,,
 10003927,UI / Deck Builder,Deck Builder Labels & Tooltips,Monsters,สัตว์ประหลาด,Review,,
 10003928,UI / Deck Builder,Deck Builder Labels & Tooltips,Neutral,ฝ่ายเป็นกลาง,Review,,
-10003929,UI / Deck Builder,Deck Builder Labels & Tooltips,Nilfgaard,นิลฟ์กอร์ด,Review,,
+10003929,UI / Deck Builder,Deck Builder Labels & Tooltips,Nilfgaard,ไนล์ฟกอร์ด,Review,,
 10003930,UI / Deck Builder,Deck Builder Labels & Tooltips,Northern Realms,ราชอาณาจักรเหนือ,Review,,
-10003931,UI / Deck Builder,Deck Builder Labels & Tooltips,Scoia'tael,สกอยเอเทล,Review,,
+10003931,UI / Deck Builder,Deck Builder Labels & Tooltips,Scoia'tael,สกอียาเทล,Review,,
 10003932,UI / Deck Builder,Deck Builder Labels & Tooltips,Skellige,สเกลลิเก,Review,,
 10003933,UI / Deck Builder,Deck Builder Labels & Tooltips,All,ทั้งหมด,Review,,
 10003934,UI / Deck Builder,Deck Builder Labels & Tooltips,New,ใหม่,Review,,
@@ -128,14 +128,14 @@
 10003956,Mod Settings,gwr_settings_value_off,Off,ปิด,Review,,
 10003957,Mod Settings,gwr_settings_value_slow,Slow,ช้า,Review,,
 10003958,Mod Settings,gwr_settings,Premium cards,การ์ดพรีเมียม,Review,,
-10003959,Mod Settings,gwr_settings_voice_volume,Voice volume,ระดับเสียงพูด,Review,,
+10003959,Mod Settings,gwr_settings_voice_volume,Voice lines volume,ระดับเสียงบทพูด,Review,,EN updated in 0.2.0
 10003960,Mod Settings,gwr_settings_wrong_row_warning,Row-restriction protection warning,คำเตือนป้องกันการวางผิดแถว,Review,,
 10003961,Mod Settings,panel_gwr_settings,Gwent Remake,Gwent Remake,Review,,ชื่อม็อด คงภาษาอังกฤษ
 10003962,Mod Settings,gwr_settings_deck_builder_in_hub,Deck tab in the game menu,แท็บสำรับในเมนูเกม,Review,,
 10003963,Starter Deck,Starter Deck Name,Monsters starter deck,สำรับเริ่มต้นสัตว์ประหลาด,Review,,
-10003964,Starter Deck,Starter Deck Name,Nilfgaard starter deck,สำรับเริ่มต้นนิลฟ์กอร์ด,Review,,
+10003964,Starter Deck,Starter Deck Name,Nilfgaard starter deck,สำรับเริ่มต้นไนล์ฟกอร์ด,Review,,
 10003965,Starter Deck,Starter Deck Name,Northern Realms starter deck,สำรับเริ่มต้นราชอาณาจักรเหนือ,Review,,
-10003966,Starter Deck,Starter Deck Name,Scoia'tael starter deck,สำรับเริ่มต้นสกอยเอเทล,Review,,
+10003966,Starter Deck,Starter Deck Name,Scoia'tael starter deck,สำรับเริ่มต้นสกอียาเทล,Review,,
 10003967,Starter Deck,Starter Deck Name,Skellige starter deck,สำรับเริ่มต้นสเกลลิเก,Review,,
 10003968,Controls / Popup,Action Hints & Popups,Cancel,ยกเลิก,Review,,
 10003969,Controls / Popup,Action Hints & Popups,Close,ปิด,Review,,
@@ -152,3 +152,350 @@
 10003980,Controls / Popup,Action Hints & Popups,Removing Deck...,กำลังลบสำรับ...,Review,,
 10003981,Mod Settings,gwr_settings_input_hints,Control hints,คำใบ้ปุ่มควบคุม,Review,,
 10003982,Controls / Popup,Action Hints & Popups,DECK,สำรับ,Review,,
+10003983,Mod Settings,gwr_settings_value_always,Always,เสมอ,Review,,Added in 0.2.0
+10003984,Mod Settings,gwr_settings_value_often,Often,บ่อย,Review,,Added in 0.2.0
+10003985,Mod Settings,gwr_settings_value_rarely,Rarely,ไม่ค่อย,Review,,Added in 0.2.0
+10003986,Mod Settings,gwr_settings_music,Match music,เพลงระหว่างการต่อสู้,Review,,Added in 0.2.0
+10003987,Mod Settings,gwr_settings_value_music_remake,Remake,รีเมก,Review,,Added in 0.2.0
+10003988,Mod Settings,gwr_settings_value_music_vanilla,Original,ต้นฉบับ,Review,,Added in 0.2.0
+10003989,Mod Settings,gwr_settings_music_volume,Music volume,ระดับเสียงเพลง,Review,,Added in 0.2.0
+10003990,Mod Settings,gwr_settings_board_custom,Custom board,ลวดลายสนามกำหนดเอง,Review,,Added in 0.2.0
+10003991,Mod Settings,gwr_settings_value_board_chinese_christmas,Midwinter Board,สนามเหมายัน,Review,,Added in 0.2.0
+10003992,Mod Settings,gwr_settings_value_board_christmas_tree,Yule Board,สนามยูล,Review,,Added in 0.2.0
+10003993,Mod Settings,gwr_settings_value_board_custom,Custom,กำหนดเอง,Review,,Added in 0.2.0
+10003994,Mod Settings,gwr_settings_value_board_winter,Winter Board,สนามฤดูหนาว,Review,,Added in 0.2.0
+10003996,Balance Council UI,Balance Council,Boost,เพิ่มพลัง,Review,,Added in 0.2.0
+10003997,Balance Council UI,Balance Council,Damage,ความเสียหาย,Review,,Added in 0.2.0
+10003998,Balance Council UI,Balance Council,Power,พลัง,Review,,Added in 0.2.0
+10003999,Balance Council UI,Balance Council,Provision,ค่าจัดสำรับ,Review,,Added in 0.2.0
+10004000,Balance Council UI,Balance Council,Reset the card's changes,รีเซ็ตการเปลี่ยนแปลงของการ์ด,Review,,Added in 0.2.0
+10004002,Balance Council UI,Balance Council,COUNCIL,สภา,Review,,Added in 0.2.0
+10004003,Balance Council UI,Balance Council,All,ทั้งหมด,Review,,Added in 0.2.0
+10004004,Balance Council UI,Balance Council,Changed,เปลี่ยนแปลงแล้ว,Review,,Added in 0.2.0
+10004006,Balance Council UI,Balance Council,CHANGES,การเปลี่ยนแปลง,Review,,Added in 0.2.0
+10004007,Balance Council Param,Card Balance Parameter,Adjacent damage,ความเสียหายข้างเคียง,Review,,Added in 0.2.0
+10004008,Balance Council Param,Card Balance Parameter,Adrenaline count,จำนวนอะดรีนาลิน,Review,,Added in 0.2.0
+10004009,Balance Council Param,Card Balance Parameter,Adrenaline damage,ความเสียหายอะดรีนาลิน,Review,,Added in 0.2.0
+10004010,Balance Council Param,Card Balance Parameter,Adrenaline draw,การจั่วอะดรีนาลิน,Review,,Added in 0.2.0
+10004011,Balance Council Param,Card Balance Parameter,Adrenaline units,ยูนิตอะดรีนาลิน,Review,,Added in 0.2.0
+10004012,Balance Council Param,Card Balance Parameter,Ally boost,การเพิ่มพลังพันธมิตร,Review,,Added in 0.2.0
+10004013,Balance Council Param,Card Balance Parameter,Ally factor,ตัวคูณพันธมิตร,Review,,Added in 0.2.0
+10004014,Balance Council Param,Card Balance Parameter,Ambush boost,การเพิ่มพลังซุ่มโจมตี,Review,,Added in 0.2.0
+10004015,Balance Council Param,Card Balance Parameter,Ambush damage,ความเสียหายซุ่มโจมตี,Review,,Added in 0.2.0
+10004016,Balance Council Param,Card Balance Parameter,Ambush deadeyes,พลแม่นธนูซุ่มโจมตี,Review,,Added in 0.2.0
+10004017,Balance Council Param,Card Balance Parameter,Ambush timer,ตัวนับเวลาซุ่มโจมตี,Review,,Added in 0.2.0
+10004018,Balance Council Param,Card Balance Parameter,Armor gain,การได้เกราะ,Review,,Added in 0.2.0
+10004019,Balance Council Param,Card Balance Parameter,Armor loss,การเสียเกราะ,Review,,Added in 0.2.0
+10004020,Balance Council Param,Card Balance Parameter,Armor per dwarf,เกราะต่อคนแคระ,Review,,Added in 0.2.0
+10004021,Balance Council Param,Card Balance Parameter,Armor per order,เกราะต่อคำสั่ง,Review,,Added in 0.2.0
+10004022,Balance Council Param,Card Balance Parameter,Armor per pirate,เกราะต่อโจรสลัด,Review,,Added in 0.2.0
+10004023,Balance Council Param,Card Balance Parameter,Armor per unit,เกราะต่อยูนิต,Review,,Added in 0.2.0
+10004024,Balance Council Param,Card Balance Parameter,Armor step,ขั้นเกราะ,Review,,Added in 0.2.0
+10004025,Balance Council Param,Card Balance Parameter,Armor upgraded,เกราะที่อัปเกรด,Review,,Added in 0.2.0
+10004026,Balance Council Param,Card Balance Parameter,Armor value,ค่าเกราะ,Review,,Added in 0.2.0
+10004027,Balance Council Param,Card Balance Parameter,Armored cards,การ์ดที่มีเกราะ,Review,,Added in 0.2.0
+10004028,Balance Council Param,Card Balance Parameter,Armored damage,ความเสียหายต่อการ์ดที่มีเกราะ,Review,,Added in 0.2.0
+10004029,Balance Council Param,Card Balance Parameter,Assimilate boost,การเพิ่มพลังดูดซับ,Review,,Added in 0.2.0
+10004030,Balance Council Param,Card Balance Parameter,Auckes damage,ความเสียหายออคเคส,Review,,Added in 0.2.0
+10004031,Balance Council Param,Card Balance Parameter,Aura bonus,โบนัสออร่า,Review,,Added in 0.2.0
+10004032,Balance Council Param,Card Balance Parameter,Banish count,จำนวนการเนรเทศ,Review,,Added in 0.2.0
+10004033,Balance Council Param,Card Balance Parameter,Banished,ถูกเนรเทศ,Review,,Added in 0.2.0
+10004034,Balance Council Param,Card Balance Parameter,Barricade armor,เกราะเครื่องกีดขวาง,Review,,Added in 0.2.0
+10004035,Balance Council Param,Card Balance Parameter,Barricade boost,การเพิ่มพลังเครื่องกีดขวาง,Review,,Added in 0.2.0
+10004036,Balance Council Param,Card Balance Parameter,Barricade charges,สะสมพลังเครื่องกีดขวาง,Review,,Added in 0.2.0
+10004037,Balance Council Param,Card Balance Parameter,Barricade cooldown,คูลดาวน์เครื่องกีดขวาง,Review,,Added in 0.2.0
+10004038,Balance Council Param,Card Balance Parameter,Barricade damage,ความเสียหายเครื่องกีดขวาง,Review,,Added in 0.2.0
+10004039,Balance Council Param,Card Balance Parameter,Base boost,การเพิ่มพลังพื้นฐาน,Review,,Added in 0.2.0
+10004040,Balance Council Param,Card Balance Parameter,Base damage,ความเสียหายพื้นฐาน,Review,,Added in 0.2.0
+10004041,Balance Council Param,Card Balance Parameter,Base draw,การจั่วพื้นฐาน,Review,,Added in 0.2.0
+10004042,Balance Council Param,Card Balance Parameter,Base gain,การได้พื้นฐาน,Review,,Added in 0.2.0
+10004043,Balance Council Param,Card Balance Parameter,Base provision,ค่าจัดสำรับพื้นฐาน,Review,,Added in 0.2.0
+10004044,Balance Council Param,Card Balance Parameter,Base step,ขั้นพื้นฐาน,Review,,Added in 0.2.0
+10004045,Balance Council Param,Card Balance Parameter,Base targets,เป้าหมายพื้นฐาน,Review,,Added in 0.2.0
+10004046,Balance Council Param,Card Balance Parameter,Beast boost,การเพิ่มพลังสัตว์ป่า,Review,,Added in 0.2.0
+10004047,Balance Council Param,Card Balance Parameter,Beasts per turn,สัตว์ป่าต่อเทิร์น,Review,,Added in 0.2.0
+10004048,Balance Council Param,Card Balance Parameter,Bleed,เลือดไหล,Review,,Added in 0.2.0
+10004049,Balance Council Param,Card Balance Parameter,Bleeding damage,ความเสียหายเลือดไหล,Review,,Added in 0.2.0
+10004050,Balance Council Param,Card Balance Parameter,Bleeding enemy,ศัตรูที่เลือดไหล,Review,,Added in 0.2.0
+10004051,Balance Council Param,Card Balance Parameter,Bleeding per pirate,เลือดไหลต่อโจรสลัด,Review,,Added in 0.2.0
+10004052,Balance Council Param,Card Balance Parameter,Bleeding right,เลือดไหลด้านขวา,Review,,Added in 0.2.0
+10004053,Balance Council Param,Card Balance Parameter,Bleeding turns,เทิร์นเลือดไหล,Review,,Added in 0.2.0
+10004054,Balance Council Param,Card Balance Parameter,Bloodthirst boost,การเพิ่มพลังกระหายเลือด,Review,,Added in 0.2.0
+10004055,Balance Council Param,Card Balance Parameter,Bloodthirst damage,ความเสียหายกระหายเลือด,Review,,Added in 0.2.0
+10004056,Balance Council Param,Card Balance Parameter,Bomb damage,ความเสียหายระเบิด,Review,,Added in 0.2.0
+10004057,Balance Council Param,Card Balance Parameter,Bonded boost,การเพิ่มพลังผูกสัมพันธ์,Review,,Added in 0.2.0
+10004058,Balance Council Param,Card Balance Parameter,Bonded damage,ความเสียหายผูกสัมพันธ์,Review,,Added in 0.2.0
+10004059,Balance Council Param,Card Balance Parameter,Bonded power limit,ขีดจำกัดพลังผูกสัมพันธ์,Review,,Added in 0.2.0
+10004060,Balance Council Param,Card Balance Parameter,Bonded vitality,ชีวิตชีวาผูกสัมพันธ์,Review,,Added in 0.2.0
+10004061,Balance Council Param,Card Balance Parameter,Bonded vitality value,ค่าชีวิตชีวาผูกสัมพันธ์,Review,,Added in 0.2.0
+10004062,Balance Council Param,Card Balance Parameter,Boost2,เพิ่มพลัง 2,Review,,Added in 0.2.0
+10004063,Balance Council Param,Card Balance Parameter,Boost decrease,การลดการเพิ่มพลัง,Review,,Added in 0.2.0
+10004064,Balance Council Param,Card Balance Parameter,Boost factor,ตัวคูณการเพิ่มพลัง,Review,,Added in 0.2.0
+10004065,Balance Council Param,Card Balance Parameter,Boost gain,การได้การเพิ่มพลัง,Review,,Added in 0.2.0
+10004066,Balance Council Param,Card Balance Parameter,Boost limit,ขีดจำกัดการเพิ่มพลัง,Review,,Added in 0.2.0
+10004067,Balance Council Param,Card Balance Parameter,Boost per beast,เพิ่มพลังต่อสัตว์ป่า,Review,,Added in 0.2.0
+10004068,Balance Council Param,Card Balance Parameter,Boost per boosted unit,เพิ่มพลังต่อยูนิตที่ถูกเพิ่มพลัง,Review,,Added in 0.2.0
+10004069,Balance Council Param,Card Balance Parameter,Boost per category,เพิ่มพลังต่อประเภท,Review,,Added in 0.2.0
+10004070,Balance Council Param,Card Balance Parameter,Boost per charge,เพิ่มพลังต่อสะสมพลัง,Review,,Added in 0.2.0
+10004071,Balance Council Param,Card Balance Parameter,Boost per copy,เพิ่มพลังต่อสำเนา,Review,,Added in 0.2.0
+10004072,Balance Council Param,Card Balance Parameter,Boost per damaged,เพิ่มพลังต่อยูนิตที่เสียหาย,Review,,Added in 0.2.0
+10004073,Balance Council Param,Card Balance Parameter,Boost per fruit,เพิ่มพลังต่อผลไม้,Review,,Added in 0.2.0
+10004074,Balance Council Param,Card Balance Parameter,Boost per gold,เพิ่มพลังต่อการ์ดทอง,Review,,Added in 0.2.0
+10004075,Balance Council Param,Card Balance Parameter,Boost per knight,เพิ่มพลังต่ออัศวิน,Review,,Added in 0.2.0
+10004076,Balance Council Param,Card Balance Parameter,Boost per patience unit,เพิ่มพลังต่อยูนิตอดทน,Review,,Added in 0.2.0
+10004077,Balance Council Param,Card Balance Parameter,Boost per shield,เพิ่มพลังต่อโล่,Review,,Added in 0.2.0
+10004078,Balance Council Param,Card Balance Parameter,Boost per special,เพิ่มพลังต่อการ์ดพิเศษ,Review,,Added in 0.2.0
+10004079,Balance Council Param,Card Balance Parameter,Boost per trap,เพิ่มพลังต่อกับดัก,Review,,Added in 0.2.0
+10004080,Balance Council Param,Card Balance Parameter,Boost per unit,เพิ่มพลังต่อยูนิต,Review,,Added in 0.2.0
+10004081,Balance Council Param,Card Balance Parameter,Boost power,พลังจากการเพิ่มพลัง,Review,,Added in 0.2.0
+10004082,Balance Council Param,Card Balance Parameter,Boost step,ขั้นการเพิ่มพลัง,Review,,Added in 0.2.0
+10004083,Balance Council Param,Card Balance Parameter,Boost upgraded,การเพิ่มพลังที่อัปเกรด,Review,,Added in 0.2.0
+10004084,Balance Council Param,Card Balance Parameter,Boost value,ค่าการเพิ่มพลัง,Review,,Added in 0.2.0
+10004085,Balance Council Param,Card Balance Parameter,Boosted boost,การเพิ่มพลังซ้อน,Review,,Added in 0.2.0
+10004086,Balance Council Param,Card Balance Parameter,Boosted damage,ความเสียหายต่อยูนิตที่ถูกเพิ่มพลัง,Review,,Added in 0.2.0
+10004087,Balance Council Param,Card Balance Parameter,Both rows,ทั้งสองแถว,Review,,Added in 0.2.0
+10004088,Balance Council Param,Card Balance Parameter,Card threshold,เกณฑ์การ์ด,Review,,Added in 0.2.0
+10004089,Balance Council Param,Card Balance Parameter,Cargos,สินค้าบรรทุก,Review,,Added in 0.2.0
+10004090,Balance Council Param,Card Balance Parameter,Cataclysm turns,เทิร์นมหันตภัย,Review,,Added in 0.2.0
+10004091,Balance Council Param,Card Balance Parameter,Chapter one,บทที่หนึ่ง,Review,,Added in 0.2.0
+10004092,Balance Council Param,Card Balance Parameter,Charge gain,การได้สะสมพลัง,Review,,Added in 0.2.0
+10004093,Balance Council Param,Card Balance Parameter,Charge limit,ขีดจำกัดสะสมพลัง,Review,,Added in 0.2.0
+10004094,Balance Council Param,Card Balance Parameter,Charge step,ขั้นสะสมพลัง,Review,,Added in 0.2.0
+10004095,Balance Council Param,Card Balance Parameter,Charge threshold,เกณฑ์สะสมพลัง,Review,,Added in 0.2.0
+10004096,Balance Council Param,Card Balance Parameter,Charges,สะสมพลัง,Review,,Added in 0.2.0
+10004097,Balance Council Param,Card Balance Parameter,Charges on deploy,สะสมพลังเมื่อลงสนาม,Review,,Added in 0.2.0
+10004098,Balance Council Param,Card Balance Parameter,Charges on return,สะสมพลังเมื่อกลับคืน,Review,,Added in 0.2.0
+10004099,Balance Council Param,Card Balance Parameter,Charges per bear,สะสมพลังต่อหมี,Review,,Added in 0.2.0
+10004100,Balance Council Param,Card Balance Parameter,Charges per insectoid,สะสมพลังต่อแมลง,Review,,Added in 0.2.0
+10004101,Balance Council Param,Card Balance Parameter,Chironex boost,การเพิ่มพลังไครอนเน็กซ์,Review,,Added in 0.2.0
+10004102,Balance Council Param,Card Balance Parameter,Chironex id,ID ไครอนเน็กซ์,Review,,Added in 0.2.0
+10004103,Balance Council Param,Card Balance Parameter,Choice traps,กับดักที่เลือกได้,Review,,Added in 0.2.0
+10004104,Balance Council Param,Card Balance Parameter,Choices,ตัวเลือก,Review,,Added in 0.2.0
+10004105,Balance Council Param,Card Balance Parameter,Cooldown reduction,การลดคูลดาวน์,Review,,Added in 0.2.0
+10004106,Balance Council Param,Card Balance Parameter,Cooldown turns,เทิร์นคูลดาวน์,Review,,Added in 0.2.0
+10004107,Balance Council Param,Card Balance Parameter,Copies,สำเนา,Review,,Added in 0.2.0
+10004108,Balance Council Param,Card Balance Parameter,Copy power,พลังสำเนา,Review,,Added in 0.2.0
+10004109,Balance Council Param,Card Balance Parameter,Copy step,ขั้นสำเนา,Review,,Added in 0.2.0
+10004110,Balance Council Param,Card Balance Parameter,Cost step,ขั้นค่าใช้จ่าย,Review,,Added in 0.2.0
+10004111,Balance Council Param,Card Balance Parameter,Count,จำนวน,Review,,Added in 0.2.0
+10004112,Balance Council Param,Card Balance Parameter,Cows,วัว,Review,,Added in 0.2.0
+10004113,Balance Council Param,Card Balance Parameter,Create options,ตัวเลือกการสร้าง,Review,,Added in 0.2.0
+10004114,Balance Council Param,Card Balance Parameter,Creates,การสร้าง,Review,,Added in 0.2.0
+10004115,Balance Council Param,Card Balance Parameter,Crew boost,การเพิ่มพลังลูกเรือ,Review,,Added in 0.2.0
+10004116,Balance Council Param,Card Balance Parameter,Crew cooldown,คูลดาวน์ลูกเรือ,Review,,Added in 0.2.0
+10004117,Balance Council Param,Card Balance Parameter,Crew damage,ความเสียหายลูกเรือ,Review,,Added in 0.2.0
+10004118,Balance Council Param,Card Balance Parameter,Crone,แม่มดชรา,Review,,Added in 0.2.0
+10004119,Balance Council Param,Card Balance Parameter,Crows,อีกา,Review,,Added in 0.2.0
+10004120,Balance Council Param,Card Balance Parameter,Cultist provision,ค่าจัดสำรับสาวกลัทธิ,Review,,Added in 0.2.0
+10004121,Balance Council Param,Card Balance Parameter,Damage decrease,การลดความเสียหาย,Review,,Added in 0.2.0
+10004122,Balance Council Param,Card Balance Parameter,Damage gain,โบนัสความเสียหาย,Review,,Added in 0.2.0
+10004123,Balance Council Param,Card Balance Parameter,Damage per aristocrat,ความเสียหายต่อขุนนาง,Review,,Added in 0.2.0
+10004124,Balance Council Param,Card Balance Parameter,Damage per card,ความเสียหายต่อการ์ด,Review,,Added in 0.2.0
+10004125,Balance Council Param,Card Balance Parameter,Damage per enemy,ความเสียหายต่อศัตรู,Review,,Added in 0.2.0
+10004126,Balance Council Param,Card Balance Parameter,Damage per order,ความเสียหายต่อคำสั่ง,Review,,Added in 0.2.0
+10004127,Balance Council Param,Card Balance Parameter,Damage per row,ความเสียหายต่อแถว,Review,,Added in 0.2.0
+10004128,Balance Council Param,Card Balance Parameter,Damage per siege engine,ความเสียหายต่อเครื่องยิงล้อมปราสาท,Review,,Added in 0.2.0
+10004129,Balance Council Param,Card Balance Parameter,Damage per soldier,ความเสียหายต่อทหาร,Review,,Added in 0.2.0
+10004130,Balance Council Param,Card Balance Parameter,Damage per spy,ความเสียหายต่อสายลับ,Review,,Added in 0.2.0
+10004131,Balance Council Param,Card Balance Parameter,Damage per use,ความเสียหายต่อครั้งการใช้,Review,,Added in 0.2.0
+10004132,Balance Council Param,Card Balance Parameter,Damage reduction,การลดทอนความเสียหาย,Review,,Added in 0.2.0
+10004133,Balance Council Param,Card Balance Parameter,Damage step,ขั้นความเสียหาย,Review,,Added in 0.2.0
+10004134,Balance Council Param,Card Balance Parameter,Damage value,ค่าความเสียหาย,Review,,Added in 0.2.0
+10004135,Balance Council Param,Card Balance Parameter,Damsel boost,การเพิ่มพลังสตรีต้องสาป,Review,,Added in 0.2.0
+10004136,Balance Council Param,Card Balance Parameter,Deadeye boost,การเพิ่มพลังพลแม่นธนู,Review,,Added in 0.2.0
+10004137,Balance Council Param,Card Balance Parameter,Deadeyes,พลแม่นธนู,Review,,Added in 0.2.0
+10004138,Balance Council Param,Card Balance Parameter,Deathblow vitality,ชีวิตชีวาเผด็จศึก,Review,,Added in 0.2.0
+10004139,Balance Council Param,Card Balance Parameter,Deathwish rats,หนูปณิธานสุดท้าย,Review,,Added in 0.2.0
+10004140,Balance Council Param,Card Balance Parameter,Deploy armor,เกราะเมื่อลงสนาม,Review,,Added in 0.2.0
+10004141,Balance Council Param,Card Balance Parameter,Deploy bleeding,เลือดไหลเมื่อลงสนาม,Review,,Added in 0.2.0
+10004142,Balance Council Param,Card Balance Parameter,Deploy boost,การเพิ่มพลังเมื่อลงสนาม,Review,,Added in 0.2.0
+10004143,Balance Council Param,Card Balance Parameter,Deploy damage,ความเสียหายเมื่อลงสนาม,Review,,Added in 0.2.0
+10004144,Balance Council Param,Card Balance Parameter,Deploy rats,หนูเมื่อลงสนาม,Review,,Added in 0.2.0
+10004145,Balance Council Param,Card Balance Parameter,Devotion boost,การเพิ่มพลังศรัทธา,Review,,Added in 0.2.0
+10004146,Balance Council Param,Card Balance Parameter,Devotion boost power,พลังการเพิ่มพลังศรัทธา,Review,,Added in 0.2.0
+10004147,Balance Council Param,Card Balance Parameter,Devotion power limit,ขีดจำกัดพลังศรัทธา,Review,,Added in 0.2.0
+10004148,Balance Council Param,Card Balance Parameter,Devotion targets,เป้าหมายศรัทธา,Review,,Added in 0.2.0
+10004149,Balance Council Param,Card Balance Parameter,Djinn power,พลังจินน์,Review,,Added in 0.2.0
+10004150,Balance Council Param,Card Balance Parameter,Dominance damage,ความเสียหายเหนือกว่า,Review,,Added in 0.2.0
+10004151,Balance Council Param,Card Balance Parameter,Draw,จั่ว,Review,,Added in 0.2.0
+10004152,Balance Council Param,Card Balance Parameter,Draw count,จำนวนการจั่ว,Review,,Added in 0.2.0
+10004153,Balance Council Param,Card Balance Parameter,Drones,โดรน,Review,,Added in 0.2.0
+10004154,Balance Council Param,Card Balance Parameter,Druid crows,อีกาของดรูอิด,Review,,Added in 0.2.0
+10004155,Balance Council Param,Card Balance Parameter,Dryads,ดรายแอด,Review,,Added in 0.2.0
+10004156,Balance Council Param,Card Balance Parameter,Dulla id,ID ดุลลา,Review,,Added in 0.2.0
+10004157,Balance Council Param,Card Balance Parameter,Duration,ระยะเวลา,Review,,Added in 0.2.0
+10004158,Balance Council Param,Card Balance Parameter,Dwarves,คนแคระ,Review,,Added in 0.2.0
+10004159,Balance Council Param,Card Balance Parameter,Dwarves per zoltan,คนแคระต่อโซลตาน,Review,,Added in 0.2.0
+10004160,Balance Council Param,Card Balance Parameter,Edge damage,ความเสียหายขอบแถว,Review,,Added in 0.2.0
+10004161,Balance Council Param,Card Balance Parameter,Ekimmaras,เอคิมมารา,Review,,Added in 0.2.0
+10004162,Balance Council Param,Card Balance Parameter,Elven deadeyes,พลแม่นธนูเอลฟ์,Review,,Added in 0.2.0
+10004163,Balance Council Param,Card Balance Parameter,Enemy boost,การเพิ่มพลังฝ่ายศัตรู,Review,,Added in 0.2.0
+10004164,Balance Council Param,Card Balance Parameter,Enemy damage,ความเสียหายฝ่ายศัตรู,Review,,Added in 0.2.0
+10004165,Balance Council Param,Card Balance Parameter,Etriel damage,ความเสียหายเอทริเอล,Review,,Added in 0.2.0
+10004166,Balance Council Param,Card Balance Parameter,Exposed boost,การเพิ่มพลังไร้เกราะ,Review,,Added in 0.2.0
+10004167,Balance Council Param,Card Balance Parameter,Exposed damage,ความเสียหายไร้เกราะ,Review,,Added in 0.2.0
+10004168,Balance Council Param,Card Balance Parameter,Flanking units,ยูนิตตีขนาบ,Review,,Added in 0.2.0
+10004169,Balance Council Param,Card Balance Parameter,Fledglings,ลูกนก,Review,,Added in 0.2.0
+10004170,Balance Council Param,Card Balance Parameter,Fog duration,ระยะเวลาหมอก,Review,,Added in 0.2.0
+10004171,Balance Council Param,Card Balance Parameter,Frost boost,การเพิ่มพลังน้ำค้างแข็ง,Review,,Added in 0.2.0
+10004172,Balance Council Param,Card Balance Parameter,Frost duration,ระยะเวลาน้ำค้างแข็ง,Review,,Added in 0.2.0
+10004173,Balance Council Param,Card Balance Parameter,Frost turns,เทิร์นน้ำค้างแข็ง,Review,,Added in 0.2.0
+10004174,Balance Council Param,Card Balance Parameter,Frosted rows,แถวที่ถูกน้ำค้างแข็ง,Review,,Added in 0.2.0
+10004175,Balance Council Param,Card Balance Parameter,Grace boost,การเพิ่มพลังพร,Review,,Added in 0.2.0
+10004176,Balance Council Param,Card Balance Parameter,Grace point,แต้มพร,Review,,Added in 0.2.0
+10004177,Balance Council Param,Card Balance Parameter,Grace point boost,การเพิ่มพลังแต้มพร,Review,,Added in 0.2.0
+10004178,Balance Council Param,Card Balance Parameter,Grace point spawn,การเสกแต้มพร,Review,,Added in 0.2.0
+10004179,Balance Council Param,Card Balance Parameter,Graveyard humans,มนุษย์ในสุสาน,Review,,Added in 0.2.0
+10004180,Balance Council Param,Card Balance Parameter,Halve divisor,ตัวหารครึ่ง,Review,,Added in 0.2.0
+10004181,Balance Council Param,Card Balance Parameter,Heal value,ค่ารักษา,Review,,Added in 0.2.0
+10004182,Balance Council Param,Card Balance Parameter,Hit,การตี,Review,,Added in 0.2.0
+10004183,Balance Council Param,Card Balance Parameter,Hit damage,ความเสียหายการตี,Review,,Added in 0.2.0
+10004184,Balance Council Param,Card Balance Parameter,Hits,จำนวนครั้งตี,Review,,Added in 0.2.0
+10004185,Balance Council Param,Card Balance Parameter,Increase,การเพิ่มขึ้น,Review,,Added in 0.2.0
+10004186,Balance Council Param,Card Balance Parameter,Infused units,ยูนิตเสริมสถานะ,Review,,Added in 0.2.0
+10004187,Balance Council Param,Card Balance Parameter,Initial charges,สะสมพลังเริ่มต้น,Review,,Added in 0.2.0
+10004188,Balance Council Param,Card Balance Parameter,Initiative power,พลังลงมือก่อน,Review,,Added in 0.2.0
+10004189,Balance Council Param,Card Balance Parameter,Insectoid boost,การเพิ่มพลังแมลง,Review,,Added in 0.2.0
+10004190,Balance Council Param,Card Balance Parameter,Inspired armor,เกราะแรงบันดาลใจ,Review,,Added in 0.2.0
+10004191,Balance Council Param,Card Balance Parameter,Inspired boost,การเพิ่มพลังแรงบันดาลใจ,Review,,Added in 0.2.0
+10004192,Balance Council Param,Card Balance Parameter,Inspired damage,ความเสียหายแรงบันดาลใจ,Review,,Added in 0.2.0
+10004193,Balance Council Param,Card Balance Parameter,Limit step,ขั้นขีดจำกัด,Review,,Added in 0.2.0
+10004194,Balance Council Param,Card Balance Parameter,Look,การดู,Review,,Added in 0.2.0
+10004195,Balance Council Param,Card Balance Parameter,Look count,จำนวนการดู,Review,,Added in 0.2.0
+10004196,Balance Council Param,Card Balance Parameter,Maiden,สาวพรหมจารี,Review,,Added in 0.2.0
+10004197,Balance Council Param,Card Balance Parameter,Master damage,ความเสียหายของ Master,Review,,Master = ชื่อการ์ด/หน่วยอ้างอิงในพารามิเตอร์ คงอักษรภาษาอังกฤษ
+10004198,Balance Council Param,Card Balance Parameter,Max banished,เนรเทศสูงสุด,Review,,Added in 0.2.0
+10004199,Balance Council Param,Card Balance Parameter,Max counter,ตัวนับสูงสุด,Review,,Added in 0.2.0
+10004200,Balance Council Param,Card Balance Parameter,Max draw,จั่วสูงสุด,Review,,Added in 0.2.0
+10004201,Balance Council Param,Card Balance Parameter,Max misses,พลาดสูงสุด,Review,,Added in 0.2.0
+10004202,Balance Council Param,Card Balance Parameter,Max moved,ย้ายสูงสุด,Review,,Added in 0.2.0
+10004203,Balance Council Param,Card Balance Parameter,Max power,พลังสูงสุด,Review,,Added in 0.2.0
+10004204,Balance Council Param,Card Balance Parameter,Max provision,ค่าจัดสำรับสูงสุด,Review,,Added in 0.2.0
+10004205,Balance Council Param,Card Balance Parameter,Max summons,อัญเชิญสูงสุด,Review,,Added in 0.2.0
+10004206,Balance Council Param,Card Balance Parameter,Max targets,เป้าหมายสูงสุด,Review,,Added in 0.2.0
+10004207,Balance Council Param,Card Balance Parameter,Melee boost,การเพิ่มพลังระยะประชิด,Review,,Added in 0.2.0
+10004208,Balance Council Param,Card Balance Parameter,Melee damage,ความเสียหายระยะประชิด,Review,,Added in 0.2.0
+10004209,Balance Council Param,Card Balance Parameter,Min base power,พลังพื้นฐานต่ำสุด,Review,,Added in 0.2.0
+10004210,Balance Council Param,Card Balance Parameter,Min power,พลังต่ำสุด,Review,,Added in 0.2.0
+10004211,Balance Council Param,Card Balance Parameter,Min statuses,สถานะต่ำสุด,Review,,Added in 0.2.0
+10004212,Balance Council Param,Card Balance Parameter,Moon duration,ระยะเวลาจันทราโลหิต,Review,,Added in 0.2.0
+10004213,Balance Council Param,Card Balance Parameter,Mother,มารดา,Review,,Added in 0.2.0
+10004214,Balance Council Param,Card Balance Parameter,Move armor,เกราะเมื่อย้าย,Review,,Added in 0.2.0
+10004215,Balance Council Param,Card Balance Parameter,Moved units,ยูนิตที่ถูกย้าย,Review,,Added in 0.2.0
+10004216,Balance Council Param,Card Balance Parameter,Muirlega damage,ความเสียหายมัวร์เลกา,Review,,Added in 0.2.0
+10004217,Balance Council Param,Card Balance Parameter,Multiple,จำนวนทวี,Review,,Added in 0.2.0
+10004218,Balance Council Param,Card Balance Parameter,Multiplier,ตัวคูณ,Review,,Added in 0.2.0
+10004219,Balance Council Param,Card Balance Parameter,Nature boost,การเพิ่มพลังธรรมชาติ,Review,,Added in 0.2.0
+10004220,Balance Council Param,Card Balance Parameter,Non neutral damage,ความเสียหายต่อยูนิตที่ไม่ใช่ฝ่ายเป็นกลาง,Review,,Added in 0.2.0
+10004221,Balance Council Param,Card Balance Parameter,Options,ตัวเลือก,Review,,Added in 0.2.0
+10004222,Balance Council Param,Card Balance Parameter,Order armor,เกราะคำสั่ง,Review,,Added in 0.2.0
+10004223,Balance Council Param,Card Balance Parameter,Order boost,การเพิ่มพลังคำสั่ง,Review,,Added in 0.2.0
+10004224,Balance Council Param,Card Balance Parameter,Order cooldown,คูลดาวน์คำสั่ง,Review,,Added in 0.2.0
+10004225,Balance Council Param,Card Balance Parameter,Order damage,ความเสียหายคำสั่ง,Review,,Added in 0.2.0
+10004226,Balance Council Param,Card Balance Parameter,Organic boost,การเพิ่มพลังอินทรีย์,Review,,Added in 0.2.0
+10004227,Balance Council Param,Card Balance Parameter,Others power,พลังอื่น ๆ,Review,,Added in 0.2.0
+10004228,Balance Council Param,Card Balance Parameter,Own power,พลังของตัวเอง,Review,,Added in 0.2.0
+10004229,Balance Council Param,Card Balance Parameter,Pals,สหาย,Review,,Added in 0.2.0
+10004230,Balance Council Param,Card Balance Parameter,Per card,ต่อการ์ด,Review,,Added in 0.2.0
+10004231,Balance Council Param,Card Balance Parameter,Per construct,ต่อสิ่งประดิษฐ์,Review,,Added in 0.2.0
+10004232,Balance Council Param,Card Balance Parameter,Per trap,ต่อกับดัก,Review,,Added in 0.2.0
+10004233,Balance Council Param,Card Balance Parameter,Play boost,การเพิ่มพลังเมื่อเล่น,Review,,Added in 0.2.0
+10004234,Balance Council Param,Card Balance Parameter,Played armor,เกราะของการ์ดที่เล่น,Review,,Added in 0.2.0
+10004235,Balance Council Param,Card Balance Parameter,Played boost,การเพิ่มพลังของการ์ดที่เล่น,Review,,Added in 0.2.0
+10004236,Balance Council Param,Card Balance Parameter,Played cards,การ์ดที่เล่น,Review,,Added in 0.2.0
+10004237,Balance Council Param,Card Balance Parameter,Power,พลัง,Review,,Added in 0.2.0
+10004238,Balance Council Param,Card Balance Parameter,Power limit,ขีดจำกัดพลัง,Review,,Added in 0.2.0
+10004239,Balance Council Param,Card Balance Parameter,Power per relict,พลังต่อเรลิกต์,Review,,Added in 0.2.0
+10004240,Balance Council Param,Card Balance Parameter,Power per unit,พลังต่อยูนิต,Review,,Added in 0.2.0
+10004241,Balance Council Param,Card Balance Parameter,Power step,ขั้นพลัง,Review,,Added in 0.2.0
+10004242,Balance Council Param,Card Balance Parameter,Power threshold,เกณฑ์พลัง,Review,,Added in 0.2.0
+10004243,Balance Council Param,Card Balance Parameter,Prey power,พลังเหยื่อ,Review,,Added in 0.2.0
+10004244,Balance Council Param,Card Balance Parameter,Provision,ค่าจัดสำรับ,Review,,Added in 0.2.0
+10004245,Balance Council Param,Card Balance Parameter,Provision cap,เพดานค่าจัดสำรับ,Review,,Added in 0.2.0
+10004246,Balance Council Param,Card Balance Parameter,Provision limit,ขีดจำกัดค่าจัดสำรับ,Review,,Added in 0.2.0
+10004247,Balance Council Param,Card Balance Parameter,Provision step,ขั้นค่าจัดสำรับ,Review,,Added in 0.2.0
+10004248,Balance Council Param,Card Balance Parameter,Raid damage bonus,โบนัสความเสียหายปล้นสะดม,Review,,Added in 0.2.0
+10004249,Balance Council Param,Card Balance Parameter,Rain duration,ระยะเวลาฝน,Review,,Added in 0.2.0
+10004250,Balance Council Param,Card Balance Parameter,Rain turns,เทิร์นฝน,Review,,Added in 0.2.0
+10004251,Balance Council Param,Card Balance Parameter,Random damage,ความเสียหายสุ่ม,Review,,Added in 0.2.0
+10004252,Balance Council Param,Card Balance Parameter,Random traps,กับดักสุ่ม,Review,,Added in 0.2.0
+10004253,Balance Council Param,Card Balance Parameter,Ranged boost,การเพิ่มพลังระยะไกล,Review,,Added in 0.2.0
+10004254,Balance Council Param,Card Balance Parameter,Ranged damage,ความเสียหายระยะไกล,Review,,Added in 0.2.0
+10004255,Balance Council Param,Card Balance Parameter,Ranged targets,เป้าหมายระยะไกล,Review,,Added in 0.2.0
+10004256,Balance Council Param,Card Balance Parameter,Rats,หนู,Review,,Added in 0.2.0
+10004257,Balance Council Param,Card Balance Parameter,Relict step,ขั้นเรลิกต์,Review,,Added in 0.2.0
+10004258,Balance Council Param,Card Balance Parameter,Removed boost,การเพิ่มพลังที่ถูกหักออก,Review,,Added in 0.2.0
+10004259,Balance Council Param,Card Balance Parameter,Required categories,ประเภทที่ต้องการ,Review,,Added in 0.2.0
+10004260,Balance Council Param,Card Balance Parameter,Required dryads,ดรายแอดที่ต้องการ,Review,,Added in 0.2.0
+10004261,Balance Council Param,Card Balance Parameter,Required elves,เอลฟ์ที่ต้องการ,Review,,Added in 0.2.0
+10004262,Balance Council Param,Card Balance Parameter,Right damage,ความเสียหายด้านขวา,Review,,Added in 0.2.0
+10004263,Balance Council Param,Card Balance Parameter,Roll range,ช่วงสุ่ม,Review,,Added in 0.2.0
+10004264,Balance Council Param,Card Balance Parameter,Row damage,ความเสียหายประจำแถว,Review,,Added in 0.2.0
+10004265,Balance Council Param,Card Balance Parameter,Row units,ยูนิตในแถว,Review,,Added in 0.2.0
+10004266,Balance Council Param,Card Balance Parameter,Rowdy dwarves,คนแคระเกเร,Review,,Added in 0.2.0
+10004267,Balance Council Param,Card Balance Parameter,Runewright id,ID ช่างสลักรูน,Review,,Added in 0.2.0
+10004268,Balance Council Param,Card Balance Parameter,Sabbath boost,การเพิ่มพลังสะบาโต,Review,,Added in 0.2.0
+10004269,Balance Council Param,Card Balance Parameter,Scepter duration,ระยะเวลาคทาแห่งพายุ,Review,,Added in 0.2.0
+10004270,Balance Council Param,Card Balance Parameter,Second copy,สำเนาที่สอง,Review,,Added in 0.2.0
+10004271,Balance Council Param,Card Balance Parameter,Self boost,การเพิ่มพลังตัวเอง,Review,,Added in 0.2.0
+10004272,Balance Council Param,Card Balance Parameter,Self damage,ความเสียหายตัวเอง,Review,,Added in 0.2.0
+10004273,Balance Council Param,Card Balance Parameter,Shown,การแสดงผล,Review,,Added in 0.2.0
+10004274,Balance Council Param,Card Balance Parameter,Soldier boost,การเพิ่มพลังทหาร,Review,,Added in 0.2.0
+10004275,Balance Council Param,Card Balance Parameter,Spared power,พลังที่รอดพ้น,Review,,Added in 0.2.0
+10004276,Balance Council Param,Card Balance Parameter,Spawn delay,ความล่าช้าการเสก,Review,,Added in 0.2.0
+10004277,Balance Council Param,Card Balance Parameter,Spread,การกระจาย,Review,,Added in 0.2.0
+10004278,Balance Council Param,Card Balance Parameter,Spring boost,การเพิ่มพลังสปริง,Review,,Added in 0.2.0
+10004279,Balance Council Param,Card Balance Parameter,Spring damage,ความเสียหายสปริง,Review,,Added in 0.2.0
+10004280,Balance Council Param,Card Balance Parameter,Spring deadeyes,พลแม่นธนูสปริง,Review,,Added in 0.2.0
+10004281,Balance Council Param,Card Balance Parameter,Spy targets,เป้าหมายสายลับ,Review,,Added in 0.2.0
+10004282,Balance Council Param,Card Balance Parameter,Start cost,ค่าใช้จ่ายเริ่มต้น,Review,,Added in 0.2.0
+10004283,Balance Council Param,Card Balance Parameter,Status limit,ขีดจำกัดสถานะ,Review,,Added in 0.2.0
+10004284,Balance Council Param,Card Balance Parameter,Step,ขั้น,Review,,Added in 0.2.0
+10004285,Balance Council Param,Card Balance Parameter,Storm duration,ระยะเวลาพายุ,Review,,Added in 0.2.0
+10004286,Balance Council Param,Card Balance Parameter,Storm step,ขั้นพายุ,Review,,Added in 0.2.0
+10004287,Balance Council Param,Card Balance Parameter,Storm turns,เทิร์นพายุ,Review,,Added in 0.2.0
+10004288,Balance Council Param,Card Balance Parameter,Strong damage,ความเสียหายรุนแรง,Review,,Added in 0.2.0
+10004289,Balance Council Param,Card Balance Parameter,Strong power,พลังรุนแรง,Review,,Added in 0.2.0
+10004290,Balance Council Param,Card Balance Parameter,Student armor,เกราะศิษย์วิทเชอร์,Review,,Added in 0.2.0
+10004291,Balance Council Param,Card Balance Parameter,Student damage,ความเสียหายศิษย์วิทเชอร์,Review,,Added in 0.2.0
+10004292,Balance Council Param,Card Balance Parameter,Students,ศิษย์วิทเชอร์,Review,,Added in 0.2.0
+10004293,Balance Council Param,Card Balance Parameter,Students per row,ศิษย์วิทเชอร์ต่อแถว,Review,,Added in 0.2.0
+10004294,Balance Council Param,Card Balance Parameter,Summon damage,ความเสียหายอัญเชิญ,Review,,Added in 0.2.0
+10004295,Balance Council Param,Card Balance Parameter,Summon stagger,การหน่วงการอัญเชิญ,Review,,Added in 0.2.0
+10004296,Balance Council Param,Card Balance Parameter,Summon step,ขั้นการอัญเชิญ,Review,,Added in 0.2.0
+10004297,Balance Council Param,Card Balance Parameter,Summons,การอัญเชิญ,Review,,Added in 0.2.0
+10004298,Balance Council Param,Card Balance Parameter,Swap targets,เป้าหมายสลับ,Review,,Added in 0.2.0
+10004299,Balance Council Param,Card Balance Parameter,Tactics per ace,กลยุทธ์ต่อเอซ,Review,,Added in 0.2.0
+10004300,Balance Council Param,Card Balance Parameter,Tactics per step,กลยุทธ์ต่อขั้น,Review,,Added in 0.2.0
+10004301,Balance Council Param,Card Balance Parameter,Target damage,ความเสียหายเป้าหมาย,Review,,Added in 0.2.0
+10004302,Balance Council Param,Card Balance Parameter,Target power,พลังเป้าหมาย,Review,,Added in 0.2.0
+10004303,Balance Council Param,Card Balance Parameter,Targets,เป้าหมาย,Review,,Added in 0.2.0
+10004304,Balance Council Param,Card Balance Parameter,Targets per offering,เป้าหมายต่อเครื่องสังเวย,Review,,Added in 0.2.0
+10004305,Balance Council Param,Card Balance Parameter,Thrive boost,การเพิ่มพลังเจริญเติบโต,Review,,Added in 0.2.0
+10004306,Balance Council Param,Card Balance Parameter,Timer reduction,การลดตัวนับเวลา,Review,,Added in 0.2.0
+10004307,Balance Council Param,Card Balance Parameter,Top cards,การ์ดบนสุด,Review,,Added in 0.2.0
+10004308,Balance Council Param,Card Balance Parameter,Trap count,จำนวนกับดัก,Review,,Added in 0.2.0
+10004309,Balance Council Param,Card Balance Parameter,Turn bleeding,เลือดไหลต่อเทิร์น,Review,,Added in 0.2.0
+10004310,Balance Council Param,Card Balance Parameter,Turn end damage,ความเสียหายเมื่อจบเทิร์น,Review,,Added in 0.2.0
+10004311,Balance Council Param,Card Balance Parameter,Unicorn damage,ความเสียหายยูนิคอร์น,Review,,Added in 0.2.0
+10004312,Balance Council Param,Card Balance Parameter,Unicorn id,ID ยูนิคอร์น,Review,,Added in 0.2.0
+10004313,Balance Council Param,Card Balance Parameter,Unit count,จำนวนยูนิต,Review,,Added in 0.2.0
+10004314,Balance Council Param,Card Balance Parameter,Uses,จำนวนครั้งใช้,Review,,Added in 0.2.0
+10004315,Balance Council Param,Card Balance Parameter,Veil boost,การเพิ่มพลังม่านคลุม,Review,,Added in 0.2.0
+10004316,Balance Council Param,Card Balance Parameter,Victims,เหยื่อ,Review,,Added in 0.2.0
+10004317,Balance Council Param,Card Balance Parameter,Vitality boost,การเพิ่มพลังชีวิตชีวา,Review,,Added in 0.2.0
+10004318,Balance Council Param,Card Balance Parameter,Vitality turns,เทิร์นชีวิตชีวา,Review,,Added in 0.2.0
+10004319,Balance Council Param,Card Balance Parameter,Vitality value,ค่าชีวิตชีวา,Review,,Added in 0.2.0
+10004320,Balance Council Param,Card Balance Parameter,Volunteers,อาสาสมัคร,Review,,Added in 0.2.0
+10004321,Balance Council Param,Card Balance Parameter,Warrior damage,ความเสียหายนักรบ,Review,,Added in 0.2.0
+10004322,Balance Council Param,Card Balance Parameter,Warrior provision,ค่าจัดสำรับนักรบ,Review,,Added in 0.2.0
+10004323,Balance Council Param,Card Balance Parameter,Worships,การบูชา,Review,,Added in 0.2.0
+10004324,Balance Council Param,Card Balance Parameter,Zeal threshold,เกณฑ์มุ่งมั่น,Review,,Added in 0.2.0
+10004325,Balance Council Param,Card Balance Parameter,Per soldier,ต่อทหาร,Review,,Added in 0.2.0
+10004326,Balance Council Param,Card Balance Parameter,Summon provision,ค่าจัดสำรับอัญเชิญ,Review,,Added in 0.2.0
+10004327,Balance Council Param,Card Balance Parameter,Targets per neighbor,เป้าหมายต่อยูนิตข้างเคียง,Review,,Added in 0.2.0
+10004328,Mod Settings,gwr_settings_value_music_custom,Custom,กำหนดเอง,Review,,Added in 0.2.0
+10004329,Mod Settings,gwr_settings_music_custom,Custom music,เพลงกำหนดเอง,Review,,Added in 0.2.0
+10004330,Mod Settings,gwr_settings_value_music_regis_vampire,Transforming into a Vampire,การกลายร่างเป็นแวมไพร์,Review,,Added in 0.2.0
+10004331,Mod Settings,gwr_settings_value_music_dandelion_love_in_the_air,Love in the Air,รักในอากาศ,Review,,Added in 0.2.0
+10004332,Mod Settings,gwr_settings_debug,Debug mode,โหมดดีบัก,Review,,Added in 0.2.0

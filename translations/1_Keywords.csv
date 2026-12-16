@@ -1,7 +1,7 @@
 ﻿String ID,Sub-Type,Context / Card Name,English (Original),Thai (Translation),Status,Tags / Placeholders,Notes
 10003671,Keyword Name,gwr_keyword_adrenaline,Adrenaline,อะดรีนาลิน,Review,,
-10003672,Keyword Desc,Adrenaline,Ability condition requiring no more than the specified number of cards in your hand. Adrenaline cards are highlighted when their effect is stronger.,เงื่อนไขความสามารถที่กำหนดให้มีการ์ดในมือไม่เกินจำนวนที่ระบุ การ์ด Adrenaline จะถูกเน้นเมื่อเอฟเฟกต์ของการ์ดมีความรุนแรงยิ่งขึ้น,Review,,
-10003673,Keyword Name,gwr_keyword_ambush,Ambush,ซุ่มโจมตี,Review,,
+10003672,Keyword Desc,Adrenaline,Ability condition requiring no more than the specified number of cards in your hand. Adrenaline cards are highlighted when their effect is stronger.,เงื่อนไขความสามารถที่กำหนดให้มีการ์ดในมือไม่เกินจำนวนที่ระบุ การ์ดอะดรีนาลินจะถูกเน้นเมื่อเอฟเฟกต์ของการ์ดมีความรุนแรงยิ่งขึ้น,Review,,
+10003673,Keyword Name,gwr_keyword_ambush,Ambush,ซุ่มโจมตี,Review,,[Peerasak Saetan | รอตรวจ]
 10003674,Keyword Desc,Ambush,Ability condition for a face-down card. The card is flipped as a result.,เงื่อนไขความสามารถสำหรับการ์ดที่คว่ำหน้า เมื่อเงื่อนไขเป็นไปตามที่กำหนด การ์ดจะถูกหงายขึ้น,Review,,
 10003675,Keyword Name,gwr_keyword_armor,Armor,เกราะ,Review,,
 10003676,Keyword Desc,Armor,"Prevents non-Bleeding damage, and is reduced by the amount of damage prevented.",ป้องกันความเสียหายที่ไม่ได้เกิดจากสถานะเลือดไหล และลดค่าลงตามจำนวนความเสียหายที่ป้องกันไว้,Review,,
@@ -145,7 +145,7 @@
 10003814,Keyword Name,gwr_keyword_summon,Summon,อัญเชิญ,Review,,
 10003815,Keyword Desc,Summon,Move the target unit from the specified location to the battlefield.,ย้ายยูนิตเป้าหมายจากตำแหน่งที่ระบุไปยังสนาม,Review,,
 10003816,Keyword Name,gwr_keyword_symbiosis,Symbiosis,พึ่งพา,Review,,
-10003817,Keyword Desc,Symbiosis,"Whenever you play a Nature card, Spawn a Wandering Treant on a random allied row and set its power equal to number of Symbioses you control.",ทุกครั้งที่คุณเล่นการ์ดธรรมชาติ เสกทรีแอนท์พเนจร 1 ใบในแถวของคุณแบบสุ่ม และตั้งพลังให้เท่ากับจำนวนพึ่งพาที่คุณควบคุม,Review,,
+10003817,Keyword Desc,Symbiosis,"Whenever you play a Nature card, Spawn a Wandering Treant on a random allied row and set its power equal to number of Symbioses you control.",ทุกครั้งที่คุณเล่นการ์ดธรรมชาติ เสกตรีแอนท์พเนจร 1 ใบในแถวของคุณแบบสุ่ม และตั้งพลังให้เท่ากับจำนวนพึ่งพาที่คุณควบคุม,Review,,
 10003818,Keyword Name,gwr_keyword_thrive,Thrive,เจริญเติบโต,Review,,
 10003819,Keyword Desc,Thrive,Boost this unit by 1 or the specified amount whenever you play a unit with higher power.,เพิ่มพลังให้ยูนิตนี้ 1 หน่วย หรือตามจำนวนที่ระบุ ทุกครั้งที่คุณเล่นยูนิตที่มีพลังสูงกว่า,Review,,
 10003820,Keyword Name,gwr_keyword_timer,Timer,ตัวนับเวลา,Review,,
