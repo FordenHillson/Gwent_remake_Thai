@@ -12,7 +12,9 @@ from w3strings_tool.batches import (
     export_translation_batches,
     import_translation_batches,
     pull_sheet_to_local,
+    push_sheet_from_local,
     resolve_tab_name,
+    safe_sheet_cell,
 )
 from w3strings_tool.categorizer import (
     SHEET_COLUMNS,
@@ -35,13 +37,6 @@ from w3strings_tool.validator import (
 )
 
 DEFAULT_XML = Path("bin/config/r4game/user_config_matrix/pc/gwentRemake.xml")
-
-
-def _safe_sheet_cell(value: str) -> str:
-    """Protect against accidental Google Sheets formula parsing for literal text."""
-    if value and value[0] in ("=", "+", "-", "@"):
-        return "'" + value
-    return value
 
 
 def _build_overview_rows(tab_counts: dict[str, int]) -> list[list[str]]:
@@ -150,7 +145,7 @@ def _write_gsheets_batches(rows: list[CategorizedRow], batch_dir: Path, chunk_si
         sheet_matrix: list[list[str]] = [SHEET_COLUMNS]
         for r in tab_rows:
             row_cells = r.to_sheet_row()
-            row_cells[3] = _safe_sheet_cell(row_cells[3])  # English (Original)
+            row_cells[3] = safe_sheet_cell(row_cells[3])  # English (Original)
             sheet_matrix.append(row_cells)
 
         manifest["tabs"][tab] = {"data_rows": len(tab_rows), "total_grid_rows": len(sheet_matrix)}
@@ -426,33 +421,73 @@ def cmd_release(args: argparse.Namespace) -> int:
     return 0
 
 
-def cmd_pull_sheet(args: argparse.Namespace) -> int:
+def _resolve_sheet_id(args: argparse.Namespace) -> str | None:
     sheet_id = args.sheet_id
     if not sheet_id:
         info_path = Path(args.sheet_info)
         if not info_path.exists():
             print(f"Sheet info not found: {info_path}", file=sys.stderr)
-            return 1
+            return None
         sheet_id = json.loads(info_path.read_text(encoding="utf-8")).get("spreadsheet_id")
     if not sheet_id:
         print("Spreadsheet ID not provided and missing in sheet_info.json.", file=sys.stderr)
+        return None
+    return sheet_id
+
+
+def _resolve_tab_args(raw_tabs: list[str] | None) -> list[str] | None:
+    if not raw_tabs:
+        return None
+    tabs: list[str] = []
+    for raw in raw_tabs:
+        for part in raw.split(","):
+            part = part.strip()
+            if part:
+                tabs.append(resolve_tab_name(part))
+    return tabs
+
+
+def cmd_pull_sheet(args: argparse.Namespace) -> int:
+    sheet_id = _resolve_sheet_id(args)
+    if not sheet_id:
         return 1
 
-    tabs: list[str] | None = None
-    if args.tab:
-        tabs = []
-        for raw in args.tab:
-            for part in raw.split(","):
-                part = part.strip()
-                if part:
-                    tabs.append(resolve_tab_name(part))
-
+    tabs = _resolve_tab_args(args.tab)
     out_dir = Path(args.out_dir)
-    stats = pull_sheet_to_local(sheet_id, out_dir, tabs=tabs)
+    try:
+        stats = pull_sheet_to_local(sheet_id, out_dir, tabs=tabs)
+    except (RuntimeError, ValueError) as exc:
+        print(f"Pull failed: {exc}", file=sys.stderr)
+        return 1
     print(f"Pulled {len(stats)} tab(s) from Google Sheet -> {out_dir}")
     for tab, st in stats.items():
         pct = (100.0 * st["translated"] / st["total"]) if st["total"] else 0.0
         print(f"  {tab:24s}: {st['translated']:4d}/{st['total']:4d} translated ({pct:5.1f}%)")
+    return 0
+
+
+def cmd_push_sheet(args: argparse.Namespace) -> int:
+    sheet_id = _resolve_sheet_id(args)
+    if not sheet_id:
+        return 1
+
+    tabs = _resolve_tab_args(args.tab)
+    try:
+        stats = push_sheet_from_local(
+            sheet_id,
+            Path(args.translated),
+            tabs=tabs,
+            dry_run=args.dry_run,
+        )
+    except (RuntimeError, ValueError, FileNotFoundError) as exc:
+        print(f"Push failed: {exc}", file=sys.stderr)
+        return 1
+
+    mode = " [DRY RUN]" if args.dry_run else ""
+    print(f"Pushed{mode} {len(stats)} tab(s) from {args.translated} -> Google Sheet")
+    for tab, st in stats.items():
+        pct = (100.0 * st["translated"] / st["rows"]) if st["rows"] else 0.0
+        print(f"  {tab:24s}: {st['translated']:4d}/{st['rows']:4d} translated ({pct:5.1f}%), {st['done']} done")
     return 0
 
 
@@ -589,6 +624,14 @@ def build_parser() -> argparse.ArgumentParser:
     p_pull.add_argument("--out-dir", default="translations", help="Output directory for CSVs (default: translations)")
     p_pull.add_argument("--tab", action="append", default=None, help="Specific tab(s) to pull (repeatable or comma-separated)")
     p_pull.set_defaults(func=cmd_pull_sheet)
+
+    p_push = sub.add_parser("push-sheet", help="Push local translation CSVs to Google Sheet tabs")
+    p_push.add_argument("--sheet-info", default="extracted/sheet_info.json", help="Path to sheet_info.json")
+    p_push.add_argument("--sheet-id", default=None, help="Override Google Spreadsheet ID")
+    p_push.add_argument("--translated", default="translations", help="Directory containing local CSVs (default: translations)")
+    p_push.add_argument("--tab", action="append", default=None, help="Specific tab(s) to push (repeatable or comma-separated)")
+    p_push.add_argument("--dry-run", action="store_true", help="Show what would be pushed without writing to Google Sheet")
+    p_push.set_defaults(func=cmd_push_sheet)
 
     p_exp = sub.add_parser("export-batches", help="Export untranslated strings into N-item JSON batches for AI chat")
     p_exp.add_argument("--tab", required=True, help="Tab name or keyword (e.g. 1_Keywords or keyword)")

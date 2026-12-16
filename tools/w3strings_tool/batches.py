@@ -7,6 +7,7 @@ import json
 import re
 import shutil
 import subprocess
+import tempfile
 from pathlib import Path
 
 from .categorizer import SHEET_COLUMNS, SHEET_TABS
@@ -69,6 +70,20 @@ def normalize_sheet_rows(raw_rows: list[list[str]]) -> list[list[str]]:
     return normalized
 
 
+def safe_sheet_cell(value: str) -> str:
+    """Protect against accidental Google Sheets formula parsing for literal text."""
+    if value and value[0] in ("=", "+", "-", "@"):
+        return "'" + value
+    return value
+
+
+def _proc_error(proc: subprocess.CompletedProcess) -> str:
+    """Return stderr, or stdout when stderr is empty."""
+    return proc.stderr.decode("utf-8", errors="replace").strip() or proc.stdout.decode(
+        "utf-8", errors="replace"
+    ).strip()
+
+
 def pull_sheet_to_local(
     spreadsheet_id: str,
     out_dir: Path,
@@ -89,10 +104,9 @@ def pull_sheet_to_local(
             capture_output=True,
         )
         if proc.returncode != 0:
-            err_msg = proc.stderr.decode("utf-8", errors="replace").strip() or proc.stdout.decode(
-                "utf-8", errors="replace"
-            ).strip()
-            raise RuntimeError(f"Failed to read tab {tab!r} from Google Sheet: {err_msg}")
+            raise RuntimeError(
+                f"Failed to read tab {tab!r} from Google Sheet: {_proc_error(proc)}"
+            )
 
         raw_rows = json.loads(proc.stdout.decode("utf-8"))
         normalized = normalize_sheet_rows(raw_rows)
@@ -110,6 +124,88 @@ def pull_sheet_to_local(
             "translated": translated,
             "done": done,
         }
+
+    return stats
+
+
+def load_local_tab_rows(translations_dir: Path, tab: str) -> list[list[str]]:
+    """Load one local tab CSV as 8-column sheet rows, including the header row."""
+    csv_path = translations_dir / f"{tab}.csv"
+    if not csv_path.exists():
+        raise FileNotFoundError(f"Translation CSV not found: {csv_path}")
+
+    matrix: list[list[str]] = [list(SHEET_COLUMNS)]
+    with csv_path.open("r", encoding="utf-8-sig", newline="") as f:
+        for row in csv.DictReader(f):
+            if not (row.get("String ID") or "").strip():
+                continue
+            cells = [row.get(col) or "" for col in SHEET_COLUMNS]
+            cells[3] = safe_sheet_cell(cells[3])  # English (Original)
+            matrix.append(cells)
+    return matrix
+
+
+def build_push_operations(tab: str, matrix: list[list[str]], chunk_size: int = 350) -> list[dict]:
+    """Build gsheets batch write operations for one tab in row chunks."""
+    if chunk_size <= 0:
+        raise ValueError("chunk_size must be a positive integer.")
+    ops: list[dict] = []
+    for start in range(0, len(matrix), chunk_size):
+        chunk = matrix[start : start + chunk_size]
+        ops.append(
+            {
+                "op": "write",
+                "range": f"'{tab}'!A{start + 1}",
+                "data": chunk,
+            }
+        )
+    return ops
+
+
+def push_sheet_from_local(
+    spreadsheet_id: str,
+    translations_dir: Path,
+    tabs: list[str] | None = None,
+    dry_run: bool = False,
+    chunk_size: int = 350,
+) -> dict[str, dict[str, int]]:
+    """Push local translation CSVs to Google Sheet tabs via `gsheets mutate batch`."""
+    gsheets_bin = None
+    if not dry_run:
+        gsheets_bin = shutil.which("gsheets")
+        if not gsheets_bin:
+            raise RuntimeError("`gsheets` CLI not found on PATH.")
+
+    target_tabs = tabs if tabs is not None else list(SHEET_TABS)
+    stats: dict[str, dict[str, int]] = {}
+
+    for raw_tab in target_tabs:
+        tab = resolve_tab_name(raw_tab)
+        matrix = load_local_tab_rows(translations_dir, tab)
+        ops = build_push_operations(tab, matrix, chunk_size=chunk_size)
+        data_rows = matrix[1:]
+        translated = sum(1 for r in data_rows if r[4].strip())
+        done = sum(1 for r in data_rows if r[5].strip().lower() == "done")
+        stats[tab] = {
+            "rows": len(data_rows),
+            "translated": translated,
+            "done": done,
+        }
+
+        if dry_run:
+            continue
+
+        with tempfile.TemporaryDirectory() as tmp:
+            batch_file = Path(tmp) / f"{tab}.json"
+            batch_file.write_text(json.dumps(ops, ensure_ascii=False), encoding="utf-8")
+            proc = subprocess.run(
+                [gsheets_bin, "mutate", "batch", spreadsheet_id, "-f", str(batch_file)],
+                capture_output=True,
+            )
+        if proc.returncode != 0:
+            raise RuntimeError(
+                f"Failed to push tab {tab!r} to Google Sheet: {_proc_error(proc)}"
+            )
 
     return stats
 

@@ -15,7 +15,11 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 
 from w3strings_cli import main as cli_main  # noqa: E402
-from w3strings_tool.batches import normalize_sheet_rows  # noqa: E402
+from w3strings_tool.batches import (  # noqa: E402
+    build_push_operations,
+    normalize_sheet_rows,
+    push_sheet_from_local,
+)
 from w3strings_tool.categorizer import SHEET_COLUMNS, SHEET_TABS, categorize_entries  # noqa: E402
 from w3strings_tool.codec import W3StringEntry, decode_w3strings, encode_w3strings  # noqa: E402
 from w3strings_tool.thai_wrap import HAIR_SPACE, NBSP, add_thai_break_hints, strip_thai_break_hints  # noqa: E402
@@ -502,6 +506,86 @@ class TestW3StringsToolkit(unittest.TestCase):
                     str(ext_dir / "all_strings.json"),
                 ]
             )
+            self.assertEqual(rc, 1)
+
+
+class TestPushSheet(unittest.TestCase):
+    def _make_translations(self, root: Path) -> Path:
+        tr_dir = root / "translations"
+        tr_dir.mkdir(parents=True)
+        csv_path = tr_dir / "1_Keywords.csv"
+        with csv_path.open("w", encoding="utf-8-sig", newline="") as f:
+            w = csv.writer(f)
+            w.writerow(SHEET_COLUMNS)
+            w.writerow(["10003671", "Keyword Name", "gwr_keyword_adrenaline", "=Adrenaline", "อะดรีนาลิน", "Done", "", "ok"])
+            w.writerow(["10003672", "Keyword Desc", "Adrenaline", "Desc", "คำอธิบาย, มี comma", "Review", "{Damage}", ""])
+            w.writerow(["10003673", "Keyword Name", "gwr_keyword_ambush", "Ambush", "ซุ่มโจมตี", "Review", "", ""])
+        return tr_dir
+
+    def test_build_push_operations_chunks_rows(self) -> None:
+        matrix = [list(SHEET_COLUMNS)] + [[str(i), "", "", "", "", "", "", ""] for i in range(5)]
+        ops = build_push_operations("1_Keywords", matrix, chunk_size=2)
+        self.assertEqual([op["range"] for op in ops], ["'1_Keywords'!A1", "'1_Keywords'!A3", "'1_Keywords'!A5"])
+        self.assertEqual([len(op["data"]) for op in ops], [2, 2, 2])
+
+    def test_push_sheet_calls_gsheets_batch_and_protects_formulas(self) -> None:
+        from unittest.mock import patch
+
+        with tempfile.TemporaryDirectory() as tmp:
+            tr_dir = self._make_translations(Path(tmp))
+            captured: list[dict] = []
+
+            def fake_run(cmd, capture_output=True):
+                self.assertEqual(cmd[:4], ["gsheets", "mutate", "batch", "SHEET123"])
+                self.assertEqual(cmd[4], "-f")
+                captured.append(json.loads(Path(cmd[5]).read_text(encoding="utf-8")))
+                return type("P", (), {"returncode": 0, "stdout": b"", "stderr": b""})()
+
+            with patch("w3strings_tool.batches.shutil.which", return_value="gsheets"), patch(
+                "w3strings_tool.batches.subprocess.run", side_effect=fake_run
+            ):
+                stats = push_sheet_from_local("SHEET123", tr_dir, tabs=["keyword"])
+
+            self.assertEqual(stats, {"1_Keywords": {"rows": 3, "translated": 3, "done": 1}})
+            self.assertEqual(len(captured), 1)
+            ops = captured[0]
+            self.assertEqual(len(ops), 1)
+            self.assertEqual(ops[0]["range"], "'1_Keywords'!A1")
+            self.assertEqual(ops[0]["data"][0], SHEET_COLUMNS)
+            self.assertEqual(ops[0]["data"][1][3], "'=Adrenaline")
+            self.assertEqual(ops[0]["data"][2][4], "คำอธิบาย, มี comma")
+
+    def test_cli_push_sheet_dry_run_and_missing_gsheets(self) -> None:
+        from unittest.mock import patch
+
+        with tempfile.TemporaryDirectory() as tmp:
+            tr_dir = self._make_translations(Path(tmp))
+            with patch("w3strings_tool.batches.shutil.which", return_value=None):
+                rc = cli_main(
+                    [
+                        "push-sheet",
+                        "--sheet-id",
+                        "SHEET123",
+                        "--translated",
+                        str(tr_dir),
+                        "--tab",
+                        "keyword",
+                        "--dry-run",
+                    ]
+                )
+            self.assertEqual(rc, 0)
+            with patch("w3strings_tool.batches.shutil.which", return_value=None):
+                rc = cli_main(
+                    [
+                        "push-sheet",
+                        "--sheet-id",
+                        "SHEET123",
+                        "--translated",
+                        str(tr_dir),
+                        "--tab",
+                        "keyword",
+                    ]
+                )
             self.assertEqual(rc, 1)
 
 

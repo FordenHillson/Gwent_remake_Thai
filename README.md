@@ -17,7 +17,7 @@
 ## เครื่องมือประกอบในโปรเจกต์ (Bundled Tools)
 
 1. **W3Strings Localization CLI (`w3strings.cmd` / `tools/w3strings_cli.py` และ `tools/w3strings_tool/`)**
-   - เครื่องมือ Python 3 (ใช้ไลบรารีมาตรฐาน ไม่ต้องติดตั้งแพ็กเกจเพิ่ม) สำหรับแกะไฟล์ `.w3strings` (`extract`), ดูสถิติความคืบหน้า (`stats`), ดึงคำแปลล่าสุดจาก Google Sheet (`pull-sheet`), ส่งออก/นำเข้าชุดคำแปลแบบ JSON Batch สำหรับช่วยแปล (`export-batches`, `import-batches`), ตรวจสอบ Tag และ Placeholder (`validate`), แพ็กไฟล์ `.w3strings` v164 UTF-8 (`pack`) และสร้างไฟล์ `.zip` พร้อม Manifest สำหรับ Nexus Mods (`release`)
+   - เครื่องมือ Python 3 (ใช้ไลบรารีมาตรฐาน ไม่ต้องติดตั้งแพ็กเกจเพิ่ม) สำหรับแกะไฟล์ `.w3strings` (`extract`), ดูสถิติความคืบหน้า (`stats`), ซิงก์คำแปลกับ Google Sheet ทั้งสองทาง (`pull-sheet`, `push-sheet`), ส่งออก/นำเข้าชุดคำแปลแบบ JSON Batch สำหรับช่วยแปล (`export-batches`, `import-batches`), ตรวจสอบ Tag และ Placeholder (`validate`), แพ็กไฟล์ `.w3strings` v164 UTF-8 (`pack`) และสร้างไฟล์ `.zip` พร้อม Manifest สำหรับ Nexus Mods (`release`)
 2. **Gwent Font Patcher (`tools/gwent_font_patch/`)**
    - เครื่องมือภาษา Rust (`gwent-font-patch` และ `verify_patch`) สำหรับแก้ไขไฟล์ Flash UI (`deck_builder.redswf`, `gwint_game.redswf`) ใน `blob0.bundle` ให้เปลี่ยนไปใช้ฟอนต์กลางของเกม (`$NormalFont`, `$BoldFont`, `$ItalicFont` จาก `gfxfontlib.swf`) และตรวจสอบความสมบูรณ์ของโครงสร้าง CR2W / CRC
 3. **ชุดข้อมูลคำแปล เอกสารเผยแพร่ และชุดทดสอบ (`translations/`, `extracted/`, `nexus/`, `tests/`)**
@@ -80,11 +80,25 @@
 ```
 - อ่านค่าจาก [mod_meta.json](nexus/mod_meta.json) → ตรวจสอบ Tag/Placeholder → แพ็ก `en.w3strings` และหากมี `blob0.bundle` + `metadata.store` ใน `dist\mod0000_GwentRemake_Thai\content\` จะแพ็กรวมทั้งหมดลงไฟล์ `.zip` (โครงสร้าง `mods/mod0000_GwentRemake_Thai/content/` รองรับทั้ง **Vortex**, **TW3MM**, และ **Manual**) พร้อมไฟล์ `.manifest.json` ที่มี SHA-256 และตารางความคืบหน้า BBCode
 
-### 6. ดึงคำแปลจาก Google Sheet และจัดการชุดแปล Batch
-```powershell
-# ดึงข้อมูลล่าสุดจาก Google Sheet มาอัปเดตไฟล์ CSV ใน translations/
-.\w3strings.cmd pull-sheet
+### 6. ซิงก์คำแปลกับ Google Sheet (สองทาง) และจัดการชุดแปล Batch
 
+การซิงก์ใช้ `gsheets` CLI ที่ต้องมีใน `PATH` (ติดตั้งและล็อกอินด้วย `gsheets auth login` ก่อน) โดยทั้งสองคำสั่งอ่าน Spreadsheet ID จาก `extracted/sheet_info.json` หรือส่งผ่าน `--sheet-id`
+
+```powershell
+# ดึงจาก Google Sheet -> translations/ (ทุกแท็บ หรือระบุแท็บ)
+.\w3strings.cmd pull-sheet
+.\w3strings.cmd pull-sheet --tab 1_Keywords
+
+# ส่งจาก translations/ -> Google Sheet (ทุกแท็บ หรือระบุแท็บ)
+.\w3strings.cmd push-sheet --dry-run --tab 1_Keywords
+.\w3strings.cmd push-sheet --tab 1_Keywords
+.\w3strings.cmd push-sheet
+```
+- `push-sheet` เขียนทับข้อมูลทั้งแท็บในช่วง `A:H` (รวมหัวตาราง) ด้วยไฟล์ `translations/<tab>.csv` ในเครื่อง โดยแบ่งส่งทีละ 350 แถว ใช้ `--dry-run` เพื่อดูจำนวนแถวและความคืบหน้าของไฟล์ที่จะส่งโดยไม่เขียนลง Sheet และใช้ `--sheet-id` เพื่อระบุ Spreadsheet อื่นชั่วคราว
+- คำสั่ง `pull-sheet` และ `push-sheet` ใช้ `--tab` ซ้ำได้หรือคั่นด้วยจุลภาค (เช่น `--tab 1_Keywords,3_UI_Settings`)
+- **วิธีซิงก์สองทางที่ปลอดภัย**: ถ้ามีการแก้ทั้งในเครื่องและบน Sheet ให้ `pull-sheet --tab <แท็บ>` ก่อนเพื่อดูเวอร์ชันล่าสุด แล้วจึงแก้ไฟล์ใน `translations/` และ `push-sheet --tab <แท็บ>` กลับขึ้นไป (เช่น แท็บ `1_Keywords` ที่ผ่านการรีวิวบน Sheet ต้องดึงมาก่อน ไม่เขียนทับด้วยไฟล์เก่า)
+
+```powershell
 # ส่งออกข้อความที่ยังไม่ได้แปลเป็นไฟล์ JSON batch (เช่น หมวด 1_Keywords)
 .\w3strings.cmd export-batches --tab 1_Keywords
 
@@ -136,7 +150,7 @@ cargo build --release --bin gwent-font-patch --bin verify_patch
 
 ## ขั้นตอนนำไฟล์แปลจาก Google Sheet ไปทดสอบ / เผยแพร่
 
-1. ดึงคำแปลล่าสุดด้วย `.\w3strings.cmd pull-sheet` หรือดาวน์โหลดแต่ละแท็บ (`1_Keywords` ถึง `7_Card_Lore`) จาก Google Sheet เป็น `.csv` (File → Download → Comma-separated values) เก็บไว้ในโฟลเดอร์ `translations/` *(หรือสั่งให้ผู้ช่วย AI ดึงจาก Google Sheet แล้วรัน `release` ให้โดยตรงก็ได้)*
+1. ดึงคำแปลล่าสุดด้วย `.\w3strings.cmd pull-sheet` หรือดาวน์โหลดแต่ละแท็บ (`1_Keywords` ถึง `7_Card_Lore`) จาก Google Sheet เป็น `.csv` (File → Download → Comma-separated values) เก็บไว้ในโฟลเดอร์ `translations/` *(หรือสั่งให้ผู้ช่วย AI ดึงจาก Google Sheet แล้วรัน `release` ให้โดยตรงก็ได้)* หากแก้คำแปลในเครื่องและต้องการอัปเดตกลับขึ้น Google Sheet ให้รัน `.\w3strings.cmd push-sheet --tab <แท็บ>`
 2. รัน `.\w3strings.cmd validate --source extracted\all_strings.json --translated translations\` และ `.\w3strings.cmd release --fallback-en`
 3. คัดลอกโฟลเดอร์ `dist\mod0000_GwentRemake_Thai` ไปวางใน `<โฟลเดอร์เกม The Witcher 3>\mods\` (ใช้ร่วมกับม็อดฟอนต์ภาษาไทยของเกม เพื่อให้แสดงผลสระและวรรณยุกต์ภาษาไทยได้ถูกต้อง) หรือนำ `.zip` ใน `release/` ไปอัปโหลดขึ้น Nexus Mods ตาม [PERMISSIONS_CHECKLIST.md](nexus/PERMISSIONS_CHECKLIST.md)
 
