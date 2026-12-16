@@ -1,12 +1,12 @@
 # Gwent Remake (The Witcher 3 Next-Gen) — Thai Translation Mod & Toolkit
 
-โปรเจกต์นี้คือ **ม็อดแปลภาษาไทย (`mod0000_GwentRemake_Thai`)** สำหรับม็อด **[Gwent Remake](https://www.nexusmods.com/witcher3/mods/16026)** บนเกม **The Witcher 3: Wild Hunt (Next-Gen v4.04)** (อ้างอิงม็อดต้นฉบับเวอร์ชัน `0.1.2-beta`) ครอบคลุมข้อความทั้งหมดในม็อด **3,983 รายการ** พร้อมแพตช์เชื่อมระบบฟอนต์ UI ภาษาไทย **และรวบรวมเครื่องมือประกอบครบชุด** ตั้งแต่การแกะข้อความ จัดการคำแปล ตรวจสอบความถูกต้อง แพตช์ฟอนต์ ไปจนถึงสร้างแพ็กเกจพร้อมเผยแพร่ขึ้น Nexus Mods
+โปรเจกต์นี้คือ **ม็อดแปลภาษาไทย (`mod0000_GwentRemake_Thai`)** สำหรับม็อด **[Gwent Remake](https://www.nexusmods.com/witcher3/mods/16026)** บนเกม **The Witcher 3: Wild Hunt (Next-Gen v4.04)** (อ้างอิงม็อดต้นฉบับเวอร์ชัน `0.2.0-beta`) ครอบคลุมข้อความทั้งหมดในม็อด **4,386 รายการ** พร้อมแพตช์เชื่อมระบบฟอนต์ UI ภาษาไทย **และรวบรวมเครื่องมือประกอบครบชุด** ตั้งแต่การแกะข้อความ จัดการคำแปล ตรวจสอบความถูกต้อง แพตช์ฟอนต์ ไปจนถึงสร้างแพ็กเกจพร้อมเผยแพร่ขึ้น Nexus Mods
 
 ## เกี่ยวกับม็อด (About the Mod)
 
 - **ม็อดต้นฉบับ**: [Gwent Remake บน Nexus Mods](https://www.nexusmods.com/witcher3/mods/16026) (Mod ID `16026`)
 - **ไฟล์ที่ตัวม็อดส่งมอบ (`mods/mod0000_GwentRemake_Thai/content/`)**:
-  - `en.w3strings` — ไฟล์ข้อความแปลภาษาไทยครบทั้ง 3,983 รายการ (ชื่อการ์ด, ความสามารถ, เนื้อเรื่องการ์ด, Keyword, UI และตั้งค่าม็อด)
+  - `en.w3strings` — ไฟล์ข้อความแปลภาษาไทยครบทั้ง 4,386 รายการ (ชื่อการ์ด, ความสามารถ, เนื้อเรื่องการ์ด, Keyword, UI และตั้งค่าม็อด)
   - `blob0.bundle` และ `metadata.store` — แพตช์หน้า UI ของ Gwent Remake (`deck_builder.redswf`, `gwint_game.redswf`) ให้เชื่อมกับฟอนต์กลางของเกม (`gfxfontlib.swf`) โดยอัตโนมัติ
 - **ความเข้ากันได้**: ตั้งชื่อโฟลเดอร์นำหน้าด้วย `mod0000_` เพื่อให้โหลดทับ `modgwent-remake` โดยอัตโนมัติ ไม่แก้ไขไฟล์ของม็อดต้นฉบับ และไม่ต้องใช้ Script Merger
 - **สิ่งที่ต้องมีในการเล่น**:
@@ -28,15 +28,15 @@
 ## ลิงก์ Google Sheet สำหรับแปลภาษา
 
 - **Google Sheet**: https://docs.google.com/spreadsheets/d/1cblcYSLd6hcA_YTY4ikoycM_BThh9trTEuzDKm2acx4/edit
-- **จำนวนข้อความทั้งหมด**: **3,983 รายการ** แบ่งเป็น 8 แท็บ:
+- **จำนวนข้อความทั้งหมด**: **4,386 รายการ** แบ่งเป็น 8 แท็บ:
   1. `Overview` — Dashboard สรุปความคืบหน้าอัตโนมัติ + กฎการแปล Tag/Placeholder
   2. `1_Keywords` (159) — ชื่อและคำอธิบาย Keyword (แนะนำให้แปลแท็บนี้ก่อนเพื่อยึดคำศัพท์กลาง)
   3. `2_Categories_Factions` (81) — Row Effects, Card Categories/Tags, Factions & Lore
-  4. `3_UI_Settings` (153) — UI ในเกม, Deck Builder, ตัวกรอง, แบนเนอร์, หน้า Settings, Starter Decks
-  5. `4_Status_Effects` (16) — คำอธิบายสถานะพิเศษ / Infused
-  6. `5_Card_Names` (1,193) — ชื่อการ์ดทั้งหมด
-  7. `6_Card_Abilities` (1,193) — ความสามารถการ์ด (มีคอลัมน์ `Context / Card Name` และ `Tags / Placeholders` แสดงกำกับ)
-  8. `7_Card_Lore` (1,188) — บทพูดและคำโปรยเนื้อเรื่องของการ์ด
+  4. `3_UI_Settings` (500) — UI ในเกม, Deck Builder, ตัวกรอง, แบนเนอร์, หน้า Settings, Starter Decks, Balance Council
+  5. `4_Status_Effects` (30) — คำอธิบายสถานะพิเศษ / Infused
+  6. `5_Card_Names` (1,207) — ชื่อการ์ดทั้งหมด
+  7. `6_Card_Abilities` (1,207) — ความสามารถการ์ด (มีคอลัมน์ `Context / Card Name` และ `Tags / Placeholders` แสดงกำกับ)
+  8. `7_Card_Lore` (1,202) — บทพูดและคำโปรยเนื้อเรื่องของการ์ด
 
 ---
 
